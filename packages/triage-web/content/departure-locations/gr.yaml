@@ -1,0 +1,5 @@
+country: gr
+locations:
+  - code: athens-airport
+    name: Athens Airport
+    locationType: airport

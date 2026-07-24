@@ -1,0 +1,26 @@
+slug: dublin-airport-t2-customs
+locationCode: dublin-airport-t2
+steps:
+  - heading:
+      en: Get your refund at the Planet desk after security
+      fr: Obtenez votre remboursement au comptoir Planet après la sécurité
+      de: Holen Sie sich Ihre Rückerstattung am Planet Schalter nach der Sicherheitskontrolle
+      es: Obtén tu reembolso en el mostrador de Planet después de seguridad
+      it: "Ottieni il tuo rimborso presso l'ufficio Planet dopo la sicurezza"
+      pt: Obtenha o seu reembolso no balcão da Planet após a segurança
+    description:
+      en: After airport security, proceed to the main shopping area. The Planet desk is situated to the right side of the Irish Memories shop
+      fr: "Pour les articles d'une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d'une valeur supérieure à 390 £. Rendez-vous à notre guichet à l'aéroport ou <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contactez-nous </a>pour obtenir de l'aide."
+      de: Begeben Sie sich nach der Flughafensicherheitskontrolle zum Haupt-Einkaufsbereich. Der Planet Schalter befindet sich auf der rechten Seite des Irish Memories Geschäfts.
+      es: Después de la seguridad del aeropuerto, dirígete a la zona principal de tiendas. El mostrador de Planet se encuentra a la derecha de la tienda Irish Memories
+      it: "Dopo i controlli di sicurezza dell'aeroporto, procedi verso l'area commerciale principale. Il banco Planet si trova sul lato destro del negozio Irish Memories"
+      pt: Após a segurança do aeroporto, siga para a área principal de compras. O balcão da Planet está situado no lado direito da loja Irish Memories
+    image: /images/customs-approval/dublin-airport-t2-customs/step-2a.svg
+    referenceImage: /images/customs-approval/dublin-airport-t2-customs/dublin-t2.jpg
+    referenceImageLabel:
+      en: Click here to see Planet refund desk
+      fr: Cliquez ici pour voir le comptoir de remboursement Planet
+      de: Klicken Sie hier, um den Planet-Rückerstattungsschalter zu sehen
+      es: Haz clic aquí para ver el mostrador de reembolso de Planet
+      it: Clicca qui per vedere il banco rimborsi Planet
+      pt: Clique aqui para ver o balcão de reembolso da Planet

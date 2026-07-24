@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "POST /api/presence/record",
+  "description": "Records an anonymous proof of presence when a shopper scans a kiosk QR code. Called server-side from the SvelteKit root page load. Authenticated via x-api-key header (INTERNAL_API_KEY).",
+  "method": "POST",
+  "path": "/api/presence/record",
+  "auth": {
+    "type": "api-key",
+    "header": "x-api-key",
+    "env": "INTERNAL_API_KEY",
+    "note": "Server-side only. Must never be called from the browser."
+  },
+  "request": {
+    "headers": {
+      "required": ["x-api-key", "Content-Type"],
+      "properties": {
+        "x-api-key": {
+          "type": "string",
+          "description": "Internal API key matching INTERNAL_API_KEY env var"
+        },
+        "Content-Type": {
+          "type": "string",
+          "const": "application/json"
+        }
+      }
+    },
+    "body": {
+      "type": "object",
+      "required": ["airport", "kiosk_id", "location", "qr_instance_id"],
+      "additionalProperties": false,
+      "properties": {
+        "airport": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 20,
+          "description": "IATA airport code or equivalent identifier (e.g. 'LHR'). Sourced from kiosk-verification JWT payload."
+        },
+        "kiosk_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Unique kiosk identifier within the airport (e.g. 'K-007'). Sourced from kiosk-verification JWT payload."
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255,
+          "description": "Human-readable physical placement description (e.g. 'Terminal 5 Departure Hall'). Sourced from kiosk-verification JWT payload."
+        },
+        "qr_instance_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "UUID of the rotating QR code instance that was scanned. Sourced from kiosk-verification JWT payload. Not unique per call — multiple shoppers scanning the same instance produce multiple records."
+        }
+      }
+    }
+  },
+  "responses": {
+    "201": {
+      "description": "Proof of presence recorded successfully.",
+      "body": {
+        "type": "object",
+        "properties": {
+          "recorded": { "type": "boolean", "const": true }
+        }
+      },
+      "example": { "recorded": true }
+    },
+    "400": {
+      "description": "Request body is invalid — missing or empty required field.",
+      "body": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string" }
+        }
+      },
+      "example": { "statusCode": 400, "error": "Bad Request", "message": "body must have required property 'airport'" }
+    },
+    "401": {
+      "description": "Missing or incorrect x-api-key header.",
+      "body": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string" }
+        }
+      },
+      "example": { "error": "Unauthorized" }
+    },
+    "500": {
+      "description": "Unexpected server error (e.g. database write failure). The SvelteKit caller treats this as a recording failure — the shopper is not blocked.",
+      "body": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string" }
+        }
+      }
+    }
+  },
+  "sideEffects": [
+    "Inserts one row into the proof_of_presence table with server-generated timestamp.",
+    "Emits a structured log entry with outcome='recorded', airport, and kiosk_id.",
+    "No personal data stored."
+  ],
+  "callerBehaviour": {
+    "timeout": "500ms (Promise.race in +page.server.ts)",
+    "onTimeout": "Log outcome='timed_out', proceed with redirect. No retry.",
+    "onError": "Log outcome='errored', proceed with redirect. No retry.",
+    "onSuccess": "Log outcome='recorded', proceed with redirect."
+  }
+}

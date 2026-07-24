@@ -1,0 +1,20 @@
+slug: digital-customs
+outcome: digital-customs
+heading:
+  en: "Keep the paper form and complete your refund request in the Shopper Portal"
+  fr: "Conservez le formulaire papier et finalisez votre demande de remboursement dans le Shopper Portal"
+  de: "Bewahren Sie das Papierformular auf und schließen Sie Ihren Erstattungsantrag im Shopper Portal ab"
+  es: "Conserva el formulario en papel y completa tu solicitud de reembolso en el Shopper Portal"
+  it: "Conserva il modulo cartaceo e completa la tua richiesta di rimborso nello Shopper Portal"
+  pt: "Guarde o formulário em papel e conclua o seu pedido de reembolso no Shopper Portal"
+  ar: "احتفِظ بالنموذج الورقي وأكمِل طلب استردادك عبر Shopper Portal"
+body:
+  en: "Add your card details securely via our Shopper Portal. If you've already added your card, no further action is required — you'll be paid automatically. You do not need to send your form to Planet."
+  fr: "Ajoutez les informations de votre carte en toute sécurité via notre Shopper Portal. Si vous avez déjà ajouté votre carte, aucune autre action n'est nécessaire : vous serez payé(e) automatiquement. Vous n'avez pas besoin d'envoyer votre formulaire à Planet."
+  de: "Geben Sie Ihre Kartendaten sicher über unser Shopper Portal ein. Wenn Sie Ihre Karte bereits hinzugefügt haben, ist keine weitere Aktion erforderlich: Ihre Erstattung wird automatisch ausgezahlt. Sie müssen Ihr Formular nicht an Planet senden."
+  es: "Añade los datos de tu tarjeta de forma segura a través de nuestro Shopper Portal. Si ya has añadido tu tarjeta, no tienes que hacer nada más: recibirás el pago automáticamente. No necesitas enviar tu formulario a Planet."
+  it: "Aggiungi i dati della tua carta in modo sicuro tramite il nostro Shopper Portal. Se hai già aggiunto la carta, non devi fare altro: il rimborso verrà pagato automaticamente. Non è necessario inviare il modulo a Planet."
+  pt: "Adicione os dados do seu cartão em segurança através do nosso Shopper Portal. Se já adicionou o seu cartão, não precisa de fazer mais nada: o pagamento será efetuado automaticamente. Não precisa de enviar o formulário à Planet."
+  ar: "أضِف بيانات بطاقتك بأمان عبر Shopper Portal الخاص بنا. إذا كنت قد أضفت بطاقتك بالفعل، فلا يلزم اتخاذ أي إجراء آخر: سيتم الدفع لك تلقائيًا. لا تحتاج إلى إرسال نموذجك إلى Planet."
+shopperPortalUrl: https://shopperportal.weareplanet.com/
+animationPath: /lottie/digital-customs-fill-form.lottie

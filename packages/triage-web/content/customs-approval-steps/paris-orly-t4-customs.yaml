@@ -1,0 +1,26 @@
+slug: paris-orly-t4-customs
+locationCode: paris-orly-t4
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 4, Level 0 – near Gate 46d.
+      fr: Terminal 4, niveau 0 - près de la porte 46d.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 4, Ebene 0 – in der Nähe von Tor 46d.
+      es: Terminal 4, Nivel 0 – cerca de la Puerta 46d.
+      it: Terminal 4, Livello 0 – vicino al Gate 46d.
+      pt: Terminal 4, Nível 0 – perto do Portão 46d.
+    image: /images/customs-approval/paris-orly-t4-customs/step-2.svg
+    referenceImage: /images/customs-approval/paris-orly-t4-customs/image10.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "POST /api/session/exchange",
+  "description": "Exchanges a shopper's current session credential for one with an extend-only validity window. Called once, server-side, from the SvelteKit root page load, for every recognised process type. Authenticated via x-api-key header (INTERNAL_API_KEY). Fails open on the caller's side — this contract only covers the exchange call itself.",
+  "method": "POST",
+  "path": "/api/session/exchange",
+  "auth": {
+    "type": "api-key",
+    "header": "x-api-key",
+    "env": "INTERNAL_API_KEY",
+    "note": "Server-side only. Must never be called from the browser."
+  },
+  "rateLimit": {
+    "max": 300,
+    "timeWindow": "1 minute",
+    "note": "Per x-api-key, matching existing @fastify/rate-limit route config pattern (see qr/generate, kiosk/token)."
+  },
+  "request": {
+    "headers": {
+      "required": ["x-api-key", "Content-Type"],
+      "properties": {
+        "x-api-key": {
+          "type": "string",
+          "description": "Internal API key matching INTERNAL_API_KEY env var"
+        },
+        "Content-Type": {
+          "type": "string",
+          "const": "application/json"
+        }
+      }
+    },
+    "body": {
+      "type": "object",
+      "required": ["token"],
+      "additionalProperties": false,
+      "properties": {
+        "token": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The shopper's current session credential (signed JWT), exactly as received via the 't' URL query parameter."
+        }
+      }
+    }
+  },
+  "responses": {
+    "200": {
+      "description": "Token verified successfully; a reissued JWT is returned. exp is extend-only — never smaller than the original token's exp.",
+      "body": {
+        "type": "object",
+        "required": ["token"],
+        "properties": {
+          "token": { "type": "string", "description": "Reissued JWT with all original claims preserved and exp set to max(originalExp, now + SESSION_EXTEND_SECONDS)." }
+        }
+      },
+      "example": { "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...." }
+    },
+    "400": {
+      "description": "Request body is invalid — missing or empty token field.",
+      "body": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string" }
+        }
+      },
+      "example": { "statusCode": 400, "error": "Bad Request", "message": "body must have required property 'token'" }
+    },
+    "401": {
+      "description": "Missing/incorrect x-api-key, an expired token, or an invalid/tampered token. The specific reason is distinguishable via the error field for the expired/invalid cases (FR-006).",
+      "body": {
+        "type": "object",
+        "properties": {
+          "error": { "type": "string", "enum": ["Unauthorized", "expired", "invalid"] }
+        }
+      },
+      "examples": [
+        { "error": "Unauthorized" },
+        { "error": "expired" },
+        { "error": "invalid" }
+      ]
+    },
+    "429": {
+      "description": "Rate limit exceeded for this x-api-key.",
+      "body": {
+        "type": "object",
+        "properties": {
+          "statusCode": { "type": "integer", "const": 429 },
+          "error": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      }
+    }
+  }
+}

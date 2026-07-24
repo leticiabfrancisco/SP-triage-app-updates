@@ -1,0 +1,108 @@
+@font-face {
+	font-family: 'TT Commons';
+	src:
+		local('TT Commons Regular'),
+		local('TT Commons'),
+		url('/fonts/TT-Commons-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'TT Commons';
+	src:
+		local('TT Commons Medium'),
+		url('/fonts/TT-Commons-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'TT Commons';
+	src:
+		local('TT Commons DemiBold'),
+		local('TT Commons Bold'),
+		url('/fonts/TT-Commons-DemiBold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root {
+	/* Figma: Surface/Light tokens */
+	--color-bg: #FFFFFF;
+	--color-text: #000000;
+	--color-text-secondary: #5F5F5F;
+	/* Figma: Action/Light tokens */
+	--color-action: #000000;
+	--color-action-hover: #7C7CE0;
+	--color-on-action: #FFFFFF;
+	/* Figma: Accent */
+	--color-accent: #ABBBFA;
+	--color-accent-text: #4A36BE;
+	/* Figma: Surface divider */
+	--color-divider: #D9D9D9;
+	/* Figma: Surface/Light/Surface-5 (notification/inline surfaces) */
+	--color-surface-subtle: #F7F7F7;
+	/* Figma: Outline */
+	--color-border: #e4e4e7;
+	/* Figma: Shadow/Default */
+	--shadow-default: 0px 2px 4px rgba(0, 0, 0, 0.3);
+	/* Figma: font/family/body */
+	--font-family: 'TT Commons', system-ui, -apple-system, sans-serif;
+	--max-content-width: 360px;
+	/* No desktop frame exists in Figma for nodes 18587:13609/18587:13776 (mobile-only designs);
+	   these desktop values are a deliberate, documented engineering choice (see plan.md/research.md). */
+	--desktop-breakpoint: 768px;
+	--desktop-content-max-width: 480px;
+	--desktop-image-max-width: 720px;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	font-family: var(--font-family);
+	font-size: 16px;
+	line-height: 1.5;
+	color: var(--color-text);
+	background-color: var(--color-bg);
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	min-height: 100dvh;
+	display: flex;
+	flex-direction: column;
+}
+
+main {
+	flex: 1;
+	width: 100%;
+	max-width: var(--max-content-width);
+	margin: 0 auto;
+	padding: 0;
+}
+
+[dir='rtl'] {
+	direction: rtl;
+	text-align: right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

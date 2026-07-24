@@ -1,0 +1,26 @@
+slug: geneva-train-station-customs
+locationCode: geneva-train-station
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: "Validation at the French Customs Desk inside the station when you arrived (staffed daily from 6:30 a.m. to 6:30 p.m.). The validation kiosks are usually only active for TGV Lyria trains arriving from Paris."
+      fr: "Validation au bureau de douane français à l'intérieur de la gare à votre arrivée (personnel disponible tous les jours de 6h30 à 18h30). Les bornes de validation ne sont généralement actives que pour les trains TGV Lyria en provenance de Paris."
+      de: "Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Validierung am französischen Zollschalter im Bahnhof bei Ihrer Ankunft (täglich von 6:30 bis 18:30 Uhr besetzt). Die Validierungskioske sind in der Regel nur für TGV Lyria-Züge aktiv, die aus Paris ankommen."
+      es: "Validación en el Mostrador de Aduanas de Francia dentro de la estación a su llegada (con personal todos los días de 6:30 a.m. a 6:30 p.m.). Los quioscos de validación generalmente solo están activos para los trenes TGV Lyria que llegan desde París."
+      it: "Segui le indicazioni per il “settore francese”. Raggiungerai il corridoio che porta al Gate F, dove si trova l'Ufficio Doganale francese alla fine."
+      pt: Validação no Balcão da Alfândega Francesa dentro da estação quando você chegou (com equipe diária das 6h30 às 18h30). Os quiosques de validação geralmente só estão ativos para trens TGV Lyria que chegam de Paris.
+    image: /images/customs-approval/geneva-train-station-customs/step-2.svg
+    referenceImage: /images/customs-approval/geneva-train-station-customs/image23.jpg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

@@ -1,0 +1,35 @@
+{
+    "home": {
+        "title": {
+            "first": "Get your Tax Free refund",
+            "second": "in just 3 steps"
+        },
+        "lang": {
+            "first": "Traveling soon? Here's how to validate your",
+            "second": "Tax Free form",
+            "select": "Select a language"
+        },
+        "countries": {
+            "select": "Select a country",
+            "where": "Where have you purchased your goods?",
+            "other_eu": "Other EU Country",
+            "title": {
+                "first": "Choose a country of",
+                "second": "departure"
+            },
+            "coming_soon": "More countries coming soon"
+        },
+        "baggage_flow": {
+            "title": "Where are your goods stored?",
+            "select_label": "Select luggage type",
+            "checked_luggage": "Checked luggage",
+            "carryon_luggage": "Carry-on luggage"
+        },
+        "airports": {
+            "select": "Select EU departure airport",
+            "step": "Step",
+            "back": "Go back",
+            "view_image": "Click here to see the location"
+        }
+    }
+}

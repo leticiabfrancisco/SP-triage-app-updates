@@ -1,0 +1,23 @@
+slug: athens-airport-customs
+locationCode: athens-airport
+steps:
+  - heading:
+      en: Prior to check-in, go to Customs office to stamp your Tax Free form
+      fr: Avant l’enregistrement, rendez‑vous au bureau des douanes pour faire tamponner votre bordereau de détaxe
+      de: Vor dem Check-in müssen Sie beim Zollamt Ihr Tax-Free-Formular abstempeln lassen.
+      es: Por favor, antes de facturar, diríjase a la oficina de Aduanas para que le validen el formulario tax free
+      pt: Antes do check-in, dirija-se ao posto da Alfândega para obter o carimbo no seu formulário Tax Free.
+    description:
+      en: Customs office is located in departures area, 1st floor, Check-In Counter No 61 (Public Access Area). Have your items ready for inspection.
+      fr: Le bureau des douanes se trouve dans la zone des départs, au 1er étage, au comptoir d’enregistrement n° 61 (zone publique). Préparez vos articles pour l’inspection
+      de: Das Zollamt befindet sich im Abflugbereich, 1. Stock, Check-in-Schalter Nr. 61 (öffentlicher Zugang). Bitte halten Sie Ihre Gegenstände zur Kontrolle bereit.
+      es: La oficina de aduanas se encuentra en la zona de salidas, en la primera planta, en el mostrador de facturación n.º 61 (zona de acceso público). Tenga sus artículos listos para su inspección.
+      pt: "O posto da Alfândega encontra-se localizado na área de partidas, no 1.º piso, junto ao Balcão de Check‑in n.º 61 (Área de Acesso Público).\nTenha os seus artigos disponíveis para inspeção"
+    image: /images/customs-approval/athens-airport-customs/step2-gr.svg
+    referenceImage: /images/customs-approval/athens-airport-customs/athens-a.jpg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement des douanes"
+      de: Klicken Sie hier, um den Zollstandort anzuzeigen
+      es: Haz clic aquí para ver la ubicación
+      pt: Clique aqui para ver a localização da alfândega

@@ -1,0 +1,3691 @@
+{
+  "list": {
+    "西班牙": {
+      "code": "es",
+      "airports": [
+        {
+          "id": "alicante",
+          "name": "Alicante",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Alicante/Alicante - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/alicante-airport.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong> 出发区</strong>, 2层，位于130号和141号值机柜台前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将填写卡号的退税单通过黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "barcelona-t1",
+          "name": "Barcelona Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T1 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/barcelona-airport-terminal-1.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区 </strong>, 3层，靠近值机柜台<strong>200</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T1 - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将填写的表格连同卡号通过黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "barcelona-t2",
+          "name": "Barcelona Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息  <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T2 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/barcelona-airport-terminal-2.jpeg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>到达区</strong>, G层，去出发层楼梯的右侧，海关旁边",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T2 - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将填写的表格连同卡号通过黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bilbao",
+          "name": "Bilbao",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Bilbao/Bilbao - DIVA.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>到达区</strong>,G层，靠近餐厅",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Bilbao/Bilbao - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t1",
+          "name": "Madrid Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T1 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-1.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>,1层，值机柜台前 <strong>197</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t2",
+          "name": "Madrid Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T2 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-2.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>, 1层，靠近值机柜台<strong>510-511</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t4",
+          "name": "Madrid Terminal 4",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T4 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-4.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>, 一层，办理登机手续柜台后面<strong>829-848</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T4 - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过位于Guardia Civil旁的黄色邮箱寄回 Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "malaga",
+          "name": "Malaga",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Malaga/Malaga - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/malaga-airport.jpeg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>,1层，靠近值机柜台<strong>383-386</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过到达区的黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "palma-de-mallorca",
+          "name": "Palma de Mallorca",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/palma-airport.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>, 2层，靠近值机柜台<strong>104-105</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过到达区的黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "sevilla",
+          "name": "Sevilla",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/sevilla-airport.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>, G层，在值机柜台区域前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过到达区的黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "valencia",
+          "name": "Valencia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/Valencia/Valencia - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/valencia-airport.jpg",
+              "additional_image_label": "点击这里查看DIVA自助服务终端",
+              "text": "在DIVA自助服务机获取海关批准",
+              "description": "<strong>出发区</strong>, G层，在值机柜台区域前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您通过购物者门户添加了您的卡，则无需进一步操作，您将自动收到付款<br>否则，请将您填写了卡号的退税单通过到达区的黄色邮箱寄回Planet",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "name": "Other",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "通过我们的购物者门户，安全地添加您的卡的信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税表格上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在您最后的欧盟出境点前往海关获取手动盖章\"",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在您的退税单盖章后，请通过使用我们专用的投递箱、使用 Planet 提供的预付邮寄信封邮寄，或通过快递寄送至以下地址:Planet Tax Free, Domaniewska 39, Warsaw, Poland, 02-672",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "德国": {
+      "code": "de",
+      "airports": [
+        {
+          "id": "frankfurt-airport-t1",
+          "name": "Frankfurt Airport Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户l</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/frankfurt_terminal_1_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并 < <span class=\"font-bold text-highlighted-red\"> 把您的行李带至海关  </span> 在<strong>T1号航站楼出发（安检前）办理登机手续，C区734号柜台旁 </strong> 用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "护照检查后前往海关",
+              "alt_description": "请前往海关 <strong>T1号航站楼 安检后 B区 B41登机口前</strong>  用于货物检验和人工表格盖章。",
+              "alt_additional_image": "/airport-images/germany/frankfurt_terminal_1_carry_on.png",
+              "alt_additional_image_label": "点击这里查看海关位置"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "frankfurt-airport-t2",
+          "name": "Frankfurt Airport Terminal 2",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/frankfurt_terminal_2_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并 <span class=\"font-bold text-highlighted-red\">把您的行李带至海关/span> 在 <strong>T2号航站楼D区出发（安检前）</strong> 用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "护照检查后前往海关",
+              "alt_description": "请前往海关 <strong>T2号航站楼 安全区D之后</strong>  用于货物检验和人工表格盖章。",
+              "alt_additional_image": "/airport-images/germany/frankfurt_terminal_2_carry_on.png",
+              "alt_additional_image_label": "点击这里查看海关位置"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "berlin-airport-t1",
+          "name": "Berlin Airport Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/berlin_terminal_1_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并<span class=\"font-bold text-highlighted-red\">把您的行李带到至海关</span> 在 <strong>T1号航站楼出发（安检前）值机，值机柜台711-712</strong> 用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "通过安检后前往海关",
+              "alt_description": "请前往海关柜台<strong>在A20 闸口，E1 层</strong>，进行货物检查和手动退税单盖章。另一个海关柜台位于 E2 层，靠近 C06 闸口。",
+              "alt_additional_image": "/airport-images/germany/berlin_terminal_1_carry_on.png",
+              "alt_additional_image_label": "点击这里查看海关位置"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "münchen-airport",
+          "name": "München Airport",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'> 购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/munich_terminal_1_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并<span class=\"font-bold text-highlighted-red\">把您的行李带至海关</span> 在 <strong>T1号航站楼出发（安检前）B值机，4楼</strong> 用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "护照检查后前往海关",
+              "alt_description": "请前往海关<strong>T2号航站楼 - 5楼</strong> 用于货物检验和人工表格盖章。",
+              "alt_additional_image": "/airport-images/germany/munich_terminal_1_carry_on.png",
+              "alt_additional_image_label": "点击这里查看海关位置"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "stuttgart-airport",
+          "name": "Stuttgart Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/stuttgart_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并<span class=\"font-bold text-highlighted-red\">把您的行李带至海关</span> 在 <strong>出发（安检前）办理登机手续T1号航站楼值机柜台130-169</strong> 用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "nürnberg-airport",
+          "name": "Nürnberg Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/nuremberg_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并 <span class=\"font-bold text-highlighted-red\">把您的行李带至海关</span> 在 <strong> 出发（安检前）值机 值机 2 </strong>用于检查和盖章。海关检查后会把你的包送回来。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "düsseldorf-airport",
+          "name": "Düsseldorf Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户l</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/dusseldorf_check_in.jpg",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并<span class=\"font-bold text-highlighted-red\">把您的行李带至海关</span> 在 <strong> T1号航站楼出发（安检前）值机办公室191</strong> 用于检查和盖章。用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "köln-bonn-airport",
+          "name": "Köln Bonn Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/cologne_bonn_check_in.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "请在办理登机手续时领取您的行李标签并 <span class=\"font-bold text-highlighted-red\">把您的行李带至海关 </span> at <strong>T1号航站楼出发（安检前）值机</strong> 用于检查和盖章。用于检查和盖章。海关检查后送还您的行李。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "hannover-airport",
+          "name": "Hannover Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2c.svg",
+              "additional_image": "/airport-images/germany/hannover.png",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "将您的挂标签行李带到海关",
+              "description": "<span class=\"font-bold text-highlighted-red\">把您的行李带至海关 </span> 在 <strong>T1 C航站楼出发（安检前）值机 </strong> 用于检查和盖章。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还盖章的退税单",
+              "description": "使用预付费的Planet信封，并将其投递到邮箱或Planet投放箱中。拍照留存记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "意大利": {
+      "code": "it",
+      "airports": [
+        {
+          "id": "rome-fiumicino-t1",
+          "name": "Rome Fiumicino Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'> 购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/rome_terminal_1.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "办理登机手续之前，请前往Planet服务台、Planet自助机或登机柜台125附近的海关办理退税单的电子盖章。",
+              "description": "我们的办公桌位于安检前的值机区。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "rome-fiumicino-t3",
+          "name": "Rome Fiumicino Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/rome_terminal_3.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往Planet服务台、Planet自助机或安检前224号值机柜台附近的海关进行退税单的电子盖章。",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "rome-ciampino",
+          "name": "Rome Ciampino",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，确保您的物品是未使用的。将它们放在随身行李中。",
+              "description": "确保您的卡号已填写在退税表格上。或者，您也可以通过我们的方式安全地添加您的卡片信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/ciampino.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "前往海关办公室对您的退税单进行电子盖章。",
+              "description": "海关位于安检之后。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "milan-malpensa-t1",
+          "name": "Milan Malpensa Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/malpensa_terminal_1.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "办理登机手续之前，请前往Planet柜台、Planet自助服务亭或12号值机区域的海关处，为您的退税单进行电子盖章。",
+              "description": "我们的柜台位于护照检查前。<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ 海关验证服务仅在12号值机区提供。机场其他区域均不提供海关验证服务。</span>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "milan-malpensa-t2",
+          "name": "Milan Malpensa Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，确保您的物品是未使用的。将它们放在随身行李中。",
+              "description": "确保您的卡号已填写在退税表格上。或者，您也可以通过我们的方式安全地添加您的卡片信息<a target='_blank' href='https://shopperportal.weareplanet.com/'> 购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-1-validation-it.svg",
+              "additional_image": "/airport-images/italy/malpensa_terminal_2.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "前往Planet自助终端或海关办公室为您的退税单进行电子盖章。",
+              "description": "它们位于安检之后，D–E登机口附近。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "venice",
+          "name": "Venice",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-4-validation-it.svg",
+              "additional_image": "/airport-images/italy/venice.jpg",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "办理登机手续之前，请前往Planet服务台或海关对您的退税单进行电子盖章。",
+              "description": "Planet 柜台位于出发区一楼38号值机柜台前。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "naples",
+          "name": "Naples",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，确保您的物品是未使用的。将它们放在随身行李中。",
+              "description": "确保您的卡号已填写在退税表格上。或者，您也可以通过我们的方式安全地添加您的卡片信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/naples.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "前往海关办公室对您的退税单进行电子盖章。",
+              "description": "海关位于安检之后，走廊的左侧。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "linate",
+          "name": "Linate",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/linate.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于安检前的8号值机区。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bergamo-airport-orio-al-serio",
+          "name": "Bergamo Airport Orio al Serio",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/bergamo.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于值机区的G楼，靠近值机柜台1。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bologna",
+          "name": "Bologna",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/bologna.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于G楼，靠近到达出口和信息台。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "florence",
+          "name": "Florence",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/florence.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于底(G)层，在通往值机层的斜坡左侧。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "pisa",
+          "name": "Pisa",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/pisa.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于G楼，靠近到达出口。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "catania",
+          "name": "Catania",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/catania.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于航站楼末端右侧的到达区.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "olbia",
+          "name": "Olbia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/olbia.png",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于安检前，靠近值机柜台区域。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "palermo",
+          "name": "Palermo",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "提前到达机场，并确保您的商品是未使用的。确保您的卡号已填写在退税单上。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'> 购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/palermo.jpg",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关位于1楼，B区值机处。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet投递箱使用预付费的Planet信封寄回已盖章退税单。拍一张清晰的退税单照片以供自己参考。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "name": "Other",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "请确保您的退税表格准确显示您的全名、护照号码、居住国家、护照签发国家和卡号。",
+              "description": "或者，您可以通过我们的方式安全地添加您的卡信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户 </a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/other.jpg",
+              "additional_image_label": "点击这里查看验证点",
+              "text": "在办理登机手续前，请前往海关为您的退税单进行电子盖章。",
+              "description": "海关总是在安检之前.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过邮箱将已盖章的退税大单放入预付费的Planet信封中寄回。为自己留存，请拍一张退税单的清晰照片。",
+              "description": "如果您通过购物门户添加了银行卡，则无需采取进一步操作，您将自动收到付款。否则，请将填写了银行卡号码的表格通过Planet的投递箱或红色官方邮箱退回Planet。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "葡萄牙": {
+      "code": "pt",
+      "airports": [
+        {
+          "id": "lisbon-t1",
+          "name": "Lisbon Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-t1.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "在护照检查前，四楼，靠近值机区和超大行李处.",
+              "alt_animation": "",
+              "alt_image": "/images/portugal/step-2.svg",
+              "alt_text": "在CIVA自助终端获取海关批准",
+              "alt_description": "位于安检后，第五层，在进入免税区前",
+              "alt_additional_image": "/airport-images/portugal/lisbon-t1-handluggage.jpeg",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet邮箱将填写了卡号的退税单寄回Planet",
+              "description": "通过护照检查之后，在海关办公室前的Planet柜台，或在41号登机口附近，非申根区或申根区，靠近护照检查",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lisbon-t2",
+          "name": "Lisbon Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-t2.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "在201号登记柜台旁边",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "通过Planet邮箱将填写了卡号的退税单寄回Planet",
+              "description": "通过护照检查之后",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "porto",
+          "name": "Porto",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/porto.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "在护照检查前，靠近1-15号值机柜台.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您是通过购物者门户添加的卡，则无需进一步操作，您将自动获得付款<br>或者，请通过Planet投递邮箱将填写了卡号的退税单返还至Planet",
+              "description": "护照检查后，在32号登机口前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "faro",
+          "name": "Faro",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/faro.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "出发区，底(G)层，护照检查前，在25号值机柜台前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您是通过购物者门户添加的卡，则无需进一步操作，您将自动获得付款<br>或者，请通过Planet投递邮箱将填写了卡号的退税单返还至Planet",
+              "description": "出发层，一楼，护照检查后，在电梯右侧",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madeira",
+          "name": "Madeira",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/madeira.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "出发区，护照检查前，在15号值机柜台前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您是通过购物者门户添加的卡，则无需进一步操作，您将自动获得付款<br>或者，请通过Planet投递邮箱将填写了卡号的退税单返还至Planet",
+              "description": "出发，护照检查前，在15号值机柜台前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lisbon-cruise-port-santa-apollonia",
+          "name": "Lisbon cruise port Santa Apollonia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-apollonia.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "出发区，过了护照检查",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您是通过购物者门户添加的卡，则无需进一步操作，您将自动获得付款<br>或者，请通过Planet投递邮箱将填写了卡号的退税单返还至Planet",
+              "description": "出发区，护照检查后，海关办公室前",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lisbon-cruise-port---jardim-do-tabaco-quay",
+          "name": "Lisbon cruise port - Jardim do Tabaco Quay",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-jardim.jpeg",
+              "additional_image_label": "点击这里查看CIVA自助终端",
+              "text": "在CIVA自助终端获取海关批准",
+              "description": "出发区，过了护照检查",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如果您是通过购物者门户添加的卡，则无需进一步操作，您将自动获得付款<br>或者，请通过Planet投递邮箱将填写了卡号的退税单返还至Planet",
+              "description": "出发区，护照检查后，海关办公室旁",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "name": "Other",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "通过我们的购物者门户安全地添加您的卡信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>这里</a>",
+              "description": "您也可以在退税单上填写您的借记卡或信用卡号码"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在您最后一个离开欧盟的出发点前往海关获取人工海关盖章。",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在您的退税单盖章后，请通过使用我们专用的投递箱、使用 Planet 提供的预付邮寄信封邮寄，或通过快递寄送至以下地址:Planet Tax Free, Domaniewska 39, Warsaw, Poland, 02-672",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "爱尔兰": {
+      "code": "ie",
+      "airports": [
+        {
+          "id": "dublin-airport-t1",
+          "name": "Dublin Airport Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2a.svg",
+              "additional_image": "/airport-images/ireland/dublin-t1.jpg",
+              "additional_image_label": "点击这里查看Planet退款柜台",
+              "text": "安检后在Planet退税柜台领取您的退税款",
+              "description": "通过机场安检后，按照指示牌前往301-307A登机口。经过WHSmith商店后，Planet服务台在左侧。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等于或超过2,000欧元的购买，所有购物者必须亲自获得海关印章，并保持物品可供检查。英国居民：购超过等值390英镑的商品的增值税退税受到限制。请访问我们的机场服务台或 <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们</a> 以获得帮助。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "dublin-airport-t2",
+          "name": "Dublin Airport Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2a.svg",
+              "additional_image": "/airport-images/ireland/dublin-t2.jpg",
+              "additional_image_label": "点击这里查看Planet退款柜台",
+              "text": "安检后在Planet退税柜台领取您的退税款",
+              "description": "通过机场安检后，前往主要购物区。Planet柜台位于Irish Memories商店的右侧.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等于或超过2,000欧元的购买，所有购物者必须亲自获得海关印章，并保持物品可供检查。英国居民：购超过等值390英镑的商品的增值税退税受到限制。请访问我们的机场服务台或  <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们</a> 以获得帮助。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "shannon-airport",
+          "name": "Shannon Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2b.svg",
+              "additional_image": "/airport-images/ireland/shannon.jpg",
+              "additional_image_label": "点击这里查看Planet退款柜台",
+              "text": "安检后在Planet退税柜台领取您的退税款",
+              "description": "通过机场安检后，经过免税店。Planet柜台位于Sheridan酒吧的右侧，对面是WHSmith。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等于或超过2,000欧元的购买，所有购物者必须亲自获得海关印章，并保持物品可供检查。英国居民：购超过等值390英镑的商品的增值税退税受到限制。请访问我们的机场服务台或r <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们s</a> 以获得帮助。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "kerry-airport",
+          "name": "Kerry Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/kerry.png",
+              "additional_image_label": "点击这里查看Planet信箱",
+              "text": "将您的退税单投入Planet投递箱",
+              "description": "通过机场安检后，经过购物区。Planet 投递箱在左手边，大约距离门 10 米.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等值 €2,000 或以上的购买，所有购物者必须亲自获得海关盖章，并保持物品可供检查。英国居民：增值税退税限制于等值超过 £390 的购买。请访问我们的机场服务台或 <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们</a> 以获得帮助。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "cork-airport",
+          "name": "Cork Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/cork.png",
+              "additional_image_label": "点击这里查看Planet信箱",
+              "text": "将您的退税单投入Planet投递箱",
+              "description": "通过机场安检后，经过购物区。Planet 投递箱在右边，靠近女洗手间。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等于或超过2,000欧元的购买，所有购物者必须亲自获得海关印章，并保持物品可供检查。英国居民：购超过等值390英镑的商品的增值税退税受到限制。请访问我们的机场服务台或<a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们</a> 以获得帮助。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "ireland-west-(knock)-airport",
+          "name": "Ireland West (Knock) Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/ireland-west.jpg",
+              "additional_image_label": "点击这里查看Planet信箱",
+              "text": "将您的退税单投入Planet投递箱",
+              "description": "机场安检后，出发区域免税商店收银台旁。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等于或超过2,000欧元的购买，所有购物者必须亲自获得海关印章，并保持物品可供检查。英国居民：购超过等值390英镑的商品的增值税退税受到限制。请访问我们的机场服务台或 <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们</a> 以获得帮助.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "departure-by-ship",
+          "name": "Departure by ship",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "在Planet Tax Free退税表格上填写购物者的所有信息",
+              "description": "确保在Planet Tax Free表格上填写客户所有信息，包括姓名、地址、国家、欧盟抵达和离开的日期、护照号码、电子邮件、信用卡号码以及购物者签名。"
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2d.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在渡轮或邮轮港口获取海关批准",
+              "description": "如果海关无法提供服务，请联系您的渡轮或邮轮上的客舱服务团队。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "高价值购买和英国居民的注意事项",
+              "description": "对于等于或超过2,000欧元的购买，所有购物者必须亲自获得海关印章，并保持物品可供检查。英国居民：购超过等值390英镑的商品的增值税退税受到限制。请访问我们的机场服务台或 <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">联系我们</a> 以获得帮助.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "法国": {
+      "code": "fr",
+      "airports": [
+        {
+          "id": "paris-charles-de-gaulle-t1",
+          "name": "Paris-Charles de Gaulle Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image1.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T1航站楼，第2层出发–在6号值机柜台旁。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2b",
+          "name": "Paris-Charles de Gaulle Terminal 2B",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image2.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2B航站楼，0层到达 – 靠近到达门。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2c",
+          "name": "Paris-Charles de Gaulle Terminal 2C",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image3.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2C航站楼，第1层到达–靠近到达出口。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2d",
+          "name": "Paris-Charles de Gaulle Terminal 2D",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image4.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2D航站楼，1层出发 – 在4号值机柜台旁。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2e",
+          "name": "Paris-Charles de Gaulle Terminal 2E",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image5.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2E航站楼，2层出发 – 靠近值机柜台3。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2f",
+          "name": "Paris-Charles de Gaulle Terminal 2F",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image6.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2F航站楼，0层到达 – 靠近航站楼唯一的到达门。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t3",
+          "name": "Paris-Charles de Gaulle Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image7.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T3号航站楼，到达层----在出租车站入口处。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-orly-t1-2",
+          "name": "Paris-Orly Terminal 1-2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image8.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "航站楼 T1-2，1 层出发 – 靠近 21d 登机口。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-orly-t3",
+          "name": "Paris-Orly Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image9.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T3号航站楼，0层 抵达 – 近抵达3区。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-orly-t4",
+          "name": "Paris-Orly Terminal 4",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image10.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T4号航站楼，0层——靠近46d登机口。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-beauvais",
+          "name": "Paris-Beauvais",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image20.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T1号航站楼到达层——靠近出口和出租车站。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lyon-saint-exupéry-t1",
+          "name": "Lyon-Saint-Exupéry Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image11.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T1号航站楼，B厅到达区，靠近乘客出口.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lyon-saint-exupéry-t2",
+          "name": "Lyon-Saint-Exupéry Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image12.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2号航站楼，A厅到达区，靠近乘客门出口",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "basel-mulhouse-freiburg",
+          "name": "Basel-Mulhouse-Freiburg",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image13.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "法国航班候机区，3楼出发大厅。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "biarritz-airport",
+          "name": "Biarritz Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "出发大厅（24小时全天候开放）",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "marseille-provence",
+          "name": "Marseille Provence",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image14.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T1号航站楼，A厅，0层——穿过自助值机亭后面的走廊。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "nice-côte-d'azur-t1",
+          "name": "Nice Côte d'Azur Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image15.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T1号航站楼 – 靠近到达门A2。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "nice-côte-d'azur-t2",
+          "name": "Nice Côte d'Azur Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image16.jpeg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "T2号航站楼 – 靠近到达门A3。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bordeaux-hall-a",
+          "name": "Bordeaux Hall A",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image17.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "A航厅出发层——在值机柜台对面。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bordeaux-hall-b",
+          "name": "Bordeaux Hall B",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image18.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "B航厅出发层——在无人陪伴未成年人的区域旁边。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "toulouse",
+          "name": "Toulouse",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image19.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "D航厅，靠近到达层的4号门",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "eurotunnel",
+          "name": "Eurotunnel",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "出发前：海关&值机指南",
+              "description": "在获得海关印章之前不要使用您的货物，因为它们可能需要接受检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image21.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "42号出口“海底隧道”。跟随指示牌前往“乘客大楼”。条形码扫描器位于乘客大楼内。如遇技术问题，海关办公室位于前方稍远处。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-gare-du-nord",
+          "name": "Paris Gare du Nord",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "出发前：海关&值机指南",
+              "description": "提前到达火车站，因为排队可能会导致延误。在获得海关盖章之前，不要使用或办理货物托运，因为这些货物可能需要接受检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image22.jpeg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "在安检和边境警察之后，在欧洲之星出发休息室里。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "geneva-train-station",
+          "name": "Geneva Train Station",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "出发前：海关&值机指南",
+              "description": "请提前到达，因为排队可能会导致延误。在获得海关盖章之前，请勿使用您的货物，因为它们可能需要接受检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image23.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "当您到达时，在车站内的法国海关服务台进行验证（每天早上6:30至晚上6:30有人值班）。验证自助终端通常仅对来自巴黎的TGV Lyria列车开放。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "geneva-airport-t1",
+          "name": "Geneva Airport Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image24.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "遵循指向“法国区”的标志。您将到达通往F登机口的走廊，法国海关办公室位于走廊尽头。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上  <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "basel-train-station",
+          "name": "Basel Train Station",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "出发前：海关&值机指南",
+              "description": "请提前到达，因为排队可能会导致延误。在获得海关盖章之前，请勿使用您的货物，因为它们可能需要接受检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image25.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "开放时间为周一至周五上午8:00至下午4:00。前往“Douanes”办公室办理法国表格，该办公室位于站台上，来自法国的列车出口处。不要前往“Zoll”，因为瑞士海关无法验证欧盟退税单。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "dropboxes",
+          "name": "Dropboxes",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "飞行前：海关&值机指南",
+              "description": "请提前抵达机场，因为排队可能会导致延误。在获得海关盖章之前，请勿使用或托运您的物品，因为这些物品可能需要进行检查。"
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image26.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在Pablo自助服务亭获得海关批准",
+              "description": "也可以通过国家邮政寄送您的退税单",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "如何获取您的退税款",
+              "description": "如果您在店内提供了您的卡，无需进一步操作，您将自动获得付款。如果您无法获得现金退款，请通过我们的购物者门户安全地添加卡信息。如果您无法连接上 <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, 在退税单上写下您的卡号，并通过Planet投递箱或邮筒返还。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "奥地利": {
+      "code": "at",
+      "airports": [
+        {
+          "id": "vienna",
+          "name": "Vienna",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/austria/step1-at.svg",
+              "text": "完成您的退税表格",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息 <a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/austria/step2a-at.svg",
+              "additional_image": "/airport-images/austria/vienna-a.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "将您的行李带到 DEV 自助服务终端<span class='underline'>办理登记手续前</span>",
+              "description": "如果无法添加，请提交验证请求并<strong>将缺失的文件带到验证台</strong> 如果前台没人，请使用礼宾电话或拨打 +43 66488384818 <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>点击这里查看如何使用自助服务亭</a>",
+              "alt_animation": "",
+              "alt_image": "/images/austria/step2b-at.svg",
+              "alt_text": "将您的物品带到DEV 自助服务机<span class='underline'>办理登记手续后</span>",
+              "alt_description": "在 DEV 自助服务机扫描您的护照以检查您的凭证。如果有任何凭证丢失，请使用“添加凭证”选项将其添加。如果无法添加，请提交验证请求并将缺失的文件带到验证台。<a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>点击这里查看如何使用自助服务亭</a>",
+              "alt_additional_image": "/airport-images/austria/vienna-b.png",
+              "alt_additional_image_label": "点击这里查看位置"
+            },
+            {
+              "animation": "",
+              "image": "/images/austria/step3-at.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还已盖章的退税单",
+              "description": "使用Planet信封并将其投递到Planet投递箱或官方邮筒。拍照留作记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "荷兰": {
+      "code": "nl",
+      "airports": [
+        {
+          "id": "schiphol",
+          "name": "Schiphol",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/netherlands/step1-nl.svg",
+              "text": "完成您的退税表格",
+              "description": "请提供您的姓名、地址、护照和卡号，以及商店收据——或通过我们的方式安全添加卡片信息<a target='_blank' href='https://shopperportal.weareplanet.com/'>购物者门户</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/netherlands/step2a-nl.svg",
+              "additional_image": "/airport-images/netherlands/schiphol-a.png",
+              "additional_image_label": "点击这里查看位置",
+              "text": "将您的行李带至海关",
+              "description": "在办理登机手续之前，请将您的行李带到出发3号口岸海关（安检前）进行检查和验证。",
+              "alt_animation": "",
+              "alt_image": "/images/netherlands/step2b-nl.svg",
+              "alt_text": "护照检查后前往海关",
+              "alt_description": "请将您的手提行李带到3号休息室的海关办公室（安检后）进行验证。",
+              "alt_additional_image": "/airport-images/netherlands/schiphol-b.png",
+              "alt_additional_image_label": "点击这里查看位置"
+            },
+            {
+              "animation": "",
+              "image": "/images/netherlands/step3-nl.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还已盖章的退税单",
+              "description": "使用Planet信封并将其投入Planet投递箱（在Planet柜台旁边）或官方邮筒。拍下盖章退税单的照片以作记录。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ],
+          "country_specific_flow": {
+            "has_two_baggage_flows": true,
+            "steps": [
+              {
+                "image": "/images/netherlands/custom/step1-nl.svg",
+                "text": "获取必需的荷兰海关增值税应用<a target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline text-teal-200\" href=\"https://apps.apple.com/no/app/nl-customs-vat/id1592523001\">在Apple 应用商店 下载APP </a> - <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline text-teal-200\" href=\"https://play.google.com/store/apps/details?id=nl.belastingdienst.mvt.reiziger.pub\">在 Google Play下载 </a>",
+                "description": "❗ 该APP应用程序是获取海关验证的必需条件。没有验证 = 无法退款。 <br/>通过扫描护照在应用程序中注册。您将在APP应用程序中看到您的购买清单。输入您的旅行信息。"
+              },
+              {
+                "image": "/images/netherlands/custom/step2a-nl.svg",
+                "text": "将您的物品带到海关区域",
+                "description": "在托运行李前，请将您的物品带到出发3号口的海关（安检前）进行检查和数字验证<br/> ⚠️准备好移动APP应用程序。",
+                "additional_image": "/airport-images/netherlands/schiphol-a.png",
+                "alt_image": "/images/netherlands/custom/step2b-nl.svg",
+                "alt_text": "将您的物品带到海关区域",
+                "alt_description": "请将您随身携带的物品带到3号休息室（安检后）的海关进行检查和数字验证。 <br/> ⚠️准备好移动APP应用程序。",
+                "alt_additional_image": "/airport-images/netherlands/schiphol-b.png"
+              },
+              {
+                "image": "/images/netherlands/custom/step3a-nl.svg",
+                "text": "提交验证请求",
+                "description": "🛃 站在海关附近时，打开<strong>蓝牙和位置</strong> 在你的手机上。打开荷兰海关APP VAT退税应用，点击<strong>开始验证</strong>, 允许所请求的权限，然后点击<strong>提交</strong>."
+              },
+              {
+                "image": "/images/netherlands/custom/step3b-nl.svg",
+                "text": "提交验证请求",
+                "description": "✅绿色勾号表示您的验证已通过，流程已完成。 <br> ⛔ 如果被要求接受检查，您必须将物品交给海关官员以完成验证过程。"
+              },
+              {
+                "image": "/images/netherlands/step3-nl.svg",
+                "text": "如何获得您的退税款",
+                "description": "如果您在店内提供了您的卡，则无需进一步操作。一旦您的验证被Planet处理，您将自动收到退款。否则，请在退税单上填写您的卡号，并通过Planet投递箱或邮筒寄回。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "捷克": {
+      "code": "cz",
+      "airports": [
+        {
+          "id": "prague",
+          "name": "Prague",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step1-cz.svg",
+              "text": "完成您的退税表格",
+              "description": "确保在Planet Tax Free表格上填写您的个人信息——包括您的姓名、家庭住址、护照和卡号。"
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step2b-cz.svg",
+              "additional_image": "/airport-images/czechrepublic/prague.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在办理登机手续之前，请前往T1号航站楼出发大厅的海关",
+              "description": "携带您的货物。海关官员将核对您的文件并在退税单上盖章。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step3-cz.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还已盖章的退税单",
+              "description": "使用Planet信封并将其投入Planet投递箱或公共邮筒。拍下您的退税单和验证确认的照片以备存档。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ],
+          "country_specific_flow": {
+            "has_two_baggage_flows": false,
+            "steps": [
+              {
+                "image": "/images/czechrepublic/step1-cz.svg",
+                "text": "填写完成退税单",
+                "description": "确保在Planet Tax Free退税单上填写您的个人信息——包括您的姓名、家庭住址、护照和卡号。"
+              },
+              {
+                "image": "/images/czechrepublic/step2a-cz.svg",
+                "text": "在办理登机手续前，请前往T1号航站楼出发大厅的海关自助服务机",
+                "description": "携带您的物品。 在自助服务机上扫描您的护照，输入您的航班号，并扫描退税单上的条形码。 自助服务机将打印验证确认或引导您前往海关。\n\n如果您的退税单未被识别，请到海关柜台进行盖章。",
+                "additional_image": "/airport-images/czechrepublic/prague.jpg",
+                "alt_image": "",
+                "alt_text": "",
+                "alt_description": "",
+                "alt_additional_image": ""
+              },
+              {
+                "image": "/images/czechrepublic/step3-cz.svg",
+                "text": "返还盖章的退税单",
+                "description": "使用Planet信封并将其投入Planet投递箱或公共邮筒。请拍照留存您的退税单和验核凭证。"
+              }
+            ]
+          }
+        },
+        {
+          "id": "其他机场",
+          "name": "其他机场",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step1-cz.svg",
+              "text": "完成您的退税表格",
+              "description": "确保在Planet Tax Free表格上填写您的个人信息——包括您的姓名、家庭住址、护照和卡号。"
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step2b-cz.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在您最后的欧盟出境点前往海关获取手动盖章\"",
+              "description": "携带您的货物。海关官员将核对您的文件并在退税单上盖章。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step3-cz.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "返还已盖章的退税单",
+              "description": "使用Planet信封并将其投入Planet投递箱或公共邮筒。拍下您的退税单和验证确认的照片以备存档。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "芬兰": {
+      "code": "fi",
+      "airports": [
+        {
+          "id": "helsinki-vantaa-international-airport",
+          "name": "Helsinki-Vantaa International Airport",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/finland/step1-fl.svg",
+              "text": "填写完成您的退税单",
+              "description": "请在 Planet Tax Free 退税单上填写您的个​​人信息，包括您的姓名、家庭住址、护照号码和卡号。"
+            },
+            {
+              "animation": "",
+              "image": "/images/finland/step2a-fl.svg",
+              "additional_image": "/airport-images/finland/helsinki-a.jpg",
+              "additional_image_label": "点击查看验证点",
+              "text": "办理登机手续前，请前往 Planet 服务台或海关办公室为您的退税单盖章。",
+              "description": "Planet服务台和海关办公室位于到达大厅，出租车候车点旁边。如果Planet服务台关闭，请使用海关服务台的公用电话，联系海关工作人员。请提前准备好货物以备查验。",
+              "alt_animation": "",
+              "alt_image": "/images/finland/step2b-fl.svg",
+              "alt_text": "通过安检后前往海关",
+              "alt_description": "请前往29号登机口旁的海关柜台进行货物检查和海关验证。您可以使用柜台上的公用电话呼叫海关人员。 <span style=\"color:Red;\">申根区以外没有海关柜台—您必须在护照检查前完成所有手续。</span>",
+              "alt_additional_image": "/airport-images/finland/helsinki-b.jpg",
+              "alt_additional_image_label": "点击查看验证点"
+            },
+            {
+              "animation": "",
+              "image": "/images/finland/step3a-fl.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "将您盖章后的退税单交还至Planet",
+              "description": "请将已加盖海关章的退税单交回至 Planet 服务柜台，或投递至 Planet 投递箱. 请为您的退税单和验证确认文件拍照留存。\n 您可以在<a target='_blank' href='https://europe-taxfree.planetpayment.com/MyAccount/Login.aspx'>“我的账户” (My Account)</a>中追踪芬兰退税单的退税状态。",
+              "alt_animation": "",
+              "alt_image": "/images/finland/step3b-fl.svg",
+              "alt_text": "将您盖章后的退税单交还至Planet",
+              "alt_description": "请使用 Planet 信封，并将退税单投递到海关办公室旁的 Planet 投递箱。或者，您也可以将退税单邮寄至 Planet Payment, 39 Domaniewska, 02-672, Warsaw （华沙）, Poland（波兰）。请为您的退税单和验证确认文件拍照留存。 您可以在<a target='_blank' href='https://europe-taxfree.planetpayment.com/MyAccount/Login.aspx'>“我的账户” (My Account)</a>中追踪芬兰退税单的退税状态。",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "希腊": {
+      "code": "gr",
+      "airports": [
+        {
+          "id": "athens-airport",
+          "name": "Athens Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/greece/step1-gr.svg",
+              "text": "填写完成您的退税单",
+              "description": "请提供您的姓名、地址、护照和卡号，请托妥善保管购物收据。"
+            },
+            {
+              "animation": "",
+              "image": "/images/greece/step2-gr.svg",
+              "additional_image": "/airport-images/greece/athens-a.jpg",
+              "additional_image_label": "点击这里查看海关位置",
+              "text": "办理登机手续前，请前往海关办公室，为您的退税单盖章。",
+              "description": "海关办公室位于出发区1楼，61号值机柜台（公共区域）。请准备好您的物品以备查验。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/greece/step3-gr.svg",
+              "additional_image": "/airport-images/greece/athens-b.jpg",
+              "additional_image_label": "点击此处查看投递箱",
+              "text": "将已盖章的退税单寄回至Planet",
+              "description": "请使用 Planet 信封，并将您的文件放入 Planet 投递箱内，位于护照检查后，Onexchange 服务台前，免税店前。\n或者，您可以将退税单邮寄至 Planet Payment，地址：39 Domaniewska, 02-672, Warsaw （华沙）, Poland（波兰），请为已盖章的退税单拍照留存。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "丹麦": {
+      "code": "dk",
+      "airports": [
+        {
+          "id": "billund-airport",
+          "name": "Billund Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/denmark/step1-dk.svg",
+              "text": "填写完成您的退税单",
+              "description": "请在 Planet Tax Free 退税单上填写您的个​​人信息，包括您的姓名、家庭住址、护照号码和卡号。"
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step2a-dk.svg",
+              "additional_image": "/airport-images/denmark/billund.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在办理登机手续前，请前往海关办公室为您的退税单盖章。",
+              "description": "海关办公室位于一层，靠近到达出口。<span style=\"color:Red;\">安检之后没有海关办公室。</span>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step3a-dk.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "获取您的退税",
+              "description": "请在Global Exchange领取您的退税（位于出发区2层，安检之后）。您也可以将盖有海关章的退税单邮寄至Planet Payment, 波兰，华沙，Domaniewska街39号，邮编02-672，以便将退款金额返还至您的银行卡。请为海关盖章的退税单拍照留存。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "copenhagen-airport",
+          "name": "Copenhagen Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/denmark/step1-dk.svg",
+              "text": "填写完成您的退税单",
+              "description": "请在 Planet Tax Free 退税单上填写您的个​​人信息，包括您的姓名、家庭住址、护照号码和卡号。"
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step2b-dk.svg",
+              "additional_image": "/airport-images/denmark/copenhagen.jpg",
+              "additional_image_label": "点击这里查看位置",
+              "text": "在办理登机手续前，请前往Planet柜台或海关办公室为您的退税单盖章。",
+              "description": "Planet 柜台位于 SAS 服务点旁，位于T2号航站楼和T3号航站楼之间。对于购买 <span style=\"color:Red;\">总额超过 25,000 丹麦克朗的物品</span> 以及在丹麦、瑞典或挪威以外开具的退税单，您必须在 <span style=\"color:Red;\">T3号航站楼的海关办公室</span> 盖章。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step3b-dk.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "在Planet柜台领取您的退款",
+              "description": "如果柜台关闭，请将盖海关章的退税单投入Planet Payment信箱，以便退款至您的银行卡。中转旅客或在安检后购物的旅客，可前往Forex Airside或Prosegur Airside（3号航站楼/3号登机廊桥）。或者，将盖海关章的退税单邮寄至Planet Payment。请保留盖海关章的退税单照片副本备用。",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

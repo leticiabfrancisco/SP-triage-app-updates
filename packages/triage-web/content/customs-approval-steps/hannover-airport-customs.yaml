@@ -1,0 +1,26 @@
+slug: hannover-airport-customs
+locationCode: hannover-airport
+steps:
+  - heading:
+      en: Bring your tagged bag to Customs
+      fr: Apportez votre bagage étiqueté aux douanes
+      de: Bringen Sie Ihr markiertes Gepäck zum Zoll
+      es: Lleve su equipaje etiquetado a Aduanas
+      it: Porta il tuo bagaglio etichettato alla Dogana
+      pt: Traga a sua bagagem etiquetada para a Alfândega
+    description:
+      en: "<span class=\"font-bold text-highlighted-red\">Bring your luggage to Customs</span> at <strong>Terminal C Departure (Before security) Check-In</strong> for inspection and stamping."
+      fr: "<span class=\"font-bold text-highlighted-red\">Apportez vos bagages aux douanes</span> au <strong>Terminal C Départs (Avant la sécurité) Enregistrement</strong> pour inspection et estampillage."
+      de: "<span class=\"font-bold text-highlighted-red\">Bringen Sie Ihr Gepäck zum Zoll</span> in <strong>Terminal C Abflug (vor der Sicherheitskontrolle) Check-In</strong> zur Inspektion und Abstempelung."
+      es: "<span class=\"font-bold text-highlighted-red\">Lleve su equipaje a Aduanas</span> en la <strong>Terminal C Salidas (Antes de seguridad) Check-In</strong> para inspección y sellado."
+      it: "<span class=\"font-bold text-highlighted-red\">Porta il tuo bagaglio alla Dogana</span> al <strong>Terminal C Partenze (Prima della sicurezza) Check-In</strong> per l'ispezione e la timbratura."
+      pt: "<span class=\"font-bold text-highlighted-red\">Traga a sua bagagem para a Alfândega</span> no <strong>Terminal C Partidas (Antes da segurança) Check-In</strong> para inspeção e carimbo."
+    image: /images/customs-approval/hannover-airport-customs/step-2c.svg
+    referenceImage: /images/customs-approval/hannover-airport-customs/hannover.png
+    referenceImageLabel:
+      en: Click here to see the customs location
+      fr: "Cliquez ici pour voir l'emplacement des douanes"
+      de: Klicken Sie hier, um den Zollstandort anzuzeigen
+      es: Haga clic aquí para ver la ubicación de aduanas
+      it: Clicca qui per vedere la posizione della dogana
+      pt: Clique aqui para ver a localização da alfândega

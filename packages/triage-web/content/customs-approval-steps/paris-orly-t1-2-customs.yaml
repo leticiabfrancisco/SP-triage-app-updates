@@ -1,0 +1,26 @@
+slug: paris-orly-t1-2-customs
+locationCode: paris-orly-t1-2
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 1-2, Level 1 Departures – near Gate 21d.
+      fr: Terminal 1-2, niveau 1 départs - près de la porte 21d.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 1-2, Ebene 1 Abflüge – in der Nähe von Tor 21d.
+      es: Terminal 1-2, Nivel 1 Salidas – cerca de la Puerta 21d.
+      it: Terminal 1-2, Livello 1 Partenze – vicino al Gate 21d.
+      pt: Terminal 1-2, Nível 1 Partidas – perto do Portão 21d.
+    image: /images/customs-approval/paris-orly-t1-2-customs/step-2.svg
+    referenceImage: /images/customs-approval/paris-orly-t1-2-customs/image8.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

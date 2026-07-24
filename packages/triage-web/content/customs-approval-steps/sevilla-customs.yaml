@@ -1,0 +1,28 @@
+slug: sevilla-customs
+locationCode: sevilla
+steps:
+  - heading:
+      en: "Get Customs approval at DIVA kiosk"
+      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
+      de: "Holen Sie die Zollgenehmigung am DIVA Kiosk ein"
+      es: "Obtén la aprobación de aduanas en el quiosco DIVA"
+      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
+      pt: "Obtenha a aprovação da Alfândega no quiosque DIVA"
+      ar: "Get Customs approval at DIVA kiosk"
+    description:
+      en: "<strong>Departures area</strong>, ground floor, in front of check-in desk area"
+      fr: "<strong>Zone des départs</strong>, rez-de-chaussée, devant la zone des comptoirs d'enregistrement"
+      de: "<strong>Abflugbereich</strong>, Erdgeschoss, vor dem Check-in Bereich"
+      es: "<strong>Zona de salidas</strong>, planta baja, frente a los mostradores de facturación"
+      it: "<strong>Area Partenze</strong>, piano terra, di fronte all'area dei banchi check-in"
+      pt: "<strong>Área de Partidas</strong>, térreo, em frente à área de check-in"
+      ar: "<strong>Departures area</strong>, ground floor, in front of check-in desk area"
+    referenceImage: /images/customs-approval/sevilla-customs/referenceImage.jpg
+    referenceImageLabel:
+      en: "Click here to see the DIVA kiosk"
+      fr: "Cliquez ici pour voir le kiosque DIVA"
+      de: "Klicken Sie hier, um den DIVA Kiosk zu sehen"
+      es: "Haz click aqui para ver el quiosco DIVA"
+      it: "Clicca qui per vedere il chiosco DIVA"
+      pt: "Clique aqui para ver o quiosque DIVA"
+      ar: "Click here to see the DIVA kiosk"

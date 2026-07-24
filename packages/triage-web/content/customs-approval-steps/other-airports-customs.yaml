@@ -1,0 +1,16 @@
+slug: other-airports-customs
+locationCode: other-airports
+steps:
+  - heading:
+      en: Go to Customs at your last EU departure point to get a manual stamp
+      fr: "Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel"
+      de: Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten
+      es: Diríjase a la Aduana de su último punto de salida de la UE para obtener un sello manual.
+      pt: Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual
+    description:
+      en: Bring your goods with you. The Customs officer will verify your documents and stamp your form. ​
+      fr: "Vous devez avoir vos articles avec vous. L'agent douanier va vérifier vos documents ainsi que vos articles pour valider par un tampon physique vos brodereaux."
+      de: Bringen Sie Ihre Waren mit. Der Zollbeamte wird Ihre Dokumente prüfen und Ihr Formular abstempeln.
+      es: Traiga sus mercancías consigo. El funcionario de Aduanas verificará sus documentos y sellará su formulario. ​
+      pt: Leve os produtos consigo. O agente da Alfândega irá verificar os seus documentos e carimbar o seu formulário.
+    image: /images/customs-approval/other-airports-customs/step2b-cz.svg

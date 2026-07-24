@@ -1,0 +1,49 @@
+slug: vienna-customs
+locationCode: vienna
+steps:
+  - heading:
+      en: "Bring your luggage to DEV kiosk <span class='underline'>before check-in</span>"
+      fr: "Apportez vos bagages au kiosque DEV <span class='underline'>avant l'enregistrement</span>"
+      de: "Bringen Sie Ihr Gepäck zum DEV-Kiosk <span class='underline'>vor dem Check-in</span>"
+      es: "Lleva tu equipaje al quiosco DEV <span class='underline'>antes del check-in</span>"
+      it: "Porta il tuo bagaglio al chiosco DEV <span class='underline'>prima del check-in</span>"
+      pt: "Leve sua bagagem ao quiosque DEV <span class='underline'>antes do check-in</span>"
+    description:
+      en: "Scan your passport at the DEV Kiosk to check your vouchers. If any are missing, use the 'Add Voucher' option to include them. If unable to add, submit a validation request and <strong>bring the missing document to the validation desk.</strong> If there's no one at the desk, use the courtesy phone or call +43 66488384818 <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Click here to see how to use the kiosk</a>"
+      fr: "Scannez votre passeport au kiosque DEV pour vérifier vos bons. S'il en manque, utilisez l'option 'Ajouter un bon' pour les inclure. Si vous ne pouvez pas les ajouter, soumettez une demande de validation et <strong>apportez le document manquant au bureau de validation.</strong> Si personne n'est présent à l'accueil, utilisez le téléphone de service ou appelez le +43 66488384818. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Cliquez ici pour voir comment utiliser le kiosque</a>"
+      de: "Scannen Sie Ihren Reisepass am DEV‑Kiosk, um Ihre Gutscheine zu überprüfen.\nSollten Gutscheine fehlen, nutzen Sie die Option „Tax Free Formulare hinzufügen“, um diese zu ergänzen.\nIst das Hinzufügen nicht möglich, senden Sie bitte eine Validierungsanfrage und <strong>bringen Sie das fehlende Dokument zum Validierungsschalter.</strong> Sollte dort kein Personal anwesend sein, nutzen Sie bitte das Service-Telefon oder rufen Sie die Nummer +43 664 88384818 an.<a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Klicken Sie hier, um zu erfahren, wie der Kiosk verwendet wird</a>"
+      es: "Escanea tu pasaporte en el quiosco DEV para verificar tus vales. Si falta alguno, usa la opción 'Agregar ' para incluirlo. Si no puedes agregarlo, envía una solicitud de validación y <strong>lleva el documento faltante al mostrador de validación.</strong> Si no hay nadie en el mostrador, utilice el teléfono de cortesía o llame al +43 66488834818. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Haz clic aquí para ver cómo usar el kiosco</a>"
+      it: "Scansiona il tuo passaporto al chiosco DEV per controllare i tuoi voucher. Se ne manca qualcuno, usa l'opzione 'Aggiungi voucher' per includerli. Se non riesci ad aggiungerli, invia una richiesta di validazione e <strong>porta il documento mancante al banco di validazione.</strong> <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Clicca qui per vedere come usare il kiosk</a>"
+      pt: "Faça a leitura do seu passaporte no quiosque DEV para verificar os seus vouchers. Caso exista algum em falta, utilize a opção “Adicionar voucher” para o incluir. Se não conseguir adicioná-lo, faça um pedido de validação e <strong> leve o documento em falta ao balcão de validação.</strong> Caso não esteja nenhum agente no balcão, utilize o telefone disponível: +43 664 88384818. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Clique aqui para ver como usar o quiosque</a>"
+    image: /images/customs-approval/vienna-customs/step2a-at.svg
+    referenceImage: /images/customs-approval/vienna-customs/vienna-a.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização
+  - heading:
+      en: "Bring your Items to DEV kiosk <span class='underline'>after check-in</span>"
+      fr: "Apportez vos articles au kiosque DEV <span class='underline'>après l'enregistrement</span>"
+      de: "Bringen Sie Ihre Artikel zum DEV-Kiosk <span class='underline'>nach dem Check-in</span>"
+      es: "Lleva tus artículos al quiosco DEV <span class='underline'>después del check-in</span>"
+      it: "Porta i tuoi articoli al chiosco DEV <span class='underline'>dopo il check-in</span>"
+      pt: "Leve seus itens ao quiosque DEV <span class='underline'>após o check-in</span>"
+    description:
+      en: "Scan your passport at the DEV Kiosk to check your vouchers. If any are missing, use the 'Add Voucher' option to include them. If unable to add, submit a validation request and <strong>bring the missing document to the validation desk.</strong> If there's no one at the desk, use the courtesy phone or call +43 66488384818 <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Click here to see how to use the kiosk</a>"
+      fr: "Scannez votre passeport au kiosque DEV pour vérifier vos bons. S'il en manque, utilisez l'option 'Ajouter un bon' pour les inclure. Si vous ne pouvez pas les ajouter, soumettez une demande de validation et <strong>apportez le document manquant au bureau de validation.</strong> Si personne n'est présent à l'accueil, utilisez le téléphone de service ou appelez le +43 66488384818. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Cliquez ici pour voir comment utiliser le kiosque</a>"
+      de: "Scannen Sie Ihren Reisepass am DEV‑Kiosk, um Ihre Gutscheine zu überprüfen.\nSollten Gutscheine fehlen, nutzen Sie die Option „Tax Free Formulare hinzufügen“, um diese zu ergänzen.\nIst das Hinzufügen nicht möglich, senden Sie bitte eine Validierungsanfrage und <strong>bringen Sie das fehlende Dokument zum Validierungsschalter.</strong> Sollte dort kein Personal anwesend sein, nutzen Sie bitte das Service-Telefon oder rufen Sie die Nummer +43 664 88384818 an.<a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Klicken Sie hier, um zu erfahren, wie der Kiosk verwendet wird</a>"
+      es: "Escanea tu pasaporte en el quiosco DEV para verificar tus vales. Si falta alguno, usa la opción 'Agregar ' para incluirlo. Si no puedes agregarlo, envía una solicitud de validación y <strong>lleva el documento faltante al mostrador de validación.</strong> Si no hay nadie en el mostrador, utilice el teléfono de cortesía o llame al +43 66488834818. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Haz clic aquí para ver cómo usar el kiosco</a>"
+      it: "Scansiona il tuo passaporto al Kiosk DEV per controllare i tuoi voucher. Se ne manca qualcuno, usa l'opzione \"Aggiungi voucher\" per includerlo. Se non riesci ad aggiungerlo, invia una richiesta di convalida e porta il documento mancante al banco di convalida. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Clicca qui per vedere come usare il kiosk</a>"
+      pt: "Escaneie seu passaporte no quiosque DEV para verificar seus vouchers. Se algum estiver faltando, use a opção 'Adicionar voucher' para incluí-lo. Se não conseguir adicionar, envie uma solicitação de validação e <strong>leve o documento faltante ao balcão de validação.</strong> Se não houver ninguém no balcão, utilize o telefone de cortesia ou ligue para +43 664 88384818. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Clique aqui para ver como usar o quiosque</a>"
+    image: /images/customs-approval/vienna-customs/step2b-at.svg
+    referenceImage: /images/customs-approval/vienna-customs/vienna-b.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

@@ -1,0 +1,38 @@
+country: es
+locations:
+  - code: alicante
+    name: Alicante
+    locationType: airport
+  - code: barcelona-t1
+    name: Barcelona Terminal 1
+    locationType: airport
+  - code: barcelona-t2
+    name: Barcelona Terminal 2
+    locationType: airport
+  - code: bilbao
+    name: Bilbao
+    locationType: airport
+  - code: madrid-t1
+    name: Madrid Terminal 1
+    locationType: airport
+  - code: madrid-t2
+    name: Madrid Terminal 2
+    locationType: airport
+  - code: madrid-t4
+    name: Madrid Terminal 4
+    locationType: airport
+  - code: malaga
+    name: Malaga
+    locationType: airport
+  - code: other-es
+    name: Other (Spain)
+    locationType: other
+  - code: palma-de-mallorca
+    name: Palma de Mallorca
+    locationType: airport
+  - code: sevilla
+    name: Sevilla
+    locationType: airport
+  - code: valencia
+    name: Valencia
+    locationType: airport

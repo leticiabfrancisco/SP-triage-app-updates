@@ -1,0 +1,15 @@
+packages:
+  - 'packages/*'
+allowBuilds:
+  core-js: true
+  esbuild: true
+  svelte-preprocess: true
+onlyBuiltDependencies:
+  - core-js
+  - esbuild
+  - svelte-preprocess
+overrides:
+  # htmlparser2@11+ is ESM-only, but sanitize-html still require()s it as
+  # CommonJS -> ERR_REQUIRE_ESM at runtime under Vercel's Node adapter.
+  # 10.1.0 is the last dual CJS/ESM release.
+  htmlparser2: 10.1.0

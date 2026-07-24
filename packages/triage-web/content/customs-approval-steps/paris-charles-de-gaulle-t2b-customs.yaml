@@ -1,0 +1,26 @@
+slug: paris-charles-de-gaulle-t2b-customs
+locationCode: paris-charles-de-gaulle-t2b
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 2B, Level 0 Arrivals – near the arrivals door
+      fr: Terminal 2B, niveau 0 arrivées - près de la porte des arrivées.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 2B, Ebene 0 Ankunft – in der Nähe des Ankunftstors.
+      es: Terminal 2B, Nivel 0 Llegadas – cerca de la puerta de llegadas.
+      it: Terminal 2B, Livello 0 Arrivi – vicino alla porta degli arrivi.
+      pt: Terminal 2B, Nível 0 Chegadas – perto da porta de chegadas.
+    image: /images/customs-approval/paris-charles-de-gaulle-t2b-customs/step-2.svg
+    referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2b-customs/image2.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

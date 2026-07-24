@@ -1,0 +1,8 @@
+country: dk
+locations:
+  - code: billund-airport
+    name: Billund Airport
+    locationType: airport
+  - code: copenhagen-airport
+    name: Copenhagen Airport
+    locationType: airport

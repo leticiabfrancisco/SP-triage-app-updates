@@ -1,0 +1,26 @@
+{
+  "name": "shopper-integrator",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:api": "pnpm --filter api dev",
+    "dev:triage-web": "pnpm --filter triage-web dev",
+    "dev:up": "docker compose -f docker-compose.dev.yml up -d && pnpm --filter api db:migrate && pnpm --filter api dev",
+    "dev:down": "docker compose -f docker-compose.dev.yml down",
+    "test": "pnpm -r test",
+    "test:e2e:triage-web": "pnpm --filter triage-web test:e2e",
+    "lint": "pnpm -r lint",
+    "build": "pnpm -r build"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  }
+}

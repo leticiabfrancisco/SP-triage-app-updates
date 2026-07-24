@@ -1,0 +1,83 @@
+country: fr
+locations:
+  - code: paris-charles-de-gaulle-t1
+    name: Paris-Charles de Gaulle Terminal 1
+    locationType: airport
+  - code: paris-charles-de-gaulle-t2b
+    name: Paris-Charles de Gaulle Terminal 2B
+    locationType: airport
+  - code: paris-charles-de-gaulle-t2c
+    name: Paris-Charles de Gaulle Terminal 2C
+    locationType: airport
+  - code: paris-charles-de-gaulle-t2d
+    name: Paris-Charles de Gaulle Terminal 2D
+    locationType: airport
+  - code: paris-charles-de-gaulle-t2e
+    name: Paris-Charles de Gaulle Terminal 2E
+    locationType: airport
+  - code: paris-charles-de-gaulle-t2f
+    name: Paris-Charles de Gaulle Terminal 2F
+    locationType: airport
+  - code: paris-charles-de-gaulle-t3
+    name: Paris-Charles de Gaulle Terminal 3
+    locationType: airport
+  - code: paris-orly-t1-2
+    name: Paris-Orly Terminal 1-2
+    locationType: airport
+  - code: paris-orly-t3
+    name: Paris-Orly Terminal 3
+    locationType: airport
+  - code: paris-orly-t4
+    name: Paris-Orly Terminal 4
+    locationType: airport
+  - code: paris-beauvais
+    name: Paris-Beauvais
+    locationType: airport
+  - code: lyon-saint-exupéry-t1
+    name: Lyon-Saint-Exupéry Terminal 1
+    locationType: airport
+  - code: lyon-saint-exupéry-t2
+    name: Lyon-Saint-Exupéry Terminal 2
+    locationType: airport
+  - code: basel-mulhouse-freiburg
+    name: Basel-Mulhouse-Freiburg
+    locationType: airport
+  - code: biarritz-airport
+    name: Biarritz Airport
+    locationType: airport
+  - code: marseille-provence
+    name: Marseille Provence
+    locationType: airport
+  - code: "nice-côte-d'azur-t1"
+    name: "Nice Côte d'Azur Terminal 1"
+    locationType: airport
+  - code: "nice-côte-d'azur-t2"
+    name: "Nice Côte d'Azur Terminal 2"
+    locationType: airport
+  - code: bordeaux-hall-a
+    name: Bordeaux Hall A
+    locationType: airport
+  - code: bordeaux-hall-b
+    name: Bordeaux Hall B
+    locationType: airport
+  - code: toulouse
+    name: Toulouse
+    locationType: airport
+  - code: eurotunnel
+    name: Eurotunnel
+    locationType: airport
+  - code: paris-gare-du-nord
+    name: Paris Gare du Nord
+    locationType: airport
+  - code: geneva-train-station
+    name: Geneva Train Station
+    locationType: airport
+  - code: geneva-airport-t1
+    name: Geneva Airport Terminal 1
+    locationType: airport
+  - code: basel-train-station
+    name: Basel Train Station
+    locationType: airport
+  - code: dropboxes
+    name: Dropboxes
+    locationType: airport

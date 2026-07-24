@@ -1,0 +1,43 @@
+slug: helsinki-vantaa-international-airport-customs
+locationCode: helsinki-vantaa-international-airport
+steps:
+  - heading:
+      en: Prior to check-in, go to Planet desk or Customs office to stamp your Tax Free form
+      fr: Avant l’enregistrement, rendez‑vous au comptoir Planet ou au bureau des douanes pour faire tamponner votre bordereau de détaxe
+      de: Vor dem Check-in gehen Sie bitte zum Planet-Schalter oder zum Zollamt, um Ihr Tax-Free-Formular abstempeln zu lassen.
+      es: Antes de facturar, acércate al mostrador de Planet o a la oficina de Aduanas para que te validen el formulario de devolución de impuestos.
+      pt: Antes do check-in, dirija-se ao balcão Planet ou ao posto da Alfândega para obter o carimbo no seu formulário Tax Free
+    description:
+      en: "Planet desk & Customs office are located in <strong>Arrivals hall</strong>, next to Taxi Point. If Planet desk is closed, use the courtesy phone at the Customs desk to call an officer to you. Have the goods ready for inspection."
+      fr: "Le comptoir Planet et le bureau des douanes se trouvent dans le hall des arrivées, à côté du point taxis.\nSi le comptoir Planet est fermé, utilisez le téléphone de courtoisie au bureau des douanes pour appeler un agent.\nAyez les marchandises prêtes pour l’inspection"
+      de: "Der Planet-Schalter und das Zollamt befinden sich in  <strong>der Ankunftshalle</strong> neben dem Taxistand. Sollte der Planet-Schalter geschlossen sein, können Sie über das kostenlose Telefon am Zollschalter einen Beamten rufen. Bitte halten Sie Ihre Waren zur Kontrolle bereit."
+      es: El mostrador de Planet y la oficina de Aduanas se encuentran en la sala de llegadas, junto a la parada de taxis. Si el mostrador de Planet está cerrado, utilice el teléfono de cortesía que hay en el mostrador de Aduanas para llamar a un agente. Tenga los artículos listos para su inspección.
+      pt: "O balcão Planet e o posto da Alfândega localizam-se na Sala de Chegadas, junto ao ponto de Táxis.\nCaso o balcão Planet se encontre encerrado, utilize o telefone de cortesia disponível no posto da Alfândega para solicitar a presença de um agente.\nTenha os bens disponíveis para inspeção."
+    image: /images/customs-approval/helsinki-vantaa-international-airport-customs/step2a-fl.svg
+    referenceImage: /images/customs-approval/helsinki-vantaa-international-airport-customs/helsinki-a.jpg
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Validierung Punkt anzuzeigen.
+      es: Haz clic para ver el punto de validación
+      pt: Clique aqui para ver a localização da alfândega
+  - heading:
+      en: Go to Customs after Security control
+      fr: Allez au bureau des douanes après le contrôle de sécurité
+      de: Nach der Sicherheitskontrolle gehen Sie zum Zoll.
+      es: Diríjase a la aduana tras pasar el control de seguridad
+      pt: Dirija-se ao posto da Alfândega após o controlo de segurança.
+    description:
+      en: "Please head to Customs desk next to gate 29 for goods inspection and Customs validation. Use the courtesy phone at the desk to call an officer to you. <span style=\"color:Red;\">There is no Customs desk outside Schengen area – you must complete the process <u>before passport control</u>.</span>"
+      fr: "Veuillez vous rendre au bureau des douanes près de la porte 29 pour l'inspection des marchandises et la validation douanière. Utilisez le téléphone de courtoisie au bureau pour appeler un agent. <span style=\"color:Red;\">Il n'y a pas de bureau des douanes en dehors de l'espace Schengen – vous devez effectuer la procédure <u>avant le contrôle des passeports</u>.</span>"
+      de: "Bitte begeben Sie sich zur Zollabfertigung und Warenprüfung zum Zollschalter neben Gate 29. Nutzen Sie das dortige Telefon, um einen Beamten zu rufen. <span style=\"color:Red;\"> Außerhalb des Schengen-Raums gibt es keine Zollschalter – Sie müssen die Abfertigung <u>vor der Passkontrolle abschließen</u>.</span>"
+      es: Diríjase al mostrador de Aduanas situado junto a la puerta 29 para la inspección de mercancías y la validación aduanera. Utilice el teléfono de cortesía del mostrador para llamar a un agente. No hay mostradores de Aduanas fuera del espacio Schengen, debe completar el trámite antes del control de pasaportes.
+      pt: "Dirija-se ao balcão da Alfândega junto à porta n.º 29 para a inspeção dos bens e a validação alfandegária. Utilize o telefone disponível no balcão para solicitar a presença de um agente. <span style=\"color:Red;\">Não existem balcões da Alfândega fora da área Schengen – ydeve concluir o processo antes do controlo de passaportes.</span>"
+    image: /images/customs-approval/helsinki-vantaa-international-airport-customs/step2b-fl.svg
+    referenceImage: /images/customs-approval/helsinki-vantaa-international-airport-customs/helsinki-b.jpg
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: "Cliquez ici pour voir l'emplacement du point de validation"
+      de: Klicken Sie hier, um den Validierung Punkt anzuzeigen.
+      es: Haz clic para ver el punto de validación
+      pt: Clique aqui para ver a localização da alfândega

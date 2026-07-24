@@ -1,0 +1,26 @@
+slug: paris-charles-de-gaulle-t3-customs
+locationCode: paris-charles-de-gaulle-t3
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 3, Arrivals level – at the taxi station entrance.
+      fr: "Terminal 3, niveau arrivées - à l'entrée de la station de taxis."
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 3, Ankunftsebene – am Eingang des Taxistands.
+      es: Terminal 3, nivel de llegadas – en la entrada de la estación de taxis.
+      it: "Terminal 3, livello arrivi – all'ingresso della stazione dei taxi."
+      pt: Terminal 3, nível de chegadas – na entrada da estação de táxis.
+    image: /images/customs-approval/paris-charles-de-gaulle-t3-customs/step-2.svg
+    referenceImage: /images/customs-approval/paris-charles-de-gaulle-t3-customs/image7.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

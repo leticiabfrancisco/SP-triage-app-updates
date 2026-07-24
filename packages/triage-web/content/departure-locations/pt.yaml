@@ -1,0 +1,26 @@
+country: pt
+locations:
+  - code: lisbon-t1
+    name: Lisbon Terminal 1
+    locationType: airport
+  - code: lisbon-t2
+    name: Lisbon Terminal 2
+    locationType: airport
+  - code: porto
+    name: Porto
+    locationType: airport
+  - code: faro
+    name: Faro
+    locationType: airport
+  - code: madeira
+    name: Madeira
+    locationType: airport
+  - code: lisbon-cruise-port-santa-apollonia
+    name: Lisbon cruise port Santa Apollonia
+    locationType: airport
+  - code: lisbon-cruise-port---jardim-do-tabaco-quay
+    name: Lisbon cruise port - Jardim do Tabaco Quay
+    locationType: airport
+  - code: other-pt
+    name: Other
+    locationType: airport

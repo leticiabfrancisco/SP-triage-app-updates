@@ -1,0 +1,26 @@
+slug: faro-customs
+locationCode: faro
+steps:
+  - heading:
+      en: Get Customs approval at CIVA kiosk
+      fr: "Obtenez l'approbation des douanes au kiosque CIVA"
+      de: Holen Sie die Zollgenehmigung am CIVA Kiosk ein
+      es: Obtén la aprobación de Aduanas en el quiosco CIVA
+      it: "Ottieni l'approvazione doganale presso il chiosco CIVA"
+      pt: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
+    description:
+      en: Departures, ground floor, before passport control, in front of check in desk 25
+      fr: "Départs, rez-de-chaussée, avant le contrôle des passeports, devant le comptoir d'enregistrement 25"
+      de: Abflüge, Erdgeschoss, vor der Passkontrolle, vor dem Check-in Schalter 25
+      es: Salidas, planta baja, antes del control de pasaportes, frente al mostrador de facturación 25
+      it: Partenze, piano terra, prima del controllo passaporti, di fronte al banco check-in 25
+      pt: Partidas, piso térreo, antes do controle de passaportes, em frente ao balcão de check-in 25
+    image: /images/customs-approval/faro-customs/step-2.svg
+    referenceImage: /images/customs-approval/faro-customs/faro.jpeg
+    referenceImageLabel:
+      en: Click here to see CIVA kiosk
+      fr: Cliquez ici pour voir le kiosque CIVA
+      de: Klicken Sie hier, um den CIVA Kiosk zu sehen
+      es: Haz clic aquí para ver el quiosco CIVA
+      it: Clicca qui per vedere il chiosco CIVA
+      pt: Clique aqui para ver o quiosque E‑Tax Free

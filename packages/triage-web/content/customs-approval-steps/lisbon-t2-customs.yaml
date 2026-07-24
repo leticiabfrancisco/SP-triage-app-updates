@@ -1,0 +1,26 @@
+slug: lisbon-t2-customs
+locationCode: lisbon-t2
+steps:
+  - heading:
+      en: Get Customs approval at CIVA kiosk
+      fr: "Obtenez l'approbation des douanes au kiosque CIVA"
+      de: Holen Sie die Zollgenehmigung am CIVA Kiosk ein
+      es: Obtén la aprobación de Aduanas en el quiosco CIVA
+      it: "Ottieni l'approvazione doganale presso il chiosco CIVA"
+      pt: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
+    description:
+      en: Next to check in desk 201
+      fr: "À côté du comptoir d'enregistrement 201"
+      de: Neben dem Check-in Schalter 201
+      es: Junto al mostrador de facturación 201
+      it: Accanto al banco check-in 201
+      pt: Próximo ao balcão de check-in 201
+    image: /images/customs-approval/lisbon-t2-customs/step-2.svg
+    referenceImage: /images/customs-approval/lisbon-t2-customs/lisbon-t2.jpeg
+    referenceImageLabel:
+      en: Click here to see CIVA kiosk
+      fr: Cliquez ici pour voir le kiosque CIVA
+      de: Klicken Sie hier, um den CIVA Kiosk zu sehen
+      es: Haz clic aquí para ver el quiosco CIVA
+      it: Clicca qui per vedere il chiosco CIVA
+      pt: Clique aqui para ver o quiosque E‑Tax Free

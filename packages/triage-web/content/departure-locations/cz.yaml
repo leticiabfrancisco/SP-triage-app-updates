@@ -1,0 +1,8 @@
+country: cz
+locations:
+  - code: prague
+    name: Prague
+    locationType: airport
+  - code: other-airports
+    name: Other airports
+    locationType: airport

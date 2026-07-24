@@ -1,0 +1,26 @@
+slug: rome-ciampino-customs
+locationCode: rome-ciampino
+steps:
+  - heading:
+      en: Go to Customs office for digital stamping of your Tax Free form.
+      fr: Présentez-vous au bureau des douanes pour faire valider digitalement votre formulaire de détaxe.
+      de: Gehen Sie zum Zollamt, um Ihr Tax-Free-Formular digital abstempeln zu lassen.
+      es: Ve a la oficina de Aduanas para el sellado digital de tu formulario Tax Free.
+      it: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      pt: Dirija‑se ao balcão da Alfândega para a validação digital do seu formulário Tax Free
+    description:
+      en: Customs is located after security checks. ​
+      fr: Les douanes sont situées après les contrôles de sécurité.
+      de: Der Zoll befindet sich nach den Sicherheitskontrollen.
+      es: Aduanas está ubicada después de los controles de seguridad.
+      it: La Dogana si trova dopo i controlli di sicurezza. ​
+      pt: A Alfândega está localizada após as verificações de segurança.
+    image: /images/customs-approval/rome-ciampino-customs/step-2-2-validation-it.svg
+    referenceImage: /images/customs-approval/rome-ciampino-customs/ciampino.png
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: Cliquez ici pour voir le point de validation
+      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
+      es: Haga clic aquí para ver el punto de validación
+      it: Clicca qui per vedere il punto di validazione
+      pt: Clique aqui para ver o ponto de validação

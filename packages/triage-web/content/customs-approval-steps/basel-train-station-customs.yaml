@@ -1,0 +1,26 @@
+slug: basel-train-station-customs
+locationCode: basel-train-station
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: "Open from 8:00 a.m. to 4:00 p.m., Monday to Friday. Go to the \"Douanes\" office for French forms, located directly on the platform, at the exit of trains coming from France. Do not go to 'Zoll' as Swiss Customs can't validate EU forms."
+      fr: "Ouvert de 8 h à 16 h, du lundi au vendredi. Rendez-vous au guichet « Douanes » pour obtenir les formulaires français ; celui-ci se trouve directement sur le quai, à la sortie des trains en provenance de France. Ne vous rendez pas au guichet « Zoll », car les douanes suisses ne peuvent pas valider les formulaires de l'UE."
+      de: "Geöffnet von 8:00 bis 16:00 Uhr, Montag bis Freitag. Gehen Sie für französische Formulare zum Büro „Douanes“, das sich direkt auf dem Bahnsteig am Ausgang der aus Frankreich ankommenden Züge befindet. Gehen Sie nicht zum „Zoll“, da die Schweizer Zollbehörden EU‑Formulare nicht validieren können."
+      es: "Abierto de 8:00 a. m. a 4:00 p. m., de lunes a viernes. Diríjase a la oficina de “Douanes” para formularios franceses, ubicada directamente en el andén, a la salida de los trenes procedentes de Francia. No vaya a “Zoll”, ya que la aduana suiza no puede validar formularios de la UE."
+      it: È anche possibile inviare i moduli di rimborso fiscale tramite posta nazionale.
+      pt: Aberto das 8h00 às 16h00, de segunda a sexta-feira. Dirija-se ao balcão ‘Douanes’ para formulários franceses, localizado diretamente na plataforma, na saída dos comboios provenientes de França. Não se dirija ao ‘Zoll’, pois as Alfândegas Suíças não podem validar formulários da UE.”
+    image: /images/customs-approval/basel-train-station-customs/step-2.svg
+    referenceImage: /images/customs-approval/basel-train-station-customs/image25.jpg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

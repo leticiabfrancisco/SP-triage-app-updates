@@ -1,0 +1,26 @@
+slug: paris-beauvais-customs
+locationCode: paris-beauvais
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 1 Arrivals level – near the exit and taxi station.
+      fr: Terminal 1 niveau arrivées - près de la sortie et de la station de taxis.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 1 Ankunftsebene – in der Nähe des Ausgangs und des Taxistands.
+      es: Terminal 1 nivel de llegadas – cerca de la salida y la estación de taxis.
+      it: "Terminal 1, livello arrivi – vicino all'uscita e alla stazione dei taxi."
+      pt: Terminal 1, nível de chegadas – perto da saída e da estação de táxis.
+    image: /images/customs-approval/paris-beauvais-customs/step-2.svg
+    referenceImage: /images/customs-approval/paris-beauvais-customs/image20.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

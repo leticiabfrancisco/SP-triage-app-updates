@@ -1,0 +1,26 @@
+slug: pisa-customs
+locationCode: pisa
+steps:
+  - heading:
+      en: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      fr: "Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free."
+      de: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      es: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
+      it: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      pt: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
+    description:
+      en: Customs is located on the ground floor next to the arrivals exit.
+      fr: Les douanes sont situées au rez-de-chaussée à côté de la sortie des arrivées.
+      de: Der Zoll befindet sich im Erdgeschoss neben dem Ankunfts-Ausgang.
+      es: Aduanas está ubicada en la planta baja junto a la salida de llegadas.
+      it: "La Dogana si trova al piano terra accanto all'uscita arrivi."
+      pt: A Alfândega está localizada no térreo, ao lado da saída de chegadas.
+    image: /images/customs-approval/pisa-customs/step-2-2-validation-it.svg
+    referenceImage: /images/customs-approval/pisa-customs/pisa.png
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: Cliquez ici pour voir le point de validation
+      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
+      es: Haga clic aquí para ver el punto de validación
+      it: Clicca qui per vedere il punto di validazione
+      pt: Clique aqui para ver o ponto de validação

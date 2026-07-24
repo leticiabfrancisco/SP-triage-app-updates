@@ -1,0 +1,2757 @@
+{
+  "list": {
+    "spagna": {
+      "code": "es",
+      "airports": [
+        {
+          "id": "alicante",
+          "name": "Alicante",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Alicante/Alicante - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/alicante-airport.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 2° piano, di fronte ai banchi check-in 130 e 141",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "barcellona-t1",
+          "name": "Barcellona Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T1 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/barcelona-airport-terminal-1.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 3° piano, vicino al banco check-in <strong>200</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T1 - Post.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "barcellona-t2",
+          "name": "Barcellona Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T2 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/barcelona-airport-terminal-2.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Arrivi</strong>, piano terra, lato destro delle scale per le partenze, accanto alla Dogana",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T2 - Post.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "bilbao",
+          "name": "Bilbao",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Bilbao/Bilbao - DIVA.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Arrivi</strong>, piano terra, accanto al ristorante",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Bilbao/Bilbao - Post.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t1",
+          "name": "Madrid Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T1 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-1.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 1° piano, di fronte al banco check-in <strong>197</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t2",
+          "name": "Madrid Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T2 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-2.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 1° piano, vicino ai banchi check-in <strong>510-511</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t4",
+          "name": "Madrid Terminal 4",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T4 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-4.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 1° piano, dietro i banchi check-in <strong>829-848</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T4 - Post.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla accanto all'ufficio della Guardia Civil.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "malaga",
+          "name": "Malaga",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Malaga/Malaga - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/malaga-airport.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 1° piano, vicino ai banchi check-in <strong>383-386</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "palma-di-maiorca",
+          "name": "Palma di Maiorca",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/palma-airport.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, 2° piano, vicino al banco check-in <strong>104-105</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "siviglia",
+          "name": "Siviglia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/sevilla-airport.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, piano terra, di fronte all'area dei banchi check-in",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla nell'area Arrivi.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "valencia",
+          "name": "Valencia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/Valencia/Valencia - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/valencia-airport.jpg",
+              "additional_image_label": "Clicca qui per vedere il chiosco DIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "<strong>Area Partenze</strong>, piano terra, area check-in",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla.",
+              "description": ""
+            }
+          ]
+        },
+        {
+          "id": "altro",
+          "name": "Altro",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Recati alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale\"",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "text": "Dopo aver timbrato i tuoi moduli Tax Free, restituiscili a Planet utilizzando le nostre cassette di deposito dedicate, inviandoli per posta con le buste prepagate di Planet, o spedendoli tramite corriere a: Planet Tax Free, Domaniewska 39, Varsavia, Polonia, 02-672",
+              "description": ""
+            }
+          ]
+        }
+      ]
+    },
+    "germania": {
+      "code": "de",
+      "airports": [
+        {
+          "id": "aeroporto-di-francoforte-t1",
+          "name": "Aeroporto di Francoforte Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/frankfurt_terminal_1_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Check-In, Area C accanto al banco 734</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Vai alla Dogana dopo il controllo passaporti",
+              "alt_description": "Recati alla Dogana al <strong>Terminal 1 Dopo la sicurezza Area B prima del Gate B 41</strong> per l'ispezione delle merci e la timbratura manuale del modulo.",
+              "alt_additional_image": "/airport-images/germany/frankfurt_terminal_1_carry_on.png",
+              "alt_additional_image_label": "Clicca qui per vedere la posizione della dogana"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-francoforte-t2",
+          "name": "Aeroporto di Francoforte Terminal 2",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/frankfurt_terminal_2_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 2 Area D Partenze (Prima della sicurezza)</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Vai alla Dogana dopo il controllo passaporti",
+              "alt_description": "Recati alla Dogana al <strong>Terminal 2 Dopo la sicurezza Area D</strong> per l'ispezione delle merci e la timbratura manuale del modulo.",
+              "alt_additional_image": "/airport-images/germany/frankfurt_terminal_2_carry_on.png",
+              "alt_additional_image_label": "Clicca qui per vedere la posizione della dogana"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-berlino-t1",
+          "name": "Aeroporto di Berlino Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/berlin_terminal_1_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Check-In, Check-in 711-712</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Vai alla Dogana dopo il controllo passaporti",
+              "alt_description": "Recati alla Dogana al <strong>Terminal 1, Area Gate C06</strong> per l'ispezione delle merci e la timbratura manuale del modulo.",
+              "alt_additional_image": "/airport-images/germany/berlin_terminal_1_carry_on.png",
+              "alt_additional_image_label": "Clicca qui per vedere la posizione della dogana"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-monaco",
+          "name": "Aeroporto di Monaco",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/munich_terminal_1_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Check-In B, Livello 04</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Vai alla Dogana dopo il controllo passaporti",
+              "alt_description": "Recati alla Dogana al <strong>Terminal 2 - Livello 05</strong> per l'ispezione delle merci e la timbratura manuale del modulo.",
+              "alt_additional_image": "/airport-images/germany/munich_terminal_1_carry_on.png",
+              "alt_additional_image_label": "Clicca qui per vedere la posizione della dogana"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-stoccarda",
+          "name": "Aeroporto di Stoccarda",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/stuttgart_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Partenze (Prima della sicurezza) Check-In Terminal 1 Check-in 130-169</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-norimberga",
+          "name": "Aeroporto di Norimberga",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/nuremberg_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Partenze (Prima della sicurezza) Check-In Check-in 2</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-düsseldorf",
+          "name": "Aeroporto di Düsseldorf",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/dusseldorf_check_in.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Ufficio check-in 191</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-colonia-bonn",
+          "name": "Aeroporto di Colonia Bonn",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/cologne_bonn_check_in.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Check-In</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-hannover",
+          "name": "Aeroporto di Hannover",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Inserisci il tuo nome, indirizzo, numero di passaporto e carta, oltre alla ricevuta del negozio - oppure aggiungi i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2c.svg",
+              "additional_image": "/airport-images/germany/hannover.png",
+              "additional_image_label": "Clicca qui per vedere la posizione della dogana",
+              "text": "Porta il tuo bagaglio etichettato alla Dogana",
+              "description": "<span class=\"font-bold text-highlighted-red\">Porta il tuo bagaglio alla Dogana</span> al <strong>Terminal C Partenze (Prima della sicurezza) Check-In</strong> per l'ispezione e la timbratura.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta prepagata Planet e imbucala in una cassetta delle lettere o in una cassetta di raccolta Planet. Scatta una foto per i tuoi registri."
+            }
+          ]
+        }
+      ]
+    },
+    "italia": {
+      "code": "it",
+      "airports": [
+        {
+          "id": "roma-fiumicino-t1",
+          "name": "Roma Fiumicino Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/rome_terminal_1.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana vicino al banco check-in 125 per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "Il nostro banco si trova nell'area check-in, prima della sicurezza.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "roma-fiumicino-t3",
+          "name": "Roma Fiumicino Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/rome_terminal_3.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana prima della sicurezza vicino al banco check-in 224 per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "roma-ciampino",
+          "name": "Roma Ciampino",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/ciampino.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova dopo i controlli di sicurezza. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "milano-malpensa-t1",
+          "name": "Milano Malpensa Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/malpensa_terminal_1.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana nell'area check-in 12 per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "Il nostro banco si trova prima del controllo passaporti.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "milano-malpensa-t2",
+          "name": "Milano Malpensa Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-1-validation-it.svg",
+              "additional_image": "/airport-images/italy/malpensa_terminal_2.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita il chiosco Planet o la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "Si trovano dopo la sicurezza, vicino ai gate D–E.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "venezia",
+          "name": "Venezia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-4-validation-it.svg",
+              "additional_image": "/airport-images/italy/venice.jpg",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita l'ufficio Planet o la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "Il banco Planet si trova di fronte al banco check-in 38, primo piano, area partenze",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "napoli",
+          "name": "Napoli",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/naples.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova subito dopo la sicurezza, sul lato sinistro del corridoio.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "linate",
+          "name": "Linate",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/linate.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova nell'area check-in 8, prima della sicurezza.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-bergamo-orio-al-serio",
+          "name": "Aeroporto di Bergamo Orio al Serio",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/bergamo.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova al piano terra nell'area check-in, vicino al banco check-in 1.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "bologna",
+          "name": "Bologna",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/bologna.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova al piano terra, accanto all'uscita arrivi e al punto informazioni.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "firenze",
+          "name": "Firenze",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/florence.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova al piano terra, a sinistra delle rampe che conducono al livello del check-in.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "pisa",
+          "name": "Pisa",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/pisa.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova al piano terra accanto all'uscita arrivi.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "catania",
+          "name": "Catania",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/catania.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima del check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova agli arrivi alla fine del terminal sulla destra.​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "olbia",
+          "name": "Olbia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/olbia.png",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova prima della sicurezza, vicino all'area dei banchi check-in. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "palermo",
+          "name": "Palermo",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arriva in anticipo in aeroporto e assicurati che i tuoi beni siano inutilizzati. Assicurati che il tuo numero di carta sia scritto sul modulo Tax Free.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/palermo.jpg",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova al primo piano, nell'area check-in B. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta di raccolta Planet. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta di raccolta Planet o la cassetta postale ufficiale rossa."
+            }
+          ]
+        },
+        {
+          "id": "altro",
+          "name": "Altro",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Assicurati che il tuo modulo Tax Free mostri accuratamente il tuo nome completo, il numero del passaporto, il paese di residenza, il paese di rilascio del passaporto e il numero della carta.",
+              "description": "In alternativa, puoi aggiungere i dettagli della tua carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/other.jpg",
+              "additional_image_label": "Clicca qui per vedere il punto di validazione",
+              "text": "Prima del check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.",
+              "description": "La Dogana si trova sempre prima dei controlli di sicurezza",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "text": "Restituisci il tuo modulo timbrato nella busta prepagata Planet tramite la cassetta postale. Scatta una foto chiara del tuo modulo per il tuo riferimento.",
+              "description": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente. Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta postale ufficiale rossa."
+            }
+          ]
+        }
+      ]
+    },
+    "portogallo": {
+      "code": "pt",
+      "airports": [
+        {
+          "id": "lisbona-t1",
+          "name": "Lisbona Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-t1.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco CIVA",
+              "description": "prima del controllo passaporti, 4° livello, accanto all'area check-in e all'ufficio bagagli fuori misura",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet",
+              "description": "dopo il controllo passaporti, ufficio Planet di fronte all'ufficio Dogana, o vicino al gate 41, area non Schengen o area Schengen, accanto al controllo passaporti"
+            }
+          ]
+        },
+        {
+          "id": "lisbona-t2",
+          "name": "Lisbona Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-t2.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco CIVA",
+              "description": "Accanto al banco check-in 201",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet",
+              "description": "dopo il controllo passaporti"
+            }
+          ]
+        },
+        {
+          "id": "porto",
+          "name": "Porto",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/porto.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "prima del controllo passaporti, accanto ai banchi check-in 1-15",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet.",
+              "description": "dopo il controllo passaporti, di fronte al gate 32"
+            }
+          ]
+        },
+        {
+          "id": "faro",
+          "name": "Faro",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/faro.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco CIVA",
+              "description": "Partenze, piano terra, prima del controllo passaporti, di fronte al banco check-in 25",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet.",
+              "description": "Partenze, primo piano, dopo il controllo passaporti, sul lato destro dopo le scale mobili"
+            }
+          ]
+        },
+        {
+          "id": "madeira",
+          "name": "Madeira",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/madeira.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco DIVA",
+              "description": "Partenze, prima del controllo passaporti, di fronte al banco check-in 15",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet.",
+              "description": "Partenze, prima del controllo passaporti, di fronte al banco check-in 15"
+            }
+          ]
+        },
+        {
+          "id": "porto-crociere-di-lisbona-santa-apollonia",
+          "name": "Porto crociere di Lisbona Santa Apollonia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-apollonia.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco CIVA",
+              "description": "Area Partenze, dopo il controllo passaporti",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet.",
+              "description": "Area Partenze, dopo il controllo passaporti, di fronte all'ufficio Dogana"
+            }
+          ]
+        },
+        {
+          "id": "porto-crociere-di-lisbona---cais-do-jardim-do-tabaco",
+          "name": "Porto crociere di Lisbona - Cais do Jardim do Tabaco",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-jardim.jpeg",
+              "additional_image_label": "Clicca qui per vedere il chiosco CIVA",
+              "text": "Ottieni l'approvazione doganale presso il chiosco CIVA",
+              "description": "Area Partenze, dopo il controllo passaporti",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Se hai aggiunto la tua carta tramite Shopper Portal, non è richiesta alcuna ulteriore azione, verrai rimborsato automaticamente.<br>Altrimenti, restituisci il modulo con il numero della carta a Planet tramite la cassetta Planet.",
+              "description": "Area Partenze, dopo il controllo passaporti, accanto all'ufficio Dogana"
+            }
+          ]
+        },
+        {
+          "id": "altro",
+          "name": "Altro",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Aggiungi i dettagli della tua carta in modo sicuro tramite il nostro Shopper Portal disponibile <a target='_blank' href='https://shopperportal.weareplanet.com/'>qui</a>",
+              "description": "Puoi anche scrivere il numero della tua carta di debito o credito sul modulo Tax Free"
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Vai alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "text": "Dopo aver timbrato i tuoi moduli Tax Free, restituiscili a Planet utilizzando le nostre cassette di raccolta dedicate, inviandoli per posta con le buste prepagate di Planet, o spedendoli tramite corriere a: Planet Tax Free, Domaniewska 39, Varsavia, Polonia, 02-672",
+              "description": ""
+            }
+          ]
+        }
+      ]
+    },
+    "irlanda": {
+      "code": "ie",
+      "airports": [
+        {
+          "id": "aeroporto-di-dublino-t1",
+          "name": "Aeroporto di Dublino Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2a.svg",
+              "additional_image": "/airport-images/ireland/dublin-t1.jpg",
+              "additional_image_label": "Clicca qui per vedere il banco rimborsi Planet",
+              "text": "Ottieni il tuo rimborso presso l'ufficio Planet dopo la sicurezza",
+              "description": "Dopo i controlli di sicurezza, segui le indicazioni per i Gate 301-307A. Superato il negozio WHSmith, il Planet Desk si trova sulla sinistra.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-dublino-t2",
+          "name": "Aeroporto di Dublino Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2a.svg",
+              "additional_image": "/airport-images/ireland/dublin-t2.jpg",
+              "additional_image_label": "Clicca qui per vedere il banco rimborsi Planet",
+              "text": "Ottieni il tuo rimborso presso l'ufficio Planet dopo la sicurezza",
+              "description": "Dopo i controlli di sicurezza dell'aeroporto, procedi verso l'area commerciale principale. Il banco Planet si trova sul lato destro del negozio Irish Memories",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-shannon",
+          "name": "Aeroporto di Shannon",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2b.svg",
+              "additional_image": "/airport-images/ireland/shannon.jpg",
+              "additional_image_label": "Clicca qui per vedere il banco rimborsi Planet",
+              "text": "Ottieni il tuo rimborso presso l'ufficio Planet dopo la sicurezza",
+              "description": "Dopo la sicurezza aeroportuale, attraversa il negozio Duty-Free. Il banco Planet si trova sul lato destro del Sheridan Bar, di fronte a WHSmith",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-kerry",
+          "name": "Aeroporto di Kerry",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/kerry.png",
+              "additional_image_label": "Clicca qui per vedere la casella di Planet",
+              "text": "Deposita il tuo Tax Free nella cassetta di raccolta Planet",
+              "description": "Dopo i controlli di sicurezza, attraversa l'area commerciale. La cassetta Planet si trova sul lato sinistro, a circa 10 metri dalla porta",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-cork",
+          "name": "Aeroporto di Cork",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/cork.png",
+              "additional_image_label": "Clicca qui per vedere la casella di Planet",
+              "text": "Deposita il tuo Tax Free nella cassetta di raccolta Planet",
+              "description": "Dopo i controlli di sicurezza, attraversa l'area commerciale. La cassetta Planet si trova a destra, accanto al bagno delle signore",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-ireland-west-(knock)",
+          "name": "Aeroporto di Ireland West (Knock)",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/ireland-west.jpg",
+              "additional_image_label": "Clicca qui per vedere la casella di Planet",
+              "text": "Deposita il tuo Tax Free nella cassetta di raccolta Planet",
+              "description": "Dopo la sicurezza aeroportuale, accanto alla cassa del negozio Duty-Free nell'area partenze",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        },
+        {
+          "id": "partenza-in-nave",
+          "name": "Partenza in nave",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Completa tutti i dettagli dell'acquirente sul modulo Planet Tax Free",
+              "description": "Assicurati che tutti i dettagli del cliente siano completati sul modulo Planet Tax Free, inclusi nome, indirizzo, paese, date di arrivo e partenza dall'UE, numero di passaporto, email, numero di carta di credito e firma dell'acquirente."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2d.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Ottieni l'approvazione doganale al porto dei traghetti o delle crociere",
+              "description": "Se la Dogana non è disponibile, contatta il team di assistenza ospiti a bordo del tuo traghetto o nave da crociera",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "text": "Nota per acquisti di alto valore e residenti in Gran Bretagna",
+              "description": "Per acquisti superiori a €2.000, tutti gli acquirenti devono ottenere un timbro doganale e tenere gli articoli disponibili per l'ispezione. Residenti in GB: i rimborsi IVA sono limitati per acquisti superiori all'equivalente di £390. Visita il nostro banco in aeroporto o <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contattaci</a> per assistenza."
+            }
+          ]
+        }
+      ]
+    },
+    "francia": {
+      "code": "fr",
+      "airports": [
+        {
+          "id": "parigi-charles-de-gaulle-t1",
+          "name": "Parigi-Charles de Gaulle Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image1.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 1, Livello 2 Partenze – vicino al banco del check-in 6.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-charles-de-gaulle-t2b",
+          "name": "Parigi-Charles de Gaulle Terminal 2B",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image2.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2B, Livello 0 Arrivi – vicino alla porta degli arrivi.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-charles-de-gaulle-t2c",
+          "name": "Parigi-Charles de Gaulle Terminal 2C",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image3.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2C, Livello 1 Arrivi – vicino all'uscita degli arrivi.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-charles-de-gaulle-t2d",
+          "name": "Parigi-Charles de Gaulle Terminal 2D",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image4.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2D, Livello 1 Partenze – vicino al banco del check-in 4.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-charles-de-gaulle-t2e",
+          "name": "Parigi-Charles de Gaulle Terminal 2E",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image5.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2E, Livello 2 Partenze – vicino al banco del check-in 3.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-charles-de-gaulle-t2f",
+          "name": "Parigi-Charles de Gaulle Terminal 2F",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image6.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2F, Livello 0 Arrivi – vicino all'unica porta degli arrivi del terminal.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-charles-de-gaulle-t3",
+          "name": "Parigi-Charles de Gaulle Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image7.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 3, livello arrivi – all'ingresso della stazione dei taxi.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-orly-t1-2",
+          "name": "Parigi-Orly Terminal 1-2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image8.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 1-2, Livello 1 Partenze – vicino al Gate 21d.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-orly-t3",
+          "name": "Parigi-Orly Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image9.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 3, Livello 0 Arrivi – vicino all'Arrivi 3.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-orly-t4",
+          "name": "Parigi-Orly Terminal 4",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image10.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 4, Livello 0 – vicino al Gate 46d.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-beauvais",
+          "name": "Parigi-Beauvais",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image20.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 1, livello arrivi – vicino all'uscita e alla stazione dei taxi.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "lione-saint-exupéry-t1",
+          "name": "Lione-Saint-Exupéry Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image11.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 1, Hall B Arrivi, vicino all'uscita passeggeri.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "lione-saint-exupéry-t2",
+          "name": "Lione-Saint-Exupéry Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image12.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2, Hall A Arrivi, vicino alla porta d'uscita passeggeri.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "basilea-mülhausen-friburgo",
+          "name": "Basilea-Mülhausen-Friburgo",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image13.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Settore francese, Livello 3 Partenze.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "marsiglia-provenza",
+          "name": "Marsiglia Provenza",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image14.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 1, Hall A, Livello 0 – attraversa il corridoio dietro i chioschi per il check-in self-service.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "nizza-costa-azzurra-t1",
+          "name": "Nizza Costa Azzurra Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image15.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 1 – vicino alla porta degli arrivi A2.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "nizza-costa-azzurra-t2",
+          "name": "Nizza Costa Azzurra Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image16.jpeg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Terminal 2 – vicino alla porta degli arrivi A3.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "bordeaux-hall-a",
+          "name": "Bordeaux Hall A",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image17.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Hall A, livello partenze – di fronte ai banchi del check-in.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "bordeaux-hall-b",
+          "name": "Bordeaux Hall B",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image18.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Hall B, livello partenze – vicino all'area per i minori non accompagnati.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "tolosa",
+          "name": "Tolosa",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image19.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Hall D, piano arrivi vicino alla porta 4.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "eurotunnel",
+          "name": "Eurotunnel",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image21.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Uscita 42 “Canale della Manica”. Segui le indicazioni per \"Edificio Passeggeri\". I lettori di codici a barre si trovano all'interno dell'Edificio Passeggeri. In caso di problemi tecnici, l'Ufficio Doganale si trova un po' più avanti.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "parigi-gare-du-nord",
+          "name": "Parigi Gare du Nord",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in stazione in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image22.jpeg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Dopo la sicurezza e la polizia di frontiera, nella lounge partenze di Eurostar.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "stazione-ferroviaria-di-ginevra",
+          "name": "Stazione ferroviaria di Ginevra",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in stazione in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image23.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Validazione presso l'Ufficio Doganale francese all'interno della stazione al tuo arrivo (personale presente tutti i giorni dalle 6:30 alle 18:30). I chioschi di validazione sono solitamente attivi solo per i treni TGV Lyria in arrivo da Parigi.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "aeroporto-di-ginevra-t1",
+          "name": "Aeroporto di Ginevra Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image24.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Segui le indicazioni per il “settore francese”. Raggiungerai il corridoio che porta al Gate F, dove si trova l'Ufficio Doganale francese alla fine.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "stazione-ferroviaria-di-basilea",
+          "name": "Stazione ferroviaria di Basilea",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in stazione in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image25.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "Aperto dalle 8:00 alle 16:00, dal lunedì al venerdì. Vai all'ufficio \"douanes\" (non \"zoll\") per i moduli francesi, che si trova direttamente sulla piattaforma, all'uscita dei treni provenienti dalla Francia.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        },
+        {
+          "id": "cassette-delle-lettere",
+          "name": "Cassette delle lettere",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Prima di volare: linee guida doganali e check-in",
+              "description": "Arriva in aeroporto in anticipo, poiché le code possono causare ritardi. Non usare o registrare i tuoi acquisti prima di aver ottenuto un timbro doganale, poiché potrebbero essere richiesti per l'ispezione."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image26.jpg",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Ottieni l'approvazione doganale al chiosco Pablo",
+              "description": "È anche possibile inviare i moduli di rimborso fiscale tramite posta nazionale.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "text": "Come ricevere il tuo rimborso Tax Free",
+              "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva, sarai pagato automaticamente. Se non riesci a ottenere il rimborso in contanti, aggiungi i dettagli della carta in modo sicuro tramite il nostro Shopper Portal. Se non riesci a connetterti al <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite la cassetta o la casella di posta di Planet."
+            }
+          ]
+        }
+      ]
+    },
+    "austria": {
+      "code": "at",
+      "airports": [
+        {
+          "id": "vienna",
+          "name": "Vienna",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/austria/step1-at.svg",
+              "text": "Compila il modulo Tax Free",
+              "description": "Includi il tuo nome, indirizzo, numero di passaporto e della carta, oltre alla ricevuta del negozio – oppure aggiungi i dati della carta in modo sicuro tramite il nostro Shopper Portal."
+            },
+            {
+              "animation": "",
+              "image": "/images/austria/step2a-at.svg",
+              "additional_image": "/airport-images/austria/vienna-a.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Porta il tuo bagaglio al chiosco DEV <span class='underline'>prima del check-in</span>",
+              "description": "Scansiona il tuo passaporto al chiosco DEV per controllare i tuoi voucher. Se ne manca qualcuno, usa l'opzione 'Aggiungi voucher' per includerli. Se non riesci ad aggiungerli, invia una richiesta di validazione e <strong>porta il documento mancante al banco di validazione.</strong> <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Clicca qui per vedere come usare il kiosk</a>",
+              "alt_animation": "",
+              "alt_image": "/images/austria/step2b-at.svg",
+              "alt_text": "Porta i tuoi articoli al chiosco DEV <span class='underline'>dopo il check-in</span>",
+              "alt_description": "Scansiona il tuo passaporto al Kiosk DEV per controllare i tuoi voucher. Se ne manca qualcuno, usa l'opzione \"Aggiungi voucher\" per includerlo. Se non riesci ad aggiungerlo, invia una richiesta di convalida e porta il documento mancante al banco di convalida. <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Clicca qui per vedere come usare il kiosk</a>",
+              "alt_additional_image": "/airport-images/austria/vienna-b.png",
+              "alt_additional_image_label": "Clicca qui per vedere la posizione"
+            },
+            {
+              "animation": "",
+              "image": "/images/austria/step3-at.svg",
+              "text": "Restituisci il modulo timbrato",
+              "description": "Usa la busta Planet e inseriscila nel dropbox Planet o nella cassetta postale ufficiale. Scatta una foto per i tuoi archivi."
+            }
+          ]
+        }
+      ]
+    },
+    "paesi-bassi": {
+      "code": "nl",
+      "airports": [
+        {
+          "id": "schiphol",
+          "name": "Schiphol",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/netherlands/step1-nl.svg",
+              "text": "Compila il modulo Tax Free",
+              "description": "Includi il tuo nome, indirizzo, numero di passaporto e della carta, oltre alla ricevuta del negozio – oppure aggiungi i dati della carta in modo sicuro tramite il nostro <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/netherlands/step2a-nl.svg",
+              "additional_image": "/airport-images/netherlands/schiphol-a.png",
+              "additional_image_label": "Clicca qui per vedere la posizione",
+              "text": "Porta la tua valigia alla Dogana",
+              "description": "Prima del check-in, porta il tuo bagaglio alla Dogana presso la Partenza 3 (prima della sicurezza) per ispezione e validazione.",
+              "alt_animation": "",
+              "alt_image": "/images/netherlands/step2b-nl.svg",
+              "alt_text": "Vai alla Dogana dopo il controllo passaporti",
+              "alt_description": "Porta il tuo bagaglio a mano alla Dogana nella Lounge 3 (dopo la sicurezza) per la validazione.",
+              "alt_additional_image": "/airport-images/netherlands/schiphol-b.png",
+              "alt_additional_image_label": "Clicca qui per vedere la posizione"
+            },
+            {
+              "animation": "",
+              "image": "/images/netherlands/step3-nl.svg",
+              "text": "Restituisci il modulo timbrato",
+              "description": "Usa la busta Planet e inseriscila nel dropbox Planet (accanto al banco Planet) o nella cassetta postale ufficiale. Scatta una foto per i tuoi archivi."
+            }
+          ],
+          "country_specific_flow": {
+            "has_two_baggage_flows": true,
+            "steps": [
+              {
+                "image": "/images/netherlands/custom/step1-nl.svg",
+                "text": "Per accedere, scarica l’app obbligatoria “NL Customs VAT” <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline text-teal-200\" href=\"https://apps.apple.com/no/app/nl-customs-vat/id1592523001\"> Scarica da App Store</a> - <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline text-teal-200\" href=\"https://play.google.com/store/apps/details?id=nl.belastingdienst.mvt.reiziger.pub\">Scarica da Google Play</a>",
+                "description": "❗ L’app è obbligatoria per ricevere la validazione doganale. Nessuna validazione= Nessun rimborso. <br/> Registrati nell’app scansionando il tuo passaporto. Vedrai l’elenco dei tuoi acquisti nell’app. Inserisci i dettagli del tuo viaggio."
+              },
+              {
+                "image": "/images/netherlands/custom/step2a-nl.svg",
+                "text": "Porta i tuoi articoli nell'area doganale",
+                "description": "Prima di registrare il bagaglio, porta i tuoi articoli alla Dogana presso l'area  Partenze 3 (prima dei controlli di sicurezza) per l'ispezione e la validazione digitale. <br/>⚠️ Tieni pronta l’app mobile.",
+                "additional_image": "/airport-images/netherlands/schiphol-a.png",
+                "alt_image": "/images/netherlands/custom/step2b-nl.svg",
+                "alt_text": "Porta i tuoi articoli nell'area doganale",
+                "alt_description": "Porta i tuoi articoli nel bagaglio a mano alla Dogana nella Lounge 3 (dopo i controlli di sicurezza) per l'ispezione e la validazione  digitale. <br/> ⚠️ Tieni pronta l’app mobile.",
+                "alt_additional_image": "/airport-images/netherlands/schiphol-b.png"
+              },
+              {
+                "image": "/images/netherlands/custom/step3a-nl.svg",
+                "text": "Invia la richiesta di validazione",
+                "description": "🛃 Mentre ti trovi vicino alla Dogana, attiva <strong>Bluetooth e Localizzazione </strong>sul tuo telefono. Apri l’app NL Customs VAT, tocca <strong> avvia verifica <strong>, permetti le autorizzazioni richieste, quindi tocca Invia  <strong>Submit</strong>.Submit</strong>."
+              },
+              {
+                "image": "/images/netherlands/custom/step3b-nl.svg",
+                "text": "Invia la richiesta di validazione",
+                "description": "✅ Una spunta verde significa che la validazione è stata concessa e il processo è completato.\n⛔ Se vieni indirizzato all’ispezione, devi presentare i tuoi articoli a un funzionario doganale per completare il processo di validazione."
+              },
+              {
+                "image": "/images/netherlands/step3-nl.svg",
+                "text": "Come ricevere il tuo rimborso Tax Free",
+                "description": "Se hai fornito la tua carta in negozio, non è richiesta alcuna azione aggiuntiva. Riceverai il pagamento automaticamente una volta che la validazione sarà elaborata da Planet. In caso contrario, scrivi il numero della tua carta sul modulo Tax Free e restituiscilo tramite dropbox o cassetta postale Planet."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "repubblica-ceca": {
+      "code": "cz",
+      "airports": [
+        {
+          "id": "praga",
+          "name": "Praga",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step1-cz.svg",
+              "text": "Completa il tuo modulo Tax Free",
+              "description": "Assicurati che i tuoi dati personali siano riportati sul modulo Planet Tax Free, inclusi nome, indirizzo di casa, numero di passaporto e numero della carta."
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step2b-cz.svg",
+              "additional_image": "/airport-images/czechrepublic/prague.jpg",
+              "additional_image_label": "Clicca qui per visualizzare la posizione",
+              "text": "Prima del check-in, vai alla Dogana nella hall partenze del Terminal 1",
+              "description": "Porta con te la merce. L’ufficiale della Dogana verificherà i tuoi documenti e timbrerà il tuo modulo.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step3-cz.svg",
+              "text": "Restituisci il tuo modulo timbrato",
+              "description": "Usa la busta Planet e inseriscila nella dropbox Planet oppure nella cassetta postale pubblica. Scatta una foto del tuo modulo e della conferma di validazione, così avrai una copia per sicurezza."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

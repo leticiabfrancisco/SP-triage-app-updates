@@ -1,0 +1,211 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Tax Free Shopper — QR Code Generation API",
+    "version": "1.0.0",
+    "description": "Internal API for generating signed QR code URLs. Not publicly accessible — requires an internal API key."
+  },
+  "servers": [
+    { "url": "http://localhost:3000", "description": "Local development" }
+  ],
+  "security": [
+    { "ApiKeyAuth": [] }
+  ],
+  "paths": {
+    "/api/qr/generate": {
+      "post": {
+        "summary": "Generate a signed QR code URL",
+        "description": "Accepts process context and expiry; returns a fully-formed URL containing a signed JWT. Rate limited to 100 req/min per API key with a burst allowance of 500.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "oneOf": [
+                  { "$ref": "#/components/schemas/FormScanRequest" },
+                  { "$ref": "#/components/schemas/KioskRequest" }
+                ],
+                "discriminator": {
+                  "propertyName": "process"
+                }
+              },
+              "examples": {
+                "form-scan": {
+                  "summary": "Form scan QR generation",
+                  "value": {
+                    "process": "form-scan",
+                    "form_id": "TF-000123",
+                    "expiry": "2026-12-01"
+                  }
+                },
+                "kiosk-verification": {
+                  "summary": "Kiosk verification QR generation",
+                  "value": {
+                    "process": "kiosk-verification",
+                    "ref": "TF-000456",
+                    "airport": "LHR",
+                    "location": "Terminal 5",
+                    "kiosk_id": "K-007",
+                    "qr_instance_id": "550e8400-e29b-41d4-a716-446655440000",
+                    "expiry": "2026-12-01T14:30:00Z"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Signed QR code URL generated successfully",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/QrGenerateResponse" },
+                "example": {
+                  "url": "https://shopper.planet.com/?t=eyJhbGciOiJIUzI1NiJ9.eyJwcm9jZXNzIjoiZm9ybS1zY2FuIn0.sig"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request — missing or invalid field",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" },
+                "examples": {
+                  "missing-field": {
+                    "value": { "error": "Missing required field: process" }
+                  },
+                  "past-expiry": {
+                    "value": { "error": "expiry must be a future date" }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing or invalid API key",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" },
+                "example": { "error": "Unauthorized" }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded for this API key",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/ErrorResponse" },
+                "example": { "error": "Rate limit exceeded" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "ApiKeyAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-api-key",
+        "description": "Internal API key. Must be provided on every request. Not publicly distributed."
+      }
+    },
+    "schemas": {
+      "FormScanRequest": {
+        "type": "object",
+        "required": ["process", "form_id", "expiry"],
+        "properties": {
+          "process": {
+            "type": "string",
+            "enum": ["form-scan"],
+            "description": "Process type discriminator"
+          },
+          "form_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Unique Tax Free form identifier. Becomes the `ref` field in the JWT payload.",
+            "example": "TF-000123"
+          },
+          "expiry": {
+            "type": "string",
+            "description": "Token expiry as an ISO 8601 date/datetime string or duration (e.g. '30d'). Must resolve to a future datetime.",
+            "example": "2026-12-01"
+          }
+        },
+        "additionalProperties": false
+      },
+      "KioskRequest": {
+        "type": "object",
+        "required": ["process", "ref", "airport", "location", "kiosk_id", "qr_instance_id", "expiry"],
+        "properties": {
+          "process": {
+            "type": "string",
+            "enum": ["kiosk-verification"],
+            "description": "Process type discriminator"
+          },
+          "ref": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Claim reference associated with this kiosk session.",
+            "example": "TF-000456"
+          },
+          "airport": {
+            "type": "string",
+            "minLength": 1,
+            "description": "IATA airport code.",
+            "example": "LHR"
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Human-readable terminal or zone description.",
+            "example": "Terminal 5"
+          },
+          "kiosk_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Unique identifier for the physical kiosk.",
+            "example": "K-007"
+          },
+          "qr_instance_id": {
+            "type": "string",
+            "format": "uuid",
+            "description": "UUID v4 uniquely identifying this printed QR code instance.",
+            "example": "550e8400-e29b-41d4-a716-446655440000"
+          },
+          "expiry": {
+            "type": "string",
+            "description": "Token expiry as an ISO 8601 date/datetime string or duration. Must resolve to a future datetime.",
+            "example": "2026-12-01T14:30:00Z"
+          }
+        },
+        "additionalProperties": false
+      },
+      "QrGenerateResponse": {
+        "type": "object",
+        "required": ["url"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Fully-formed URL containing the signed JWT as query parameter `t`.",
+            "example": "https://shopper.planet.com/?t=eyJhbGciOiJIUzI1NiJ9..."
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "required": ["error"],
+        "properties": {
+          "error": {
+            "type": "string",
+            "description": "Human-readable error message. Never contains token internals or stack traces."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+country: nl
+locations:
+  - code: schiphol-airport
+    name: Schiphol Airport
+    locationType: airport

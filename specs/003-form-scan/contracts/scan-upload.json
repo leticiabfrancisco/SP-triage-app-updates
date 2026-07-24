@@ -1,0 +1,191 @@
+{
+  "contract": "1.0.0",
+  "title": "Tax Free Shopper — Scan Upload API",
+  "version": "1.0.0",
+  "description": "Backend REST API endpoints for submitting scanned form images and recording failed scan attempts. All endpoints require a valid Bearer JWT. The JWT is verified against the shared JWT_SECRET using HS256. The `ref` in the request body is cross-validated against the JWT `ref` claim.",
+  "base_path": "/api",
+  "endpoints": [
+    {
+      "path": "/api/scan/upload",
+      "method": "POST",
+      "summary": "Upload a scanned form image",
+      "description": "Accepts a base64-encoded JPEG image, uploads it to Azure Blob Storage under the correct environment container, and writes a success audit record to the `scans` table. The JWT `ref` claim is the authoritative source — a mismatch between the body `ref` and the JWT `ref` returns 403.",
+      "request": {
+        "headers": {
+          "Authorization": {
+            "required": true,
+            "description": "Bearer {signed-JWT}. Verified server-side using HS256 and JWT_SECRET."
+          },
+          "Content-Type": {
+            "required": true,
+            "value": "application/json"
+          }
+        },
+        "body": {
+          "schema": {
+            "type": "object",
+            "required": ["image", "ref", "process"],
+            "properties": {
+              "image": {
+                "type": "string",
+                "description": "Base64-encoded JPEG image. Maximum decoded size: 5 MB. Maximum encoded body size: ~6.7 MB (body limit: 8 MB).",
+                "example": "/9j/4AAQSkZJRgABAQAAAQ..."
+              },
+              "ref": {
+                "type": "string",
+                "description": "Shopper's tax-free reference. Must match the `ref` claim in the JWT.",
+                "example": "TF-000123"
+              },
+              "process": {
+                "type": "string",
+                "enum": ["form-scan"],
+                "description": "The tax-free process being executed. Must be 'form-scan' for this endpoint."
+              }
+            }
+          }
+        }
+      },
+      "responses": {
+        "200": {
+          "description": "Image uploaded and audit record created successfully.",
+          "body": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "blob_url": {
+                  "type": "string",
+                  "description": "Internal Azure Blob URL. Not publicly accessible.",
+                  "example": "https://planetstorage.blob.core.windows.net/prod/TF-000123_1716825600.jpg"
+                },
+                "scan_id": {
+                  "type": "string",
+                  "format": "uuid",
+                  "description": "UUID of the created scans record.",
+                  "example": "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+                }
+              }
+            }
+          }
+        },
+        "400": {
+          "description": "Missing or invalid request fields.",
+          "body": {
+            "examples": [
+              { "error": "Missing required field: image" },
+              { "error": "Missing required field: ref" },
+              { "error": "Missing required field: process" },
+              { "error": "Invalid process value" }
+            ]
+          }
+        },
+        "401": {
+          "description": "Missing or invalid JWT, or JWT ref claim does not match request body ref.",
+          "body": {
+            "example": { "error": "Unauthorized" }
+          }
+        },
+        "413": {
+          "description": "Image payload exceeds the 8 MB body limit.",
+          "body": {
+            "example": { "error": "Image too large" }
+          }
+        },
+        "500": {
+          "description": "Unexpected server error (blob upload or database write failed).",
+          "body": {
+            "example": { "error": "Internal server error" }
+          }
+        }
+      },
+      "security_notes": [
+        "JWT verification occurs before body parsing — an invalid token is rejected before any blob operation.",
+        "The `ref` for blob naming is taken from the JWT payload, not the request body, preventing blob-name injection.",
+        "Azure Blob container selection is controlled by the server-side AZURE_BLOB_CONTAINER env var — the client cannot influence which container receives the image.",
+        "Blobs are stored with private access — no public URL is valid. The returned blob_url requires authenticated Azure access to retrieve.",
+        "If the DB write fails after a successful blob upload, a 200 is still returned to avoid blocking the shopper — the failure is logged for operational investigation."
+      ]
+    },
+    {
+      "path": "/api/scan/failure",
+      "method": "POST",
+      "summary": "Record a failed scan attempt",
+      "description": "Records a quality-gate failure in the `scans` table with outcome 'failure'. No image is stored. The JWT `ref` is used for the record.",
+      "request": {
+        "headers": {
+          "Authorization": {
+            "required": true,
+            "description": "Bearer {signed-JWT}."
+          },
+          "Content-Type": {
+            "required": true,
+            "value": "application/json"
+          }
+        },
+        "body": {
+          "schema": {
+            "type": "object",
+            "required": ["ref", "process", "failure_reason"],
+            "properties": {
+              "ref": {
+                "type": "string",
+                "description": "Shopper's tax-free reference. Must match JWT ref claim.",
+                "example": "TF-000123"
+              },
+              "process": {
+                "type": "string",
+                "enum": ["form-scan"],
+                "example": "form-scan"
+              },
+              "failure_reason": {
+                "type": "string",
+                "enum": ["blur", "skew", "low_light", "incomplete"],
+                "description": "The reason the quality gate rejected the image.",
+                "example": "blur"
+              }
+            }
+          }
+        }
+      },
+      "responses": {
+        "200": {
+          "description": "Failure record created.",
+          "body": {
+            "schema": {
+              "type": "object",
+              "properties": {
+                "scan_id": {
+                  "type": "string",
+                  "format": "uuid",
+                  "description": "UUID of the created failure scans record.",
+                  "example": "b2c3d4e5-f6a7-8901-bcde-f12345678901"
+                }
+              }
+            }
+          }
+        },
+        "400": {
+          "description": "Missing or invalid request fields.",
+          "body": {
+            "example": { "error": "Invalid failure_reason value" }
+          }
+        },
+        "401": {
+          "description": "Missing or invalid JWT.",
+          "body": {
+            "example": { "error": "Unauthorized" }
+          }
+        },
+        "403": {
+          "description": "JWT ref claim does not match request body ref.",
+          "body": {
+            "example": { "error": "ref mismatch" }
+          }
+        }
+      },
+      "security_notes": [
+        "JWT verification required — a shopper cannot record a failure for another shopper's ref.",
+        "failure_reason is validated against the allowlist enum; free-text values are rejected."
+      ]
+    }
+  ]
+}

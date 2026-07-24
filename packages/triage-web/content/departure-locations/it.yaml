@@ -1,0 +1,50 @@
+country: it
+locations:
+  - code: rome-fiumicino-t1
+    name: Rome Fiumicino Terminal 1
+    locationType: airport
+  - code: rome-fiumicino-t3
+    name: Rome Fiumicino Terminal 3
+    locationType: airport
+  - code: rome-ciampino
+    name: Rome Ciampino
+    locationType: airport
+  - code: milan-malpensa-t1
+    name: Milan Malpensa Terminal 1
+    locationType: airport
+  - code: milan-malpensa-t2
+    name: Milan Malpensa Terminal 2
+    locationType: airport
+  - code: venice
+    name: Venice
+    locationType: airport
+  - code: naples
+    name: Naples
+    locationType: airport
+  - code: linate
+    name: Linate
+    locationType: airport
+  - code: bergamo-airport-orio-al-serio
+    name: Bergamo Airport Orio al Serio
+    locationType: airport
+  - code: bologna
+    name: Bologna
+    locationType: airport
+  - code: florence
+    name: Florence
+    locationType: airport
+  - code: pisa
+    name: Pisa
+    locationType: airport
+  - code: catania
+    name: Catania
+    locationType: airport
+  - code: olbia
+    name: Olbia
+    locationType: airport
+  - code: palermo
+    name: Palermo
+    locationType: airport
+  - code: other-it
+    name: Other
+    locationType: airport

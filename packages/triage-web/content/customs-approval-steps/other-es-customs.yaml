@@ -1,0 +1,20 @@
+slug: other-es-customs
+locationCode: other-es
+steps:
+  - heading:
+      en: "Go to Customs at your last EU departure point to get a manual stamp"
+      fr: "Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel"
+      de: "Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten"
+      es: "Diríjase a la Aduana de su último punto de salida de la UE para obtener un sello manual"
+      it: "Recati alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale"
+      pt: "Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual"
+      ar: "Go to Customs at your last EU departure point to get a manual stamp"
+    description:
+      en: ""
+      fr: ""
+      de: ""
+      es: ""
+      it: ""
+      pt: ""
+      ar: ""
+    animationPath: /lottie/other-es-generic.lottie

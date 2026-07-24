@@ -1,0 +1,26 @@
+slug: marseille-provence-customs
+locationCode: marseille-provence
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 1, Hall A, Level 0 – go through the corridor behind the self-service check-in kiosks.
+      fr: "Terminal 1, Hall A, niveau 0 - passez par le couloir derrière les bornes d'enregistrement en libre-service."
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 1, Halle A, Ebene 0 – gehen Sie durch den Korridor hinter den Selbstbedienungs-Check-in-Kiosken.
+      es: Terminal 1, Hall A, Nivel 0 – pase por el pasillo detrás de los quioscos de facturación de autoservicio.
+      it: Terminal 1 – vicino alla porta degli arrivi A2.
+      pt: Terminal 1, Hall A, Nível 0 – passe pelo corredor atrás dos quiosques de check-in self-service.
+    image: /images/customs-approval/marseille-provence-customs/step-2.svg
+    referenceImage: /images/customs-approval/marseille-provence-customs/image14.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

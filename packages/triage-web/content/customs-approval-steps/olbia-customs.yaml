@@ -1,0 +1,26 @@
+slug: olbia-customs
+locationCode: olbia
+steps:
+  - heading:
+      en: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      fr: "Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free."
+      de: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      es: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
+      it: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      pt: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
+    description:
+      en: Customs is located before security, near the check-in counters area. ​
+      fr: "Les douanes sont situées avant la sécurité, près de la zone des comptoirs d'enregistrement."
+      de: Der Zoll befindet sich vor der Sicherheitskontrolle, in der Nähe der Check-in Schalter.
+      es: Aduanas está ubicada antes de seguridad, cerca del área de mostradores de facturación.
+      it: "La Dogana si trova prima della sicurezza, vicino all'area dei banchi check-in. ​"
+      pt: A Alfândega está localizada antes da segurança, perto da área dos balcões de check-in.
+    image: /images/customs-approval/olbia-customs/step-2-2-validation-it.svg
+    referenceImage: /images/customs-approval/olbia-customs/olbia.png
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: Cliquez ici pour voir le point de validation
+      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
+      es: Haga clic aquí para ver el punto de validación
+      it: Clicca qui per vedere il punto di validazione
+      pt: Clique aqui para ver o ponto de validação

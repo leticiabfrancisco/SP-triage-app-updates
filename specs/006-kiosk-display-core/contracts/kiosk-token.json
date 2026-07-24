@@ -1,0 +1,94 @@
+{
+  "endpoint": "GET /api/kiosk/token",
+  "description": "Generates a short-lived signed kiosk JWT and returns it encoded in a shopper URL ready to be rendered as a QR code.",
+  "authentication": "None — the endpoint is unauthenticated. Tokens are short-lived (≤ KIOSK_ROTATION_SECONDS) and carry no sensitive personal data.",
+  "rateLimit": "60 requests per minute per IP",
+  "queryParameters": {
+    "airport": {
+      "type": "string",
+      "required": true,
+      "description": "IATA airport code or any non-empty site identifier (e.g. 'LHR'). Accepted as any non-empty string — no format validation."
+    },
+    "location": {
+      "type": "string",
+      "required": true,
+      "description": "Terminal or zone identifier (e.g. 'Terminal5'). Any non-empty string."
+    },
+    "kiosk_id": {
+      "type": "string",
+      "required": true,
+      "description": "Unique identifier for the physical kiosk device (e.g. 'K-007'). Any non-empty string."
+    }
+  },
+  "responses": {
+    "200": {
+      "description": "Token minted successfully.",
+      "contentType": "application/json",
+      "body": {
+        "url": {
+          "type": "string",
+          "description": "Full shopper URL containing the signed JWT. Format: {SHOPPER_BASE_URL}/en/kiosk-verification?t={jwt}. The JWT encodes airport, location, kiosk_id, a unique qr_instance_id, and expiry."
+        },
+        "expiresIn": {
+          "type": "integer",
+          "description": "Seconds until the JWT expires. Equals the KIOSK_ROTATION_SECONDS environment variable (default: 20)."
+        }
+      },
+      "example": {
+        "url": "https://shopper.planet.com/en/kiosk-verification?t=eyJhbGciOiJIUzI1NiJ9...",
+        "expiresIn": 20
+      }
+    },
+    "400": {
+      "description": "One or more required query parameters are missing or empty.",
+      "contentType": "application/json",
+      "body": {
+        "error": {
+          "type": "string",
+          "description": "Human-readable description of the validation failure."
+        }
+      },
+      "example": {
+        "error": "airport is required"
+      }
+    },
+    "429": {
+      "description": "Rate limit exceeded.",
+      "contentType": "application/json",
+      "body": {
+        "error": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "jwtPayload": {
+    "description": "Claims embedded in the signed JWT within the returned URL.",
+    "fields": {
+      "process": { "type": "string", "value": "kiosk-verification" },
+      "ref":     { "type": "string", "description": "Equal to kiosk_id — the primary reference for the kiosk token." },
+      "airport": { "type": "string", "description": "As supplied in the request query parameter." },
+      "location":{ "type": "string", "description": "As supplied in the request query parameter." },
+      "kiosk_id":{ "type": "string", "description": "As supplied in the request query parameter." },
+      "qr_instance_id": { "type": "string", "description": "UUID v4 generated per request. Guarantees every QR code is unique." },
+      "iat": { "type": "integer", "description": "Issued-at Unix timestamp (seconds)." },
+      "exp": { "type": "integer", "description": "Expiry Unix timestamp (seconds). Equals iat + KIOSK_ROTATION_SECONDS." }
+    }
+  },
+  "environmentVariables": {
+    "KIOSK_ROTATION_SECONDS": {
+      "description": "Controls both the JWT expiry and the expiresIn value returned to the client.",
+      "default": 20,
+      "type": "integer"
+    },
+    "SHOPPER_BASE_URL": {
+      "description": "Base URL prepended to the kiosk path to form the full QR code URL.",
+      "default": "https://shopper.planet.com",
+      "type": "string"
+    },
+    "JWT_SECRET": {
+      "description": "HS256 signing secret. Must be ≥ 32 characters. Already required by the API server.",
+      "type": "string"
+    }
+  }
+}

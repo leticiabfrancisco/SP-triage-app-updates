@@ -1,0 +1,36 @@
+{
+    "home": {
+        "title": {
+            "first": "Obtén tu reembolso Tax Free",
+            "second": "en solo 3 pasos"
+        },
+        "lang": {
+            "first": "Elige un",
+            "second": "idioma",
+            "select": "Selecciona un idioma"
+        },
+        "countries": {
+            "select": "Selecciona un país",
+            "where": "¿Dónde has comprado tus bienes?",
+            "other_eu": "Otro país de la UE",
+            "title": {
+                "first": "Elige un país de",
+                "second": "salida"
+            },
+            "coming_soon": "Próximamente más países de salida"
+
+        },
+        "baggage_flow": {
+            "title": "¿Dónde están guardados tus bienes?",
+            "select_label": "Seleccionar tipo de equipaje",
+            "checked_luggage": "Equipaje facturado",
+            "carryon_luggage": "Equipaje de mano"
+        },
+        "airports": {
+            "select": "Seleccionar aeropuerto de salida de la UE",
+            "step": "Paso",
+            "back": "Volver",
+            "view_image": "Haz clic aquí para ver la ubicación"
+        }
+    }
+}

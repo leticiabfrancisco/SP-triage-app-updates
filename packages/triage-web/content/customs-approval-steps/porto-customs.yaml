@@ -1,0 +1,26 @@
+slug: porto-customs
+locationCode: porto
+steps:
+  - heading:
+      en: Get Customs approval at DIVA kiosk
+      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
+      de: Holen Sie die Zollgenehmigung am DIVA Kiosk ein
+      es: Obtén la aprobación de Aduanas en el quiosco DIVA
+      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
+      pt: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
+    description:
+      en: before passport control, next to check in desks 1-15
+      fr: "avant le contrôle des passeports, à côté des comptoirs d'enregistrement 1-15"
+      de: vor der Passkontrolle, neben den Check-in Schaltern 1-15
+      es: antes del control de pasaportes, junto a los mostradores de facturación 1-15
+      it: prima del controllo passaporti, accanto ai banchi check-in 1-15
+      pt: antes do controle de passaportes, junto aos balcões de check-in 1-15
+    image: /images/customs-approval/porto-customs/step-2.svg
+    referenceImage: /images/customs-approval/porto-customs/porto.jpeg
+    referenceImageLabel:
+      en: Click here to see CIVA kiosk
+      fr: Cliquez ici pour voir le kiosque CIVA
+      de: Klicken Sie hier, um den CIVA Kiosk zu sehen
+      es: Haz clic aquí para ver el quiosco CIVA
+      it: Clicca qui per vedere il chiosco CIVA
+      pt: Clique aqui para ver o quiosque E‑Tax Free

@@ -1,0 +1,3691 @@
+{
+  "list": {
+    "spain": {
+      "code": "es",
+      "airports": [
+        {
+          "id": "alicante",
+          "name": "Alicante",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Alicante/Alicante - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/alicante-airport.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, 2nd floor, in front of check in desks 130 and 141",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "barcelona-t1",
+          "name": "Barcelona Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T1 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/barcelona-airport-terminal-1.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, 3rd floor, near check-in desk <strong>200</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T1 - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "barcelona-t2",
+          "name": "Barcelona Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T2 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/barcelona-airport-terminal-2.jpeg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Arrivals area</strong>, ground floor, right side of the stairs to departures, next to Customs",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Barcelona/Barcelona T2 - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bilbao",
+          "name": "Bilbao",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Bilbao/Bilbao - DIVA.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Arrivals area</strong>, ground floor, next to the restaurant",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Bilbao/Bilbao - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t1",
+          "name": "Madrid Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T1 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-1.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>,1st floor, In front of check-in desk <strong>197</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t2",
+          "name": "Madrid Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T2 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-2.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, 1st floor, near check-in desks <strong>510-511</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madrid-t4",
+          "name": "Madrid Terminal 4",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T4 - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/madrid-airport-terminal-4.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, 1st floor, behind check-in desks <strong>829-848</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/Madrid/Madrid T4 - Post.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox next to Guardia Civil office",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "malaga",
+          "name": "Malaga",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Malaga/Malaga - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/malaga-airport.jpeg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>,1st floor, near check-in desks <strong>383-386</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "palma-de-mallorca",
+          "name": "Palma de Mallorca",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/palma-airport.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, 2nd floor, near check-in desk <strong>104-105</strong>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "sevilla",
+          "name": "Sevilla",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/sevilla-airport.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, ground floor, in front of check-in desk area",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox in the Arrivals area",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "valencia",
+          "name": "Valencia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/Valencia/Valencia - DIVA.lottie",
+              "image": "",
+              "additional_image": "/airport-images/spain/valencia-airport.jpg",
+              "additional_image_label": "Click here to see the DIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "<strong>Departures area</strong>, ground floor, check-in area",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via the yellow mailbox",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "name": "Other",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "/animations/default/1- Fill form.lottie",
+              "image": "",
+              "text": "Add your card details securely via our Shopper Portal available <a target='_blank' href='https://shopperportal.weareplanet.com/'>here</a>",
+              "description": "You can also write your debit or credit card number on the Tax Free form"
+            },
+            {
+              "animation": "/animations/default/2a- DIVA.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Go to Customs at your last EU departure point to get a manual stamp",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "/animations/default/3- Send form.lottie",
+              "image": "",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "After stamping your Tax Free forms, return them to Planet by using our dedicated drop boxes, mailing them with Planet’s prepaid envelopes, or sending them via courier to: Planet Tax Free,Domaniewska 39, Warsaw,Poland, 02-672",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "germany": {
+      "code": "de",
+      "airports": [
+        {
+          "id": "frankfurt-airport-t1",
+          "name": "Frankfurt Airport Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/frankfurt_terminal_1_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In, Area C beside Counter 734</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Go to Customs after passport control",
+              "alt_description": "Head to Customs at <strong>Terminal 1 After security Area B before Gate B 41</strong> for goods inspection and manual form stamping.",
+              "alt_additional_image": "/airport-images/germany/frankfurt_terminal_1_carry_on.png",
+              "alt_additional_image_label": "Click here to see the customs location"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "frankfurt-airport-t2",
+          "name": "Frankfurt Airport Terminal 2",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/frankfurt_terminal_2_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 2 Area D Departure (Before security)</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Go to Customs after passport control",
+              "alt_description": "Head to Customs at <strong>Terminal 2 After security Area D</strong> for goods inspection and manual form stamping.",
+              "alt_additional_image": "/airport-images/germany/frankfurt_terminal_2_carry_on.png",
+              "alt_additional_image_label": "Click here to see the customs location"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "berlin-airport-t1",
+          "name": "Berlin Airport Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/berlin_terminal_1_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In, Check-in 711-712</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Go to Customs after security control",
+              "alt_description": "Head to Customs desk <strong> at gate A20, level E1</strong>, for goods inspection and manual form stamping. Alternative customs desk is located at level E2, near Gate C06.",
+              "alt_additional_image": "/airport-images/germany/berlin_terminal_1_carry_on.png",
+              "alt_additional_image_label": "Click here to see the customs location"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "münchen-airport",
+          "name": "München Airport",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/munich_terminal_1_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In B, Level 04</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "/images/germany/step-2b.svg",
+              "alt_text": "Go to Customs after passport control",
+              "alt_description": "Head to Customs at <strong>Terminal 2 - Level 05</strong> for goods inspection and manual form stamping.",
+              "alt_additional_image": "/airport-images/germany/munich_terminal_1_carry_on.png",
+              "alt_additional_image_label": "Click here to see the customs location"
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "stuttgart-airport",
+          "name": "Stuttgart Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/stuttgart_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Departure (Before security) Check-In Terminal 1 Check-in 130-169</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "nürnberg-airport",
+          "name": "Nürnberg Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/nuremberg_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Departure (Before security) Check-In Check-in 2</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "düsseldorf-airport",
+          "name": "Düsseldorf Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/dusseldorf_check_in.jpg",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In office 191</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "köln-bonn-airport",
+          "name": "Köln Bonn Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2a.svg",
+              "additional_image": "/airport-images/germany/cologne_bonn_check_in.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In</strong> for inspection and stamping. Customs will drop off your bag after.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "hannover-airport",
+          "name": "Hannover Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/germany/step-1.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-2c.svg",
+              "additional_image": "/airport-images/germany/hannover.png",
+              "additional_image_label": "Click here to see the customs location",
+              "text": "Bring your tagged bag to Customs",
+              "description": "<span class=\"font-bold text-highlighted-red\">Bring your luggage to Customs</span> at <strong>Terminal C Departure (Before security) Check-In</strong> for inspection and stamping.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/germany/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use the prepaid Planet envelope and drop it in a mailbox or Planet dropbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "italy": {
+      "code": "it",
+      "airports": [
+        {
+          "id": "rome-fiumicino-t1",
+          "name": "Rome Fiumicino Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/rome_terminal_1.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit the Planet desk, Planet kiosk or Customs near check-in counter 125 for digital stamping of your Tax Free form.",
+              "description": "Our desk is located in the check-in area, before security.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "rome-fiumicino-t3",
+          "name": "Rome Fiumicino Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/rome_terminal_3.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit the Planet desk, Planet kiosk or Customs before security near check-in counter 224 for digital stamping of your Tax Free form.",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "rome-ciampino",
+          "name": "Rome Ciampino",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Keep them in your carry-on luggage.",
+              "description": "Ensure your card number is written on the Tax Free form. Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/ciampino.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Go to Customs office for digital stamping of your Tax Free form.",
+              "description": "Customs is located after security checks. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "milan-malpensa-t1",
+          "name": "Milan Malpensa Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-3-validation-it.svg",
+              "additional_image": "/airport-images/italy/malpensa_terminal_1.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit the Planet desk, Planet kiosk or Customs  in check-in area 12 for digital stamping of your Tax Free form.",
+              "description": "Our desk is located before passport control.<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ Customs validation is available ONLY at Check-in Area 12. No Customs validation services are provided in any other area of the airport.</span>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "milan-malpensa-t2",
+          "name": "Milan Malpensa Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Keep them in your carry-on luggage.",
+              "description": "Ensure your card number is written on the Tax Free form. Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-1-validation-it.svg",
+              "additional_image": "/airport-images/italy/malpensa_terminal_2.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Go to Planet kiosk or Customs office for digital stamping of your Tax Free form.",
+              "description": "They are located after security, near gates D–E.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "venice",
+          "name": "Venice",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-4-validation-it.svg",
+              "additional_image": "/airport-images/italy/venice.jpg",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit the Planet desk or Customs for digital stamping of your Tax Free form.",
+              "description": "The Planet desk is in front of check-in counter 38, first floor, departures area",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "naples",
+          "name": "Naples",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Keep them in your carry-on luggage.",
+              "description": "Ensure your card number is written on the Tax Free form. Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/naples.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Go to Customs office for digital stamping of your Tax Free form.",
+              "description": "Customs is located just after security, on the left side of the corridor.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "linate",
+          "name": "Linate",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/linate.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located in check-in area 8, before security.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bergamo-airport-orio-al-serio",
+          "name": "Bergamo Airport Orio al Serio",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/bergamo.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located on the ground floor in the check-in area, near check-in counter 1.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bologna",
+          "name": "Bologna",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/bologna.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located on the ground floor, next to the arrivals exit and the info point.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "florence",
+          "name": "Florence",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/florence.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located on the ground floor, to the left of the ramps leading to the check-in level.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "pisa",
+          "name": "Pisa",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/pisa.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located on the ground floor next to the arrivals exit.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "catania",
+          "name": "Catania",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/catania.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before check-in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located at the arrivals at the end of the terminal on the right​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "olbia",
+          "name": "Olbia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/olbia.png",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located before security, near the check-in counters area. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "palermo",
+          "name": "Palermo",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Arrive early at the airport and ensure your goods are unused. Ensure your card number is written on the Tax Free form.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/palermo.jpg",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Before checking in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is located on the first floor, in check-in area B. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via Planet dropbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically. Otherwise, return your form with card number to Planet via Planet dropbox or the red official mailbox​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "name": "Other",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/italy/step-1-it.svg",
+              "text": "Please ensure your Tax-Free form accurately shows your full name, passport number, country of residence, passport country of issuing, and card number.",
+              "description": "Alternatively, you can securely add your card details via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-2-2-validation-it.svg",
+              "additional_image": "/airport-images/italy/other.jpg",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Prior to check-in, visit Customs for digital stamping of your Tax Free form.",
+              "description": "Customs is always located before security checks",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/italy/step-3-it.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form in the prepaid Planet envelope via mailbox. Take a clear picture of your form for your own reference.",
+              "description": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically .Otherwise, return your form with card number to Planet via the red official mailbox",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "portugal": {
+      "code": "pt",
+      "airports": [
+        {
+          "id": "lisbon-t1",
+          "name": "Lisbon Terminal 1",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-t1.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at CIVA kiosk",
+              "description": "Located before passport control, 4th level, next to check in area and oversize luggage",
+              "alt_animation": "",
+              "alt_image": "/images/portugal/step-2.svg",
+              "alt_text": "Get Customs approval at CIVA kiosk",
+              "alt_description": "Located after security control, 5th level, before entering Duty-Free area",
+              "alt_additional_image": "/airport-images/portugal/lisbon-t1-handluggage.jpeg",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your form with card number to Planet via Planet mailbox",
+              "description": "after passport control, Planet desk in front of Customs office , or near gate 41, non Schengen area or Schengen area, next to passport control",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lisbon-t2",
+          "name": "Lisbon Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-t2.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at CIVA kiosk",
+              "description": "Next to check in desk 201",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your form with card number to Planet via Planet mailbox",
+              "description": "after passport control",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "porto",
+          "name": "Porto",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/porto.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "before passport control, next to check in desks 1-15",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via Planet mailbox",
+              "description": "after passport control, in front of gate 32",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "faro",
+          "name": "Faro",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/faro.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at CIVA kiosk",
+              "description": "Departures, ground floor, before passport control, in front of check in desk 25",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via Planet mailbox",
+              "description": "Departures, first floor, after passport control, on the right side after the escalators",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "madeira",
+          "name": "Madeira",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/madeira.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at DIVA kiosk",
+              "description": "Departures, before passport control, in front of checkin desk 15",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via Planet mailbox",
+              "description": "Departures, before passport control, in front of check in desk 15",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lisbon-cruise-port-santa-apollonia",
+          "name": "Lisbon cruise port Santa Apollonia",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-apollonia.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at CIVA kiosk",
+              "description": "Departures area, after passport control",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via Planet mailbox",
+              "description": "Departures area, after passport control, in front of  Customs office",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lisbon-cruise-port---jardim-do-tabaco-quay",
+          "name": "Lisbon cruise port - Jardim do Tabaco Quay",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "/airport-images/portugal/lisbon-jardim.jpeg",
+              "additional_image_label": "Click here to see CIVA kiosk",
+              "text": "Get Customs approval at CIVA kiosk",
+              "description": "Departures area, after passport control",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "If you added your card through Shopper Portal, no further action is required, you’ll be paid automatically<br>Otherwise, return your form with card number to Planet via Planet mailbox",
+              "description": "Departures area, after passport control, next to Customs office",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "other",
+          "name": "Other",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/portugal/step-1.svg",
+              "text": "Before Customs validation, add the card number for your refund on your <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal profile</a>",
+              "description": "Alternatively, you can also write your debit or credit card number on the Tax Free form."
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-2.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Go to Customs at your last EU departure point to get a manual stamp",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/portugal/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "After stamping your Tax Free forms, return them to Planet by using our dedicated drop boxes, mailing them with Planet’s prepaid envelopes, or sending them via courier to: Planet Tax Free, Domaniewska 39, Warsaw, Poland, 02-672",
+              "description": "",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "ireland": {
+      "code": "ie",
+      "airports": [
+        {
+          "id": "dublin-airport-t1",
+          "name": "Dublin Airport Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2a.svg",
+              "additional_image": "/airport-images/ireland/dublin-t1.jpg",
+              "additional_image_label": "Click here to see Planet refund desk",
+              "text": "Get your refund at the Planet desk after security",
+              "description": "After airport security, follow the signs for Gates 301-307A. Once you pass the WHSmith shop, the Planet Desk is on the left.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "dublin-airport-t2",
+          "name": "Dublin Airport Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2a.svg",
+              "additional_image": "/airport-images/ireland/dublin-t2.jpg",
+              "additional_image_label": "Click here to see Planet refund desk",
+              "text": "Get your refund at the Planet desk after security",
+              "description": "After airport security, proceed to the main shopping area. The Planet desk is situated to the right side of the Irish Memories shop",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "shannon-airport",
+          "name": "Shannon Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2b.svg",
+              "additional_image": "/airport-images/ireland/shannon.jpg",
+              "additional_image_label": "Click here to see Planet refund desk",
+              "text": "Get your refund at the Planet desk after security",
+              "description": "After Airport Security, pass through the Duty-Free Shop. The Planet desk is to the right-hand side of the Sheridan Bar, opposite to WHSmith",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "kerry-airport",
+          "name": "Kerry Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/kerry.png",
+              "additional_image_label": "Click here to see Planet mailbox",
+              "text": "Deposit your Tax Free in the Planet drop box",
+              "description": "After Airport Security, pass through the shopping area. The Planet drop box is to the left-hand side, approximately 10m from the door",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "cork-airport",
+          "name": "Cork Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/cork.png",
+              "additional_image_label": "Click here to see Planet mailbox",
+              "text": "Deposit your Tax Free in the Planet drop box",
+              "description": "After Airport Security, pass through the shopping area. The Planet drop box is to the right, next to the ladies toilet",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "ireland-west-(knock)-airport",
+          "name": "Ireland West (Knock) Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2c.svg",
+              "additional_image": "/airport-images/ireland/ireland-west.jpg",
+              "additional_image_label": "Click here to see Planet mailbox",
+              "text": "Deposit your Tax Free in the Planet drop box",
+              "description": "After Airport Security, next to the Duty-Free retail cash desk in the departures area",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "departure-by-ship",
+          "name": "Departure by ship",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/ireland/step-1.svg",
+              "text": "Complete all shopper details on the Planet Tax Free form",
+              "description": "Ensure all customer details are completed on the Planet Tax Free form, including name, address, country, EU arrival and departure dates, passport number, email, credit card number, and shopper signature."
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-2d.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Get Customs approval at the ferry or cruise port",
+              "description": "If Customs are unavailable, contact your ferry or cruise ship operators onboard guest services team",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/ireland/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Note for High-Value Purchases and Great Britain Residents",
+              "description": "For items worth €2,000 or more, all shoppers must obtain a Customs stamp in person and keep items available for inspection. GB Residents: VAT refunds are restricted for purchases over the equivalent of £390. Visit our airport desk or <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contact us</a> for help.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "france": {
+      "code": "fr",
+      "airports": [
+        {
+          "id": "paris-charles-de-gaulle-t1",
+          "name": "Paris-Charles de Gaulle Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image1.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 1, Level 2 Departure – next to check-in desk 6.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2b",
+          "name": "Paris-Charles de Gaulle Terminal 2B",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image2.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2B, Level 0 Arrivals – near the arrivals door",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2c",
+          "name": "Paris-Charles de Gaulle Terminal 2C",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image3.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2C, Level 1 Arrivals – near the exit of arrivals.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2d",
+          "name": "Paris-Charles de Gaulle Terminal 2D",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image4.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2D, Level 1 Departure – next to check-in desk 4.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2e",
+          "name": "Paris-Charles de Gaulle Terminal 2E",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image5.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2E, Level 2 Departures – near check-in desk 3.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t2f",
+          "name": "Paris-Charles de Gaulle Terminal 2F",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image6.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2F, Level 0 Arrivals – near the only arrivals door in the terminal.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-charles-de-gaulle-t3",
+          "name": "Paris-Charles de Gaulle Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image7.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 3, Arrivals level – at the taxi station entrance.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-orly-t1-2",
+          "name": "Paris-Orly Terminal 1-2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image8.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 1-2, Level 1 Departures – near Gate 21d.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-orly-t3",
+          "name": "Paris-Orly Terminal 3",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image9.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 3, Level 0 Arrivals – near Arrivals 3.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-orly-t4",
+          "name": "Paris-Orly Terminal 4",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image10.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 4, Level 0 – near Gate 46d.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-beauvais",
+          "name": "Paris-Beauvais",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image20.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 1 Arrivals level – near the exit and taxi station.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lyon-saint-exupéry-t1",
+          "name": "Lyon-Saint-Exupéry Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image11.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 1, Hall B Arrivals, near passengers exit",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "lyon-saint-exupéry-t2",
+          "name": "Lyon-Saint-Exupéry Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image12.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2, Hall A Arrivals, near passengers door exit",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "basel-mulhouse-freiburg",
+          "name": "Basel-Mulhouse-Freiburg",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image13.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "French sector, Level 3 Departures.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "biarritz-airport",
+          "name": "Biarritz Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Departures Hall (available 24/7)",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "marseille-provence",
+          "name": "Marseille Provence",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image14.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 1, Hall A, Level 0 – go through the corridor behind the self-service check-in kiosks.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "nice-côte-d'azur-t1",
+          "name": "Nice Côte d'Azur Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image15.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 1 – near Arrivals door A2.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "nice-côte-d'azur-t2",
+          "name": "Nice Côte d'Azur Terminal 2",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image16.jpeg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Terminal 2 – near Arrivals door A3.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bordeaux-hall-a",
+          "name": "Bordeaux Hall A",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image17.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Hall A Departures level – opposite the check-in counters.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "bordeaux-hall-b",
+          "name": "Bordeaux Hall B",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image18.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Hall B Departures level – next to the area for unaccompanied minors.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "toulouse",
+          "name": "Toulouse",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image19.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Hall D, arrivals floor near door 4",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "eurotunnel",
+          "name": "Eurotunnel",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you depart: customs & guidelines",
+              "description": "Do not use your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image21.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Exit 42 “Channel Tunnel”. Follow signs to \"Passenger Building\". Barcode readers are located inside the Passenger Building. In case of a technical issue, the Customs Office is located a bit further ahead.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "paris-gare-du-nord",
+          "name": "Paris Gare du Nord",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you depart: customs & guidelines",
+              "description": "Arrive at the train station early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image22.jpeg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "After security and border police, in the Eurostar departure lounge.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "geneva-train-station",
+          "name": "Geneva Train Station",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you depart: customs & guidelines",
+              "description": "Arrive early, as queues may cause delays. Do not use your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image23.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Validation at the French Customs Desk inside the station when you arrived (staffed daily from 6:30 a.m. to 6:30 p.m.). The validation kiosks are usually only active for TGV Lyria trains arriving from Paris.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "geneva-airport-t1",
+          "name": "Geneva Airport Terminal 1",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image24.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Follow signs for  “French sector”. You'll reach the corridor leading to Gate F, where the French Customs Office is located at the end.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "basel-train-station",
+          "name": "Basel Train Station",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you depart: customs & guidelines",
+              "description": "Arrive early, as queues may cause delays. Do not use your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image25.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "Open from 8:00 a.m. to 4:00 p.m., Monday to Friday. Go to the \"Douanes\" office for French forms, located directly on the platform, at the exit of trains coming from France. Do not go to 'Zoll' as Swiss Customs can't validate EU forms.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "dropboxes",
+          "name": "Dropboxes",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/france/step-1.svg",
+              "text": "Before you fly: customs & check-in guidelines",
+              "description": "Arrive at the airport early, as queues may cause delays. Do not use or check in your goods before obtaining a customs stamp, as they may be required for inspection."
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-2.svg",
+              "additional_image": "/airport-images/france/image26.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Get Customs approval at Pablo kiosk",
+              "description": "It is also possible to send your tax refund forms by national post",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/france/step-3.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "How to receive your Tax Free refund",
+              "description": "If you provided your card in store, no further action is required, you’ll be paid automatically. If you are not able to get cash refund please add card details securely via our Shopper Portal. If you are not able to connect you on <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>, write your card number on the Tax Free form and return it via Planet dropbox or mailbox.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "austria": {
+      "code": "at",
+      "airports": [
+        {
+          "id": "vienna",
+          "name": "Vienna",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/austria/step1-at.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/austria/step2a-at.svg",
+              "additional_image": "/airport-images/austria/vienna-a.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Bring your luggage to DEV kiosk <span class='underline'>before check-in</span>",
+              "description": "Scan your passport at the DEV Kiosk to check your vouchers. If any are missing, use the 'Add Voucher' option to include them. If unable to add, submit a validation request and <strong>bring the missing document to the validation desk.</strong> If there's no one at the desk, use the courtesy phone or call +43 66488384818 <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Click here to see how to use the kiosk</a>",
+              "alt_animation": "",
+              "alt_image": "/images/austria/step2b-at.svg",
+              "alt_text": "Bring your Items to DEV kiosk <span class='underline'>after check-in</span>",
+              "alt_description": "Scan your passport at the DEV Kiosk to check your vouchers. If any are missing, use the 'Add Voucher' option to include them. If unable to add, submit a validation request and <strong>bring the missing document to the validation desk.</strong> If there's no one at the desk, use the courtesy phone or call +43 66488384818 <a class='underline' target='_blank' href='https://youtu.be/fG0mvtzTtAo?feature=shared&t=26'>Click here to see how to use the kiosk</a>",
+              "alt_additional_image": "/airport-images/austria/vienna-b.png",
+              "alt_additional_image_label": "Click here to see the location"
+            },
+            {
+              "animation": "",
+              "image": "/images/austria/step3-at.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use Planet envelope and drop it in Planet dropbox or the offcial mailbox. Take a photo for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "netherlands": {
+      "code": "nl",
+      "airports": [
+        {
+          "id": "schiphol-airport",
+          "name": "Schiphol Airport",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/netherlands/step1-nl.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport & card number, plus the store receipt - or add card details securely via our <a target='_blank' href='https://shopperportal.weareplanet.com/'>Shopper Portal</a>."
+            },
+            {
+              "animation": "",
+              "image": "/images/netherlands/step2a-nl.svg",
+              "additional_image": "/airport-images/netherlands/schiphol-a.png",
+              "additional_image_label": "Click here to see the location",
+              "text": "Bring your bag to Customs",
+              "description": "Before check-In, bring your luggage to Customs at Departure 3 (before security) for inspection and validation.",
+              "alt_animation": "",
+              "alt_image": "/images/netherlands/step2b-nl.svg",
+              "alt_text": "Go to Customs after passport control",
+              "alt_description": "Bring your carry-on luggage to Customs in Lounge 3 (after security) for validation.",
+              "alt_additional_image": "/airport-images/netherlands/schiphol-b.png",
+              "alt_additional_image_label": "Click here to see the location"
+            },
+            {
+              "animation": "",
+              "image": "/images/netherlands/step3-nl.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form",
+              "description": "Use Planet envelope and drop it in Planet dropbox (next to Planet counter) or the offcial mailbox. Take a photo of the stamped form for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ],
+          "country_specific_flow": {
+            "has_two_baggage_flows": true,
+            "steps": [
+              {
+                "image": "/images/netherlands/custom/step1-nl.svg",
+                "text": "Get the obligatory NL Customs VAT app <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline text-teal-200\" href=\"https://apps.apple.com/no/app/nl-customs-vat/id1592523001\">Download App Store</a> - <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline text-teal-200\" href=\"https://play.google.com/store/apps/details?id=nl.belastingdienst.mvt.reiziger.pub\">Download on Google Play</a>",
+                "description": "❗ The app is mandatory to receive Customs validation. No validation = No refund. <br/>Register in the app by scanning your passport. You will see the list of your purchases in the app. Enter your travel details."
+              },
+              {
+                "image": "/images/netherlands/custom/step2a-nl.svg",
+                "text": "Bring your items to Customs area",
+                "description": "Before checking in your luggage, take your items to Customs at Departure 3 (before security) for inspection and digital validation.<br/> ⚠️Have the mobile app ready.",
+                "additional_image": "/airport-images/netherlands/schiphol-a.png",
+                "alt_image": "/images/netherlands/custom/step2b-nl.svg",
+                "alt_text": "Bring your items to Customs area",
+                "alt_description": "Take your items in your carry-on luggage to Customs in Lounge 3 (after security) for inspection and digital validation. <br/> ⚠️Have the mobile app ready.",
+                "alt_additional_image": "/airport-images/netherlands/schiphol-b.png"
+              },
+              {
+                "image": "/images/netherlands/custom/step3a-nl.svg",
+                "text": "Submit validation request",
+                "description": "🛃 While standing near Customs, turn on <strong>Bluetooth and Location</strong> on your phone. Open the NL Customs VAT app, tap <strong>Start Verification</strong>, allow the requested permissions, then tap <strong>Submit</strong>."
+              },
+              {
+                "image": "/images/netherlands/custom/step3b-nl.svg",
+                "text": "Submit validation request",
+                "description": "✅ A green checkmark means your validation is granted and the process is complete.<br> ⛔ If directed for inspection, you must present your items to a Customs officer to complete the validation process."
+              },
+              {
+                "image": "/images/netherlands/step3-nl.svg",
+                "text": "How to receive your Tax Free refund",
+                "description": "If you provided your card in store, no further action is required. You'll be paid automatically once your validation is processed by Planet. Otherwise, write your card number on the Tax Free form and return it via Planet dropbox or mailbox."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "czech-republic": {
+      "code": "cz",
+      "airports": [
+        {
+          "id": "prague",
+          "name": "Prague",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step1-cz.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Ensure your personal details are written on the Planet Tax Free form -  including your name, home address, passport & card number."
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step2b-cz.svg",
+              "additional_image": "/airport-images/czechrepublic/prague.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Before check-in, go to Customs in Terminal 1 departure hall​",
+              "description": "Bring your goods with you. The Customs officer will verify your documents and stamp your form. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step3-cz.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form​",
+              "description": "Use Planet envelope and drop it in Planet dropbox or the public mailbox. Take a photo of your form and validation confirmation for your records.​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ],
+          "country_specific_flow": {
+            "has_two_baggage_flows": false,
+            "steps": [
+              {
+                "image": "/images/czechrepublic/step1-cz.svg",
+                "text": "Complete your Tax Free form",
+                "description": "Ensure your personal details are written on the Planet Tax Free form -  including your name, home address, passport & card number."
+              },
+              {
+                "image": "/images/czechrepublic/step2a-cz.svg",
+                "text": "Before check-in, go to Customs kiosk in Terminal 1 departure hall​",
+                "description": "Bring your goods with you. Scan your passport in the kiosk, enter your flight number, and scan your form’s barcode. The kiosk will print a validation confirmation or direct you to customs. ​\n\nIf your form is not recognized, go to Customs desk for a physical stamp.",
+                "additional_image": "/airport-images/czechrepublic/prague.jpg",
+                "alt_image": "",
+                "alt_text": "",
+                "alt_description": "",
+                "alt_additional_image": ""
+              },
+              {
+                "image": "/images/czechrepublic/step3-cz.svg",
+                "text": "Return your stamped form​",
+                "description": "Use Planet envelope and drop it in Planet dropbox or the public mailbox. Take a photo of your form and validation confirmation for your records.​"
+              }
+            ]
+          }
+        },
+        {
+          "id": "other-airports",
+          "name": "Other airports",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step1-cz.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Ensure your personal details are written on the Planet Tax Free form -  including your name, home address, passport & card number."
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step2b-cz.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Go to Customs at your last EU departure point to get a manual stamp",
+              "description": "Bring your goods with you. The Customs officer will verify your documents and stamp your form. ​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/czechrepublic/step3-cz.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form​",
+              "description": "Use Planet envelope and drop it in Planet dropbox or the public mailbox. Take a photo of your form and validation confirmation for your records.​",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "finland": {
+      "code": "fi",
+      "airports": [
+        {
+          "id": "helsinki-vantaa-international-airport",
+          "name": "Helsinki-Vantaa International Airport",
+          "has_two_baggage_flows": true,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/finland/step1-fl.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Write your personal details on your Planet Tax Free form –  including your name, home address, passport & card number."
+            },
+            {
+              "animation": "",
+              "image": "/images/finland/step2a-fl.svg",
+              "additional_image": "/airport-images/finland/helsinki-a.jpg",
+              "additional_image_label": "Click here to see the point of validation",
+              "text": "Prior to check-in, go to Planet desk or Customs office to stamp your Tax Free form",
+              "description": "Planet desk & Customs office are located in <strong>Arrivals hall</strong>, next to Taxi Point. If Planet desk is closed, use the courtesy phone at the Customs desk to call an officer to you. Have the goods ready for inspection.",
+              "alt_animation": "",
+              "alt_image": "/images/finland/step2b-fl.svg",
+              "alt_text": "Go to Customs after Security control",
+              "alt_description": "Please head to Customs desk next to gate 29 for goods inspection and Customs validation. Use the courtesy phone at the desk to call an officer to you. <span style=\"color:Red;\">There is no Customs desk outside Schengen area – you must complete the process <u>before passport control</u>.</span>",
+              "alt_additional_image": "/airport-images/finland/helsinki-b.jpg",
+              "alt_additional_image_label": "Click here to see the point of validation"
+            },
+            {
+              "animation": "",
+              "image": "/images/finland/step3a-fl.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Return your stamped form to Planet",
+              "description": "Return your stamped Tax Free form at Planet desk, or leave it at Planet dropbox. Take a photo of your form and validation confirmation for your records.\nYou can track the status of your Finnish forms at <a target='_blank' href='https://europe-taxfree.planetpayment.com/MyAccount/Login.aspx'>MyAccount</a>.",
+              "alt_animation": "",
+              "alt_image": "/images/finland/step3b-fl.svg",
+              "alt_text": "Return your stamped form to Planet",
+              "alt_description": "Use Planet envelope and leave your form in Planet dropbox next to Customs office. Alternatively, mail the form to Planet Payment, 39 Domaniewska, 02-672, Warsaw, Poland. Take a photo of your form and validation confirmation for your records.\nYou can track the status of your Finnish forms at <a target='_blank' href='https://europe-taxfree.planetpayment.com/MyAccount/Login.aspx'>MyAccount</a>.",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "greece": {
+      "code": "gr",
+      "airports": [
+        {
+          "id": "athens-airport",
+          "name": "Athens Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/greece/step1-gr.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Please include your name, address, passport number & card number. \nKeep the purchase receipt with you."
+            },
+            {
+              "animation": "",
+              "image": "/images/greece/step2-gr.svg",
+              "additional_image": "/airport-images/greece/athens-a.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Prior to check-in, go to Customs office to stamp your Tax Free form",
+              "description": "Customs office is located in departures area, 1st floor, Check-In Counter No 61 (Public Access Area). Have your items ready for inspection.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/greece/step3-gr.svg",
+              "additional_image": "/airport-images/greece/athens-b.jpg",
+              "additional_image_label": "Click here to see the dropbox",
+              "text": "Return your stamped Tax Free form to Planet",
+              "description": "Use Planet envelope and leave your documents in Planet dropbox, in front of Onexchange desk after passport control, before Duty Free. \nAlternatively, mail the form to Planet Payment, 39 Domaniewska, 02-672, Warsaw, Poland. Take photo of the stamped from for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    },
+    "denmark": {
+      "code": "dk",
+      "airports": [
+        {
+          "id": "billund-airport",
+          "name": "Billund Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/denmark/step1-dk.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Write your personal details on your Planet Tax Free form –  including your name, home address, passport & card number."
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step2a-dk.svg",
+              "additional_image": "/airport-images/denmark/billund.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Before check-in, go to Customs office to stamp your Tax Free form",
+              "description": "Customs office is located on Level 1, next to Arrivals exit. <span style=\"color:Red;\">There is no Customs office after security.</span>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step3a-dk.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Get your refund",
+              "description": "Get your refund at Global Exchange (Airside departure area, level 2, after security).\nAlternatively, you can mail the stamped form to Planet Payment, 39 Domaniewska, 02-672, Warsaw, Poland, for a refund to your card. Take a photo of your form and customs stamp for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        },
+        {
+          "id": "copenhagen-airport",
+          "name": "Copenhagen Airport",
+          "has_two_baggage_flows": false,
+          "steps": [
+            {
+              "animation": "",
+              "image": "/images/denmark/step1-dk.svg",
+              "text": "Complete your Tax Free form",
+              "description": "Write your personal details on your Planet Tax Free form –  including your name, home address, passport & card number."
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step2b-dk.svg",
+              "additional_image": "/airport-images/denmark/copenhagen.jpg",
+              "additional_image_label": "Click here to see the location",
+              "text": "Before check-in, go to Planet desk or Customs office to stamp your Tax Free form",
+              "description": "Planet desk is located next to SAS Service Point, between Terminal 2 and Terminal 3.\nFor purchases with  <span style=\"color:Red;\">items over 25 000 DKK</span> and Tax Free forms issued outside Denmark Sweeden or Norway, you must receive a stamp at <span style=\"color:Red;\">Customs office in Terminal 3.</span>",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            },
+            {
+              "animation": "",
+              "image": "/images/denmark/step3b-dk.svg",
+              "additional_image": "",
+              "additional_image_label": "",
+              "text": "Get your refund at Planet desk",
+              "description": "If the desk is closed, leave stamped form in the Planet dropbox for a refund to your card.\nTravellers in transit or shopping at retail partners after security may visit Forex Airside or Prosegur Airside in Terminal 3 and Pier 3.\nAlternatively, you can mail the stamped form to Planet Payment, 39 Domaniewska, 02-672, Warsaw, Poland, for a refund to your card. Take a photo of your form and customs stamp for your records.",
+              "alt_animation": "",
+              "alt_image": "",
+              "alt_text": "",
+              "alt_description": "",
+              "alt_additional_image": "",
+              "alt_additional_image_label": ""
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

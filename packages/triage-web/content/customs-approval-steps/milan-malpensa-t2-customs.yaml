@@ -1,0 +1,26 @@
+slug: milan-malpensa-t2-customs
+locationCode: milan-malpensa-t2
+steps:
+  - heading:
+      en: Go to Planet kiosk or Customs office for digital stamping of your Tax Free form.
+      fr: Présentez-vous au kiosque Planet ou au bureau des douanes pour faire valider digitalement votre formulaire de détaxe.
+      de: Besuchen Sie den Planet-Kiosk oder den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      es: Ve al kiosco de Planet o a la oficina de Aduanas para el sellado digital de tu formulario Tax Free.
+      it: Prima di effettuare il check-in, visita il chiosco Planet o la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      pt: Dirija‑se ao quiosque da Planet ou à Alfândega para a validação digital do seu formulário Tax Free.
+    description:
+      en: They are located after security, near gates D–E.
+      fr: Ils sont situés après la sécurité, près des portes D–E.
+      de: Sie befinden sich nach der Sicherheitskontrolle, in der Nähe der Gates D–E.
+      es: Están ubicados después de seguridad, cerca de las puertas D-E.
+      it: Si trovano dopo la sicurezza, vicino ai gate D–E.
+      pt: Eles estão localizados após a segurança, perto dos portões D-E.
+    image: /images/customs-approval/milan-malpensa-t2-customs/step-2-1-validation-it.svg
+    referenceImage: /images/customs-approval/milan-malpensa-t2-customs/malpensa_terminal_2.png
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: Cliquez ici pour voir le point de validation
+      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
+      es: Haga clic aquí para ver el punto de validación
+      it: Clicca qui per vedere il punto di validazione
+      pt: Clique aqui para ver o ponto de validação

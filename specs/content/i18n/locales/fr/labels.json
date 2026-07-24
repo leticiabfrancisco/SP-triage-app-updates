@@ -1,0 +1,35 @@
+{
+    "home": {
+        "title": {
+            "first": "Obtenez votre remboursement Tax Free",
+            "second": "en seulement 3 étapes"
+        },
+        "lang": {
+            "first": "Choisissez une",
+            "second": "langue",
+            "select": "Sélectionnez une langue"
+        },
+        "countries": {
+            "select": "Sélectionnez un pays",
+            "where": "Où avez-vous acheté vos biens?",
+            "other_eu": "Autre pays de l'UE",
+            "title": {
+                "first": "Choisissez un pays de",
+                "second": "départ"
+            },
+            "coming_soon": "Davantage de pays disponible bientôt"
+        },
+        "baggage_flow": {
+            "title": "Où sont stockés vos biens ?",
+            "select_label": "Sélectionnez le type de bagage",
+            "checked_luggage": "Bagage enregistré",
+            "carryon_luggage": "Bagage à main"
+        },
+        "airports": {
+            "select": "Sélectionnez l'aéroport de départ de l'UE",
+            "step": "Étape",
+            "back": "Retourner",
+            "view_image": "Cliquez ici pour voir l'image"
+        }
+    }
+}

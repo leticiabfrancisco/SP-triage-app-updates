@@ -1,0 +1,29 @@
+slug: madrid-t1-customs
+locationCode: madrid-t1
+steps:
+  - heading:
+      en: "Get Customs approval at DIVA kiosk"
+      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
+      de: "Holen Sie die Zollgenehmigung am DIVA Kiosk ein"
+      es: "Obtén la aprobación de aduanas en el quiosco DIVA"
+      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
+      pt: "Obtenha a aprovação da Alfândega no quiosque DIVA"
+      ar: "Get Customs approval at DIVA kiosk"
+    description:
+      en: "<strong>Departures area</strong>, 1st floor, in front of check-in desk <strong>197</strong>"
+      fr: "<strong>Zone des départs</strong>, 1er étage, devant le comptoir d'enregistrement <strong>197</strong>"
+      de: "<strong>Abflugbereich</strong>, 1. Etage, vor dem Check-in Schalter <strong>197</strong>"
+      es: "<strong>Zona de salidas</strong>, planta 1, frente al mostrador de facturación <strong>197</strong>"
+      it: "<strong>Area Partenze</strong>, 1° piano, di fronte al banco check-in <strong>197</strong>"
+      pt: "<strong>Área de Partidas</strong>, 1º andar, em frente ao balcão de check-in <strong>197</strong>"
+      ar: "<strong>Departures area</strong>, 1st floor, in front of check-in desk <strong>197</strong>"
+    animationPath: /lottie/madrid-t1-diva.lottie
+    referenceImage: /images/customs-approval/madrid-t1-customs/referenceImage.jpg
+    referenceImageLabel:
+      en: "Click here to see the DIVA kiosk"
+      fr: "Cliquez ici pour voir le kiosque DIVA"
+      de: "Klicken Sie hier, um den DIVA Kiosk zu sehen"
+      es: "Haz click aqui para ver el quiosco DIVA"
+      it: "Clicca qui per vedere il chiosco DIVA"
+      pt: "Clique aqui para ver o quiosque DIVA"
+      ar: "Click here to see the DIVA kiosk"

@@ -1,0 +1,23 @@
+slug: billund-airport-customs
+locationCode: billund-airport
+steps:
+  - heading:
+      en: Before check-in, go to Customs office to stamp your Tax Free form
+      fr: "Avant l'enregistrement, présentez-vous au bureau des douanes pour faire tamponner votre formulaire de détaxe."
+      de: Vor dem Check-in sollten Sie beim Zollamt Ihr Tax-Free-Formular abstempeln lassen.
+      es: Antes de facturar, acude a la oficina de Aduanas para que te sellen el formulario de Tax Free.
+      pt: Antes do check-in, dirija-se à Alfândega para carimbar o formulário Tax Free
+    description:
+      en: "Customs office is located on Level 1, next to Arrivals exit. <span style=\"color:Red;\">There is no Customs office after security.</span>"
+      fr: "Le bureau des douanes se trouve au niveau 1, à côté de la sortie des arrivées. <span style=\"color:Red;\">Il n'y a pas de bureau des douanes après le contrôle de sécurité.</span>"
+      de: "Das Zollamt befindet sich auf Ebene 1, neben dem Ausgang der Ankunftshalle. <span style=\"color:Red;\">Nach der Sicherheitskontrolle befindet sich kein Zollamt.</span>"
+      es: "La oficina de Aduanas se encuentra en la planta 1, junto a la salida de Llegadas <span style=\"color:Red;\"> No hay oficina de Aduanas después del control de seguridad.</span>"
+      pt: "O posto da Alfândega situa-se no piso 1, junto à saída das chegadas.<span style=\"color:Red;\">Não existe posto da Alfândega após a segurança </span>"
+    image: /images/customs-approval/billund-airport-customs/step2a-dk.svg
+    referenceImage: /images/customs-approval/billund-airport-customs/billund.jpg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      pt: Clique aqui para ver a localização

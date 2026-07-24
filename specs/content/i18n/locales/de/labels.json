@@ -1,0 +1,36 @@
+{
+    "home": {
+        "title": {
+            "first": "Holen Sie sich Ihre Tax Free Rückerstattung",
+            "second": "in nur 3 Schritten"
+        },
+        "lang": {
+            "first": "Wählen Sie eine",
+            "second": "Sprache",
+            "select": "Sprache auswählen"
+        },
+        "countries": {
+            "select": "Land auswählen",
+            "where": "Wo haben Sie Ihre Waren gekauft?",
+            "other_eu": "Anderes EU-Land",
+            "title": {
+                "first": "Wählen Sie ein Land des",
+                "second": "Abflugs"
+            },
+            "coming_soon": "Weitere Abflugländer folgen in Kürze"
+
+        },
+        "baggage_flow": {
+            "title": "Wo wird Ihre Ware aufbewahrt?",
+            "select_label": "Gepäckart auswählen",
+            "checked_luggage": "Aufgegebenes Gepäck",
+            "carryon_luggage": "Handgepäck"
+        },
+        "airports": {
+            "select": "Wählen Sie den EU-Abflughafen",
+            "step": "Schritt",
+            "back": "Zurück",
+            "view_image": "Klicken Sie hier, um das Bild anzusehen"
+        }
+    }
+}

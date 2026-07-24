@@ -1,0 +1,67 @@
+# Phase 0 Research: Web Triage App — Phase 3 Infrastructure Integrations
+
+## Decision 1: Keystatic integration shape for a SvelteKit app
+
+**Decision**: Use Keystatic **Cloud** (hosted, external admin UI, GitHub-backed) and consume content in `packages/triage-web` purely through `@keystatic/core`'s framework-agnostic **Reader API** (`createGitHubReader` in production, `createReader` for local dev against the working tree). No Keystatic Admin UI route is embedded inside the SvelteKit app.
+
+**Rationale**: Keystatic's officially documented in-app Admin UI adapters only cover Next.js, Astro, and Remix ("More framework guides coming soon!" per keystatic.com/docs — no SvelteKit adapter exists). Embedding the Admin UI in `packages/triage-web` is therefore not a supported path today. However, this is a non-issue because the project's existing architecture decision (`planning/web-triage-app-plan.md`) is **Keystatic Cloud**, which hosts the editorial admin UI itself (`Cloud-hosted admin access for a small number (1–2) of content editors`, per spec Assumptions) and commits changes directly to the GitHub content repo. `packages/triage-web` never needs to render an admin route — it only needs to *read* published content, which the Reader API supports as plain Node.js code callable from any SvelteKit server-side context (`+page.server.ts` load functions), regardless of framework.
+
+**Alternatives considered**:
+- Embed a Next.js/Astro Keystatic Admin UI as a second app/package solely to get editing — rejected: violates Simplicity (Constitution III), adds a whole extra deployable for no reader-side benefit, and duplicates what Keystatic Cloud already provides.
+- Self-host a generic/manual Keystatic Admin route by hand-wiring `@keystatic/core`'s lower-level primitives to SvelteKit — rejected: unsupported/undocumented integration path, high maintenance risk, not justified when Keystatic Cloud already satisfies FR-046 (create/edit/publish/unpublish through an admin interface) out of the box.
+
+## Decision 2: Schema shape for CMS-managed content (departure locations & instructions)
+
+**Decision** (revised after cross-referencing `concierge.json`, the real-world Planet CMS content shape, and the Figma "Shopper Portal" Instructions designs — see spec.md Clarifications, Session 2026-07-17): Split into three collections rather than the originally-planned two:
+- Collection `departureLocations`: slug = location code (e.g. `madrid-t1`, matching real-world ids), fields = `country` (select, EU-27 — a **display bucket** that may differ from the location's own real-world country, e.g. cross-border locations), `locationType` (select: `airport` \| `train_station` \| `cruise_port` \| `dropbox` \| `other`), `name` (single untranslated text field — location names are proper nouns, not translated per-language).
+- Collection `customsApprovalSteps`: slug = `locationCode` (1:1 relationship to `departureLocations`), fields = `steps` (array, 1–2 entries) of `{ heading, description }` (per-language objects) + `animationPath`/`image` + optional `referenceImage`/`referenceImageLabel` (for the "See Customs location" action). Rendered as a horizontal carousel; two entries model locations with distinct before-security/after-security customs points.
+- Collection `routingOutcomeContent`: exactly two entries (`digital-customs`, `send-to-planet`), fields = `heading`/`body` (per-language objects) + `shopperPortalUrl` (URL field, `digital-customs` entry only) — shared across all locations for a given outcome, not per-location.
+
+**Rationale**: The originally-planned generic-block + 2-path model assumed instructions content was the same regardless of which airport/location a shopper picked. Cross-referencing `concierge.json` showed real content is genuinely per-location for the customs-approval step (different kiosk locations, different photos/maps per airport), while the *final action* (mail the form vs. keep it and use the Shopper Portal) is correctly shared per routing outcome — confirmed against the Figma Instructions designs (nodes 18587:13609/18587:13938) which show a location-specific Step 1 followed by an outcome-specific Step 2. `name` drops per-language translation because it is a proper noun shown identically across languages (matches `concierge.json`, and avoids editor burden with no user benefit). Keeping the `RoutingDecision` enum values (`digital-customs`/`send-to-planet`) unchanged means no changes are needed to the already-implemented `lib/trip/routing.ts` from Phase 2 — only the CMS-sourced copy for the `digital-customs` outcome changes to "keep the form" messaging.
+
+**Deferred** (see spec.md Clarifications): the Figma design's self-service "Upload stamped form" button for the `send-to-planet` outcome (rendered as plain instructional copy instead, for this phase), and `concierge.json`'s `country_specific_flow` per-location override (e.g. Schiphol, Prague) — both left for a future phase.
+
+**Alternatives considered**:
+- One Keystatic collection per language (7x collections) — rejected: fragments a single conceptual entity across 7 places, harder for the 1–2 editors to keep in sync, and multiplies the number of "missing translation" edge cases instead of centralizing the existing English-fallback logic in one mapping function.
+- Store instructions as free-form Markdown via Keystatic's `document` field — rejected (Simplicity): body text here is short, unformatted copy; the richer `document` field/`DocumentRenderer` machinery isn't needed and would require introducing Keystatic's document-rendering React component patterns into a Svelte app, which is an unnecessary integration surface.
+- Keep the original generic-block + 2-path model and treat `concierge.json`'s per-location detail as out of scope entirely — rejected per explicit product clarification that the Customs Approval step must be genuinely per-location and CMS-configurable as a carousel.
+
+## Decision 3: Content freshness, caching, and outage fallback (FR-047/FR-048/SC-016/SC-018)
+
+**Decision**: A small server-only in-memory TTL cache (`lib/content/contentCache.ts`, generic `get-or-fetch` helper) sits in front of the Reader API calls, with a TTL comfortably under the 5-minute bound (e.g. 4 minutes) so a fresh fetch is attempted at least once every 5 minutes. If a fresh fetch throws (GitHub API unreachable, rate-limited, etc.), the wrapper (`departureLocations.server.ts` / `instructionsContent.server.ts`) serves the last successfully cached value if one exists; if the process has never successfully fetched (cold start during an outage), it falls back to the existing Phase 2 hardcoded constants (`DEPARTURE_LOCATIONS`, the current instructions translation strings), which become the permanent FR-048 "clearly defined static fallback".
+
+**Rationale**: A per-request GitHub API call would be slow, rate-limited, and would not survive a real outage; a bare "cache forever" would violate the 5-minute freshness bound. A short TTL plus stale-value/static-fallback ladder satisfies both FR-047 (fresh within 5 minutes) and FR-048 (never blank/broken) with a single small, unit-testable module, without introducing an external cache service (Redis, etc.) that Simplicity (Constitution III) would reject as unjustified for this scale (1–2 editors, infrequent publishes).
+
+**Alternatives considered**:
+- Vercel Data Cache / `fetch()` HTTP caching with `revalidate` — not applicable, since the Reader API's GitHub reader does not go through `fetch()` with cacheable semantics in a way SvelteKit's data cache can intercept.
+- No caching (fetch on every request) — rejected: unnecessary GitHub API load and latency on every Trip Details/Instructions view for content that changes rarely.
+
+## Decision 4: Server-side geolocation on Vercel without Edge Middleware
+
+**Decision**: Use the `geolocation()` helper from the `@vercel/functions` package directly inside the Trip Details route's new `+page.server.ts` load function (passing `event.request`), rather than introducing a separate `hooks.server.ts` / Vercel Edge Middleware layer.
+
+**Rationale**: `@vercel/functions`'s `geolocation()`/`ipAddress()` helpers simply parse the `x-vercel-ip-country` (and related) headers that Vercel's edge network attaches to **every** request reaching **any** Vercel Function — not only requests routed through Edge Middleware. Reading them directly inside the existing `nodejs22.x` server load function avoids adding a second execution layer (Edge Middleware, with its own edge-runtime constraints) purely to forward a header that's already present on the request the Node function receives. This keeps the change local to one new file per Simplicity (Constitution III), and costs no extra latency (header read only — no outbound call), directly supporting SC-020 (never blocks progression).
+
+**Alternatives considered**:
+- Vercel Edge Middleware (`middleware.ts` at the project root) computing geolocation and forwarding it via a custom header — rejected: adds an edge-runtime file with its own bundling/runtime constraints and a network hop, for a header that's already readable in the server load function; the planning doc's "Vercel Edge Middleware" language is satisfied functionally by using Vercel's edge-network-provided geolocation, just without a literal `middleware.ts`.
+- Third-party IP-geolocation API called from the server — rejected: introduces a new external dependency/cost/latency when Vercel already provides this for free on every request.
+
+## Decision 5: Browser/device geolocation → EU-27 country (FR-049 step 3)
+
+**Decision**: When server-side geolocation (Decision 4) doesn't yield a usable EU-27 country, the client calls `navigator.geolocation.getCurrentPosition()` (only after the browser's native permission prompt is accepted) to get coordinates, then resolves those coordinates to a country via a single client-side reverse-geocoding call to a free, key-less, CORS-enabled provider (e.g. BigDataCloud's client-side reverse-geocode endpoint), extracting the ISO country code. Both the permission request and the reverse-geocode call are wrapped with a short timeout and a try/catch that resolves to `null` on any denial, timeout, or network failure, letting the cascade fall through to country-of-purchase (FR-051) without ever blocking initial render (SC-020).
+
+**Rationale**: The browser Geolocation API only returns latitude/longitude, not a country — some reverse-geocoding step is unavoidable to satisfy FR-049 step 3 as written. Doing this client-side (rather than proxying through a new `packages/triage-web` server endpoint) avoids introducing any new backend surface, and a free/key-less provider avoids new secrets/billing for what is explicitly documented as a best-effort refinement (Assumptions: "never required to complete the flow"). This call happens only after explicit permission is granted and only refines a default value — no shopper-facing behavior depends on it succeeding.
+
+**Alternatives considered**:
+- Skip the device-location tier entirely and go straight from server-side geolocation to the Phase 2 fallback — rejected: contradicts FR-049's explicit 4-step cascade and Acceptance Scenario 2 in User Story 2.
+- Ship a bundled EU-27 coordinate-boundary dataset and do point-in-polygon lookup fully client-side (no third-party call) — rejected for this phase: meaningfully larger bundle/complexity for marginal privacy benefit over a single best-effort, permission-gated, failure-tolerant network call; can be revisited later if the third-party dependency proves undesirable.
+
+## Decision 6: Anonymous, cookie-less PostHog configuration (FR-058)
+
+**Decision**: Initialize `posthog-js` client-side only (guarded so it never runs during SSR) with `persistence: 'memory'` (no cookie/localStorage-backed distinct ID — a fresh anonymous ID is generated per page load and does not survive reload/new tab), `autocapture: false` (only the explicit named events in FR-053 are sent), and never call `posthog.identify()` anywhere in the app. IP handling is configured at the PostHog **project settings** level ("discard client IP address" — an operational/dashboard setting, not application code) so raw IPs are not retained server-side either. All of this is captured as a required manual setup step in quickstart.md, not something the codebase can enforce by itself.
+
+**Rationale**: `persistence: 'memory'` and omitting `identify()` are both documented, supported `posthog-js` configuration options that directly satisfy "no persistent per-shopper visitor identifier" (FR-058) without needing a custom analytics pipeline. Configuring IP discarding at the project level (rather than trying to strip `$ip` per-event in application code) is the standard, PostHog-documented way to guarantee server-side IP is never retained, and keeps the guarantee centralized in one place instead of relying on every call site remembering to scrub it.
+
+**Alternatives considered**:
+- Build a custom analytics event pipeline (own endpoint + storage) to have full control over anonymization — rejected (Simplicity): the existing architecture decision is PostHog; a bespoke pipeline is unjustified engineering effort for what `posthog-js`'s standard anonymous-mode options already provide.
+- Use `posthog-js` default (`localStorage`) persistence plus a manual "clear on every load" hook — rejected: reinvents what `persistence: 'memory'` already does, with more surface for bugs.

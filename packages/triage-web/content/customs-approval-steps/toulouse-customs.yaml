@@ -1,0 +1,26 @@
+slug: toulouse-customs
+locationCode: toulouse
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Hall D, arrivals floor near door 4
+      fr: Hall D, niveau arrivées près de la porte 4.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Halle D, Ankunftsebene in der Nähe von Tür 4.
+      es: Hall D, piso de llegadas cerca de la puerta 4.
+      it: "Uscita 42 “Canale della Manica”. Segui le indicazioni per \"Edificio Passeggeri\". I lettori di codici a barre si trovano all'interno dell'Edificio Passeggeri. In caso di problemi tecnici, l'Ufficio Doganale si trova un po' più avanti."
+      pt: Hall D, andar de chegadas, perto da porta 4.
+    image: /images/customs-approval/toulouse-customs/step-2.svg
+    referenceImage: /images/customs-approval/toulouse-customs/image19.jpg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

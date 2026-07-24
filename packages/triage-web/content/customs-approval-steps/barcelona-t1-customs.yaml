@@ -1,0 +1,29 @@
+slug: barcelona-t1-customs
+locationCode: barcelona-t1
+steps:
+  - heading:
+      en: "Get Customs approval at DIVA kiosk"
+      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
+      de: "Holen Sie die Zollgenehmigung am DIVA Kiosk ein"
+      es: "Obtén la aprobación de aduanas en el quiosco DIVA"
+      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
+      pt: "Obtenha a aprovação da Alfândega no quiosque DIVA"
+      ar: "Get Customs approval at DIVA kiosk"
+    description:
+      en: "<strong>Departures area</strong>, 3rd floor, near check-in desk <strong>200</strong>"
+      fr: "<strong>Zone des départs</strong>, 3ème étage, près du comptoir d'enregistrement <strong>200</strong>"
+      de: "<strong>Abflugbereich</strong>, 3. Etage, in der Nähe des Check-in Schalters <strong>200</strong>"
+      es: "<strong>Zona de salidas</strong>, 3ª planta, cerca del mostrador de facturación <strong>200</strong>"
+      it: "<strong>Area Partenze</strong>, 3° piano, vicino al banco check-in <strong>200</strong>"
+      pt: "<strong>Área de Partidas</strong>, 3º andar, perto do balcão de check-in <strong>200</strong>"
+      ar: "<strong>Departures area</strong>, 3rd floor, near check-in desk <strong>200</strong>"
+    animationPath: /lottie/barcelona-t1-diva.lottie
+    referenceImage: /images/customs-approval/barcelona-t1-customs/referenceImage.jpg
+    referenceImageLabel:
+      en: "Click here to see the DIVA kiosk"
+      fr: "Cliquez ici pour voir le kiosque DIVA"
+      de: "Klicken Sie hier, um den DIVA Kiosk zu sehen"
+      es: "Haz click aqui para ver el quiosco DIVA"
+      it: "Clicca qui per vedere il chiosco DIVA"
+      pt: "Clique aqui para ver o quiosque DIVA"
+      ar: "Click here to see the DIVA kiosk"

@@ -1,0 +1,35 @@
+{
+    "home": {
+        "title": {
+            "first": "仅需3步即可获得",
+            "second": "离境退税"
+        },
+        "lang": {
+            "first": "选择",
+            "second": "语言",
+            "select": "选择一种语言"
+        },
+        "countries": {
+            "select": "选择国家",
+            "where": "您在哪里购买的商品？",
+            "other_eu": "其他欧盟国家",
+            "title": {
+                "first": "选择",
+                "second": "出发国家"
+            },
+            "coming_soon": "更多国家即将推出"
+        },
+        "baggage_flow": {
+            "title": "您的货物存放在哪里？",
+            "select_label": "选择行李类型",
+            "checked_luggage": "托运行李",
+            "carryon_luggage": "手提行李"
+        },
+        "airports": {
+            "select": "选择欧盟出发机场",
+            "step": "步骤",
+            "back": "返回",
+            "view_image": "点击此处查看位置"
+        }
+    }
+}

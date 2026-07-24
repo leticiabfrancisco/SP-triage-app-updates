@@ -1,0 +1,20 @@
+slug: bilbao-customs
+locationCode: bilbao
+steps:
+  - heading:
+      en: "Get Customs approval at DIVA kiosk"
+      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
+      de: "Holen Sie die Zollgenehmigung am DIVA Kiosk ein"
+      es: "Obtén la aprobación de aduanas en el quiosco DIVA"
+      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
+      pt: "Obtenha a aprovação da Alfândega no quiosque DIVA"
+      ar: "Get Customs approval at DIVA kiosk"
+    description:
+      en: "<strong>Arrivals area</strong>, ground floor, next to the restaurant"
+      fr: "<strong>Zone des arrivées</strong>, rez-de-chaussée, à côté du restaurant"
+      de: "<strong>Ankunftsbereich</strong>, Erdgeschoss, neben dem Restaurant"
+      es: "<strong>Zona de llegadas</strong>, planta baja, junto al restaurante"
+      it: "<strong>Area Arrivi</strong>, piano terra, accanto al ristorante"
+      pt: "<strong>Área de Chegadas</strong>, térreo, perto do restaurante"
+      ar: "<strong>Arrivals area</strong>, ground floor, next to the restaurant"
+    animationPath: /lottie/bilbao-diva.lottie

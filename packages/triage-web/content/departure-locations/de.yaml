@@ -1,0 +1,29 @@
+country: de
+locations:
+  - code: frankfurt-airport-t1
+    name: Frankfurt Airport Terminal 1
+    locationType: airport
+  - code: frankfurt-airport-t2
+    name: Frankfurt Airport Terminal 2
+    locationType: airport
+  - code: berlin-airport-t1
+    name: Berlin Airport Terminal 1
+    locationType: airport
+  - code: münchen-airport
+    name: München Airport
+    locationType: airport
+  - code: stuttgart-airport
+    name: Stuttgart Airport
+    locationType: airport
+  - code: nürnberg-airport
+    name: Nürnberg Airport
+    locationType: airport
+  - code: düsseldorf-airport
+    name: Düsseldorf Airport
+    locationType: airport
+  - code: köln-bonn-airport
+    name: Köln Bonn Airport
+    locationType: airport
+  - code: hannover-airport
+    name: Hannover Airport
+    locationType: airport

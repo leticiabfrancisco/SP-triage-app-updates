@@ -1,0 +1,49 @@
+slug: frankfurt-airport-t2-customs
+locationCode: frankfurt-airport-t2
+steps:
+  - heading:
+      en: Bring your tagged bag to Customs
+      fr: Apportez votre bagage étiqueté aux douanes
+      de: Bringen Sie Ihr markiertes Gepäck zum Zoll
+      es: Lleve su equipaje etiquetado a Aduanas
+      it: Porta il tuo bagaglio etichettato alla Dogana
+      pt: Traga a sua bagagem etiquetada para a Alfândega
+    description:
+      en: "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 2 Area D Departure (Before security)</strong> for inspection and stamping. Customs will drop off your bag after."
+      fr: "Veuillez récupérer votre étiquette de bagage à l'enregistrement et <span class=\"font-bold text-highlighted-red\">apporter vos bagages aux douanes</span> au <strong>Terminal 2 Zone D Départs (Avant la sécurité)</strong> pour inspection et estampillage. Les douanes déposeront ensuite votre bagage."
+      de: "Bitte holen Sie Ihren Gepäckanhänger beim Check-in ab und <span class=\"font-bold text-highlighted-red\">bringen Sie Ihr Gepäck zum Zoll</span> in <strong>Terminal 2 Bereich D Abflug (vor der Sicherheitskontrolle)</strong> zur Inspektion und Abstempelung. Der Zoll gibt Ihr Gepäck danach ab."
+      es: "Por favor, recoja su etiqueta de equipaje en el check-in y <span class=\"font-bold text-highlighted-red\">lleve su equipaje a Aduanas</span> en la <strong>Terminal 2 Área D Salidas (Antes de seguridad)</strong> para inspección y sellado. La aduana le entregará el equipaje después."
+      it: "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 2 Area D Partenze (Prima della sicurezza)</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito."
+      pt: "Por favor, pegue a sua etiqueta de bagagem no check-in e <span class=\"font-bold text-highlighted-red\">traga sua bagagem para a Alfândega</span> no <strong>Terminal 2 Área D Partidas (Antes da segurança)</strong> para inspeção e carimbo. A Alfândega deixará a sua bagagem depois."
+    image: /images/customs-approval/frankfurt-airport-t2-customs/step-2a.svg
+    referenceImage: /images/customs-approval/frankfurt-airport-t2-customs/frankfurt_terminal_2_check_in.png
+    referenceImageLabel:
+      en: Click here to see the customs location
+      fr: "Cliquez ici pour voir l'emplacement des douanes"
+      de: Klicken Sie hier, um den Zollstandort anzuzeigen
+      es: Haga clic aquí para ver la ubicación de aduanas
+      it: Clicca qui per vedere la posizione della dogana
+      pt: Clique aqui para ver a localização da alfândega
+  - heading:
+      en: Go to Customs after passport control
+      fr: Rendez-vous aux douanes après le contrôle des passeports
+      de: Gehen Sie nach der Passkontrolle zum Zoll
+      es: Vaya a Aduanas después del control de pasaportes
+      it: Vai alla Dogana dopo il controllo passaporti
+      pt: Vá à Alfândega após o controle de passaportes
+    description:
+      en: "Head to Customs at <strong>Terminal 2 After security Area D</strong> for goods inspection and manual form stamping."
+      fr: "Veuillez vous rendre aux douanes au <strong>Terminal 2 Après la sécurité Zone D</strong> pour l'inspection des marchandises et l'estampillage manuel du formulaire."
+      de: "Bitte begeben Sie sich zum Zoll in <strong>Terminal 2 nach der Sicherheitskontrolle Bereich D</strong> zur Wareninspektion und zum manuellen Abstempeln des Formulars."
+      es: "Por favor, diríjase a Aduanas en la <strong>Terminal 2 Después de seguridad Área D</strong> para la inspección de mercancías y el sellado manual del formulario."
+      it: "Recati alla Dogana al <strong>Terminal 2 Dopo la sicurezza Area D</strong> per l'ispezione delle merci e la timbratura manuale del modulo."
+      pt: "Por favor, dirija-se à Alfândega no <strong>Terminal 2 Após a segurança Área D</strong> para inspeção de mercadorias e carimbo manual do formulário."
+    image: /images/customs-approval/frankfurt-airport-t2-customs/step-2b.svg
+    referenceImage: /images/customs-approval/frankfurt-airport-t2-customs/frankfurt_terminal_2_carry_on.png
+    referenceImageLabel:
+      en: Click here to see the customs location
+      fr: "Cliquez ici pour voir l'emplacement des douanes"
+      de: Klicken Sie hier, um den Zollstandort anzuzeigen
+      es: Haga clic aquí para ver la ubicación de aduanas
+      it: Clicca qui per vedere la posizione della dogana
+      pt: Clique aqui para ver a localização da alfândega

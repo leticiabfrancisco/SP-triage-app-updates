@@ -1,0 +1,19 @@
+slug: send-to-planet
+outcome: send-to-planet
+heading:
+  en: "Return your form to Planet"
+  fr: "Retournez votre formulaire à Planet"
+  de: "Senden Sie Ihr Formular an Planet zurück"
+  es: "Devuelve tu formulario a Planet"
+  it: "Restituisci il modulo a Planet"
+  pt: "Devolva o formulário à Planet"
+  ar: "Return your form to Planet"
+body:
+  en: "Return your form with your card number to Planet via the yellow mailbox in the departures area."
+  fr: "Retournez votre formulaire avec le numéro de carte à Planet via la boîte aux lettres jaune dans la zone des départs."
+  de: "Senden Sie Ihr Formular mit Kartennummer über den gelben Briefkasten im Abflugbereich an Planet zurück."
+  es: "Devuelve tu formulario con el número de tarjeta a Planet a través del buzón amarillo en la zona de salidas."
+  it: "Restituisci il modulo con il numero della carta a Planet tramite la cassetta gialla nell'area partenze."
+  pt: "Devolva o seu formulário com o número do cartão à Planet através da caixa de correio amarela na área de partidas."
+  ar: "Return your form with your card number to Planet via the yellow mailbox in the departures area."
+animationPath: /lottie/send-to-planet-send-form.lottie

@@ -1,0 +1,5 @@
+country: fi
+locations:
+  - code: helsinki-vantaa-international-airport
+    name: Helsinki-Vantaa International Airport
+    locationType: airport

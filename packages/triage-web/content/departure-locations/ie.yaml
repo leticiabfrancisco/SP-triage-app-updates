@@ -1,0 +1,23 @@
+country: ie
+locations:
+  - code: dublin-airport-t1
+    name: Dublin Airport Terminal 1
+    locationType: airport
+  - code: dublin-airport-t2
+    name: Dublin Airport Terminal 2
+    locationType: airport
+  - code: shannon-airport
+    name: Shannon Airport
+    locationType: airport
+  - code: kerry-airport
+    name: Kerry Airport
+    locationType: airport
+  - code: cork-airport
+    name: Cork Airport
+    locationType: airport
+  - code: ireland-west-(knock)-airport
+    name: Ireland West (Knock) Airport
+    locationType: airport
+  - code: departure-by-ship
+    name: Departure by ship
+    locationType: airport

@@ -1,0 +1,26 @@
+slug: "nice-côte-d'azur-t1-customs"
+locationCode: "nice-côte-d'azur-t1"
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 1 – near Arrivals door A2.
+      fr: Terminal 1 - près de la porte des arrivées A2.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 1 – in der Nähe des Ankunftstors A2.
+      es: Terminal 1 – cerca de la puerta de llegadas A2.
+      it: Terminal 2 – vicino alla porta degli arrivi A3.
+      pt: Terminal 1 – perto da porta de chegadas A2.
+    image: "/images/customs-approval/nice-côte-d'azur-t1-customs/step-2.svg"
+    referenceImage: "/images/customs-approval/nice-côte-d'azur-t1-customs/image15.png"
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

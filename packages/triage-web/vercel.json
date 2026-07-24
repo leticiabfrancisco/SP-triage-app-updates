@@ -1,0 +1,4 @@
+{
+	"framework": "sveltekit-1",
+	"installCommand": "cd ../.. && pnpm install --frozen-lockfile"
+}

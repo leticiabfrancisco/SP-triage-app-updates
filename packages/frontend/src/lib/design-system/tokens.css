@@ -1,0 +1,31 @@
+:root {
+  /* ─── Colour ────────────────────────────────── */
+  --color-background: #fafafa;          /* Surface/SurfaceContainer */
+  --color-surface:    #ffffff;          /* Mui/white/main */
+  --color-text:       #18181b;          /* OnSurface/OnSurfaceHighest */
+  --color-primary:    #030712;          /* Mui/primary/main */
+  --color-border:     rgba(3,7,18,.50); /* Mui/primary/_state/outlinedBorder */
+
+  /* ─── Typography ─────────────────────────────── */
+  --font-family:     'TT Commons', system-ui, -apple-system, sans-serif;
+  --font-size-xs:    0.75rem;   /* 12px — utility */
+  --font-size-sm:    0.875rem;  /* 14px — utility */
+  --font-size-base:  1rem;      /* 16px — font/size/16 */
+  --font-size-lg:    1.125rem;  /* 18px — button/XL */
+  --font-size-xl:    1.25rem;   /* 20px — utility */
+  --font-size-2xl:   1.5rem;    /* 24px — typography/h5 */
+  --font-size-3xl:   2rem;      /* 32px — typography/h4 */
+
+  /* ─── Spacing (8px base unit) ────────────────── */
+  --space-1:  0.25rem;   /* 4px */
+  --space-2:  0.5rem;    /* 8px  — Figma spacing[1] */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1rem;      /* 16px — Figma spacing[2] */
+  --space-6:  1.5rem;    /* 24px */
+  --space-8:  2rem;      /* 32px — Figma spacing[4] */
+  --space-12: 3rem;      /* 48px */
+  --space-16: 4rem;      /* 64px */
+
+  /* ─── Border Radius ──────────────────────────── */
+  --radius-md: 0.5rem;   /* 8px — primary button / card radius */
+}

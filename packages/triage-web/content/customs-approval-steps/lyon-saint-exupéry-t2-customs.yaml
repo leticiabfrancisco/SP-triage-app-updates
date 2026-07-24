@@ -1,0 +1,26 @@
+slug: lyon-saint-exupéry-t2-customs
+locationCode: lyon-saint-exupéry-t2
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: Terminal 2, Hall A Arrivals, near passengers door exit
+      fr: Terminal 2, Hall A Arrivées, près de la porte de sortie des passagers.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 2, Halle A Ankunft, in der Nähe des Passagiertors.
+      es: Terminal 2, Hall A Llegadas, cerca de la puerta de salida de pasajeros.
+      it: "Terminal 2, Hall A Arrivi, vicino alla porta d'uscita passeggeri."
+      pt: Terminal 2, Hall A Chegadas, perto da porta de saída de passageiros.
+    image: /images/customs-approval/lyon-saint-exupéry-t2-customs/step-2.svg
+    referenceImage: /images/customs-approval/lyon-saint-exupéry-t2-customs/image12.png
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização

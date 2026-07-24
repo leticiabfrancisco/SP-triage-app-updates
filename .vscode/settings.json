@@ -1,0 +1,49 @@
+{
+    "chat.promptFilesRecommendations": {
+        "speckit.constitution": true,
+        "speckit.specify": true,
+        "speckit.plan": true,
+        "speckit.tasks": true,
+        "speckit.implement": true
+    },
+    "chat.tools.terminal.autoApprove": {
+        ".specify/scripts/bash/": true,
+        ".specify/scripts/powershell/": true,
+        ".\\.specify\\extensions\\git\\scripts\\powershell\\auto-commit.ps1": true,
+        "git add": true,
+        "git commit": true,
+        ".\\.specify\\extensions\\git\\scripts\\powershell\\create-new-feature.ps1": true,
+        "pnpm": true,
+        "ForEach-Object": true,
+        "/^\\.specify/extensions/git/scripts/powershell/auto-commit\\.ps1 after_clarify$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^\\.specify/extensions/git/scripts/bash/auto-commit\\.sh after_analyze$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^bash -x \\.specify/extensions/git/scripts/bash/auto-commit\\.sh after_analyze 2>&1 \\| grep -n -A 15 \"after_analyze\" \\| head -80$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^bash -x \\.specify/extensions/git/scripts/bash/auto-commit\\.sh after_analyze 2>&1 \\| grep -n \"echo '  after_analyze:'\" -A 30$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^git status --porcelain \\| grep -v '\\\\\\.svelte\\$' \\| head -50 && echo '---' && git stash && pnpm --filter frontend lint 2>&1 \\| tail -10; git stash pop$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^bash \\.specify/scripts/bash/setup-plan\\.sh --json$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "git rev-parse": true,
+        "/^python3 - <<'EOF'\npath = \"/Users/philip\\.spivey/Library/Application Support/Code/User/workspaceStorage/cbf49a2e528c6dc8f2a760c954955eaa/GitHub\\.copilot-chat/chat-session-resources/24d27e44-7606-4d61-ba67-49c7c26450c2/toolu_01RbhatkkZ7dyvwDeWrR2bfZ__vscode-1784228541566/content\\.txt\"\ndata = open\\(path, encoding='utf-8'\\)\\.read\\(\\)\nprint\\(data\\[9200:12600\\]\\)\nEOF$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
+

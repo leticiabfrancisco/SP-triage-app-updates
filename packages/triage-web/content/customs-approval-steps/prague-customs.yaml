@@ -1,0 +1,26 @@
+slug: prague-customs
+locationCode: prague
+steps:
+  - heading:
+      en: Before check-in, go to Customs in Terminal 1 departure hall​
+      fr: Avant le check-in, allez à la douane dans le hall des départs du Terminal 1
+      de: Vor dem Check-in begeben Sie sich bitte zum Zoll in der Abflughalle von Terminal 1
+      es: Antes de facturar, diríjase a la Aduana en la sala de salidas de la Terminal 1.
+      it: Prima del check-in, vai alla Dogana nella hall partenze del Terminal 1
+      pt: Antes do check-in, dirija-se à Alfândega no átrio de partidas do Terminal 1.
+    description:
+      en: Bring your goods with you. The Customs officer will verify your documents and stamp your form. ​
+      fr: "Vous devez avoir vos articles avec vous. L'agent douanier va vérifier vos documents ainsi que vos articles pour valider par un tampon physique vos brodereaux."
+      de: Bringen Sie Ihre Waren mit. Der Zollbeamte wird Ihre Dokumente prüfen und Ihr Formular abstempeln.
+      es: Traiga sus mercancías consigo. El funcionario de Aduanas verificará sus documentos y sellará su formulario. ​
+      it: Porta con te la merce. L’ufficiale della Dogana verificherà i tuoi documenti e timbrerà il tuo modulo.
+      pt: Leve os produtos consigo. O agente da Alfândega irá verificar os seus documentos e carimbar o seu formulário.
+    image: /images/customs-approval/prague-customs/step2b-cz.svg
+    referenceImage: /images/customs-approval/prague-customs/prague.jpg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement des douanes"
+      de: Klicken Sie hier, um den Standort anzuzeigen.
+      es: Haga clic aquí para ver la ubicación.
+      it: Clicca qui per visualizzare la posizione
+      pt: Clique aqui para ver a localização

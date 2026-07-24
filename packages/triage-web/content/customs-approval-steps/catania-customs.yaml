@@ -1,0 +1,26 @@
+slug: catania-customs
+locationCode: catania
+steps:
+  - heading:
+      en: Before check-in, visit Customs for digital stamping of your Tax Free form.
+      fr: "Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free."
+      de: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      es: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
+      it: Prima del check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      pt: Antes do check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
+    description:
+      en: Customs is located at the arrivals at the end of the terminal on the right​
+      fr: Les douanes sont situées aux arrivées au bout du terminal à droite.
+      de: Der Zoll befindet sich bei den Ankünften am Ende des Terminals auf der rechten Seite.
+      es: Aduanas está ubicada en la zona de llegadas al final de la terminal a la derecha
+      it: La Dogana si trova agli arrivi alla fine del terminal sulla destra.​
+      pt: A Alfândega está localizada nas chegadas, no final do terminal, à direita.
+    image: /images/customs-approval/catania-customs/step-2-2-validation-it.svg
+    referenceImage: /images/customs-approval/catania-customs/catania.png
+    referenceImageLabel:
+      en: Click here to see the point of validation
+      fr: Cliquez ici pour voir le point de validation
+      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
+      es: Haga clic aquí para ver el punto de validación
+      it: Clicca qui per vedere il punto di validazione
+      pt: Clique aqui para ver o ponto de validação

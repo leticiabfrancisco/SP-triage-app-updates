@@ -1,0 +1,26 @@
+slug: paris-gare-du-nord-customs
+locationCode: paris-gare-du-nord
+steps:
+  - heading:
+      en: Get Customs approval at Pablo kiosk
+      fr: Obtenir la validation douanière au kiosque Pablo
+      de: Zoll validierung
+      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      it: "Ottieni l'approvazione doganale al chiosco Pablo"
+      pt: Obtenha a aprovação da alfândega no quiosque Pablo
+    description:
+      en: After security and border police, in the Eurostar departure lounge.
+      fr: Après la sécurité et la police aux frontières, dans le salon de départ Eurostar.
+      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Nach der Sicherheitskontrolle und der Grenzpolizei in der Eurostar-Abflug-Lounge.
+      es: Después de la seguridad y la policía fronteriza, en la sala de salida de Eurostar.
+      it: "Validazione presso l'Ufficio Doganale francese all'interno della stazione al tuo arrivo (personale presente tutti i giorni dalle 6:30 alle 18:30). I chioschi di validazione sono solitamente attivi solo per i treni TGV Lyria in arrivo da Parigi."
+      pt: Após a segurança e a polícia de fronteira, no lounge de partida da Eurostar.
+    image: /images/customs-approval/paris-gare-du-nord-customs/step-2.svg
+    referenceImage: /images/customs-approval/paris-gare-du-nord-customs/image22.jpeg
+    referenceImageLabel:
+      en: Click here to see the location
+      fr: "Cliquez ici pour voir l'emplacement"
+      de: Klicken Sie hier, um den Standort zu sehen
+      es: Haz clic aquí para ver la ubicación
+      it: Clicca qui per vedere la posizione
+      pt: Clique aqui para ver a localização
