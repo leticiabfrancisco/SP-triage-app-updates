@@ -14,7 +14,7 @@ export const instructions: Record<InstructionsKey, string> = {
 	'instructions.back': 'Back',
 	'instructions.pageTitle': 'Instructions',
 	'instructions.title': 'What to do next',
-	'instructions.shopperPortal.linkLabel': 'Add refund details',
+	'instructions.shopperPortal.linkLabel': 'Upload stamped form',
 	'instructions.startAgain.message': 'Have more Tax Free forms? Include them before continuing.',
 	'instructions.startAgain.action': 'Start again',
 	'instructions.referenceImage.defaultLabel': 'See Customs location',

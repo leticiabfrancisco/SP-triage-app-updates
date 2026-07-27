@@ -253,7 +253,8 @@
 	.btn-secondary {
 		background: #fff;
 		color: var(--color-text);
-		border: 1px solid var(--color-text);
+		border: 1px solid #D9D9D9;
+		box-shadow: 0px 2px 4px #B2B2B2;
 	}
 
 	.btn-secondary:hover {

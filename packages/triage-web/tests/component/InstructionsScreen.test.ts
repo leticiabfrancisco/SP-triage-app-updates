@@ -31,7 +31,8 @@ const twoSteps = [
 
 const sendToPlanetContent = {
 	heading: { en: 'Send your form to Planet' },
-	body: { en: 'Mail your stamped form' }
+	body: { en: 'Mail your stamped form' },
+	shopperPortalUrl: 'https://shopperportal.weareplanet.com/'
 };
 
 const digitalCustomsContent = {
@@ -90,8 +91,8 @@ describe('InstructionsScreen component', () => {
 		expect(container.querySelector('[aria-roledescription="carousel"]')).not.toBeInTheDocument();
 	});
 
-	it('renders the send-to-planet routing outcome content without a Shopper Portal link', () => {
-		const { getByText, queryByRole } = render(InstructionsScreen, {
+	it('renders the send-to-planet routing outcome content with a Shopper Portal link', () => {
+		const { getByText, getByRole } = render(InstructionsScreen, {
 			props: {
 				countryCode: 'es',
 				customsApprovalSteps: singleStep,
@@ -99,8 +100,8 @@ describe('InstructionsScreen component', () => {
 			}
 		});
 		expect(getByText('Send your form to Planet')).toBeInTheDocument();
-		expect(getByText('Mail your stamped form')).toBeInTheDocument();
-		expect(queryByRole('link', { name: 'Add refund details' })).not.toBeInTheDocument();
+		const link = getByRole('link', { name: 'Upload stamped form' }) as HTMLAnchorElement;
+		expect(link.href).toBe('https://shopperportal.weareplanet.com/');
 	});
 
 	it('renders the digital-customs "keep the form" content with a Shopper Portal link', () => {
@@ -113,8 +114,23 @@ describe('InstructionsScreen component', () => {
 		});
 		expect(getByText('Keep the form')).toBeInTheDocument();
 		expect(getByText('No mailing required')).toBeInTheDocument();
-		const link = getByRole('link', { name: 'Add refund details' }) as HTMLAnchorElement;
+		const link = getByRole('link', { name: 'Upload stamped form' }) as HTMLAnchorElement;
 		expect(link.href).toBe('https://shopperportal.weareplanet.com/');
+	});
+
+	it('does not render the blue outcome note for same-country non-digital routing', () => {
+		const { queryByText } = render(InstructionsScreen, {
+			props: {
+				countryCode: 'es',
+				outcome: 'send-to-planet',
+				countryOfPurchase: 'es',
+				departureCountry: 'es',
+				customsApprovalSteps: singleStep,
+				routingOutcomeContent: sendToPlanetContent
+			}
+		});
+
+		expect(queryByText('No paper submission is required.')).not.toBeInTheDocument();
 	});
 
 	it('renders a keyboard-activatable back button', () => {

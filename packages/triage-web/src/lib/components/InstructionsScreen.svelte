@@ -44,10 +44,13 @@
 	$: normalizedCountryOfPurchase = countryOfPurchase?.toLowerCase() ?? null;
 	$: normalizedDepartureCountry = departureCountry?.toLowerCase() ?? null;
 	$: showOutcomeNote =
+		outcome === 'digital-customs' &&
 		normalizedCountryOfPurchase !== null &&
 		normalizedCountryOfPurchase === normalizedDepartureCountry &&
 		normalizedDepartureCountry !== null &&
 		MANUAL_STAMP_COUNTRY_CODES.has(normalizedDepartureCountry);
+	$: shopperPortalCtaLabel =
+		outcome === 'digital-customs' ? 'Add refund details' : $t['instructions.shopperPortal.linkLabel'];
 
 	track('instructions_viewed', instructionsViewedProps());
 	track('routing_outcome_reached', routingOutcomeReachedProps(outcome));
@@ -104,7 +107,7 @@
 					target="_blank"
 					rel="noopener noreferrer"
 				>
-					{$t['instructions.shopperPortal.linkLabel']}
+					{shopperPortalCtaLabel}
 				</a>
 			{/if}
 		</NumberedStep>
