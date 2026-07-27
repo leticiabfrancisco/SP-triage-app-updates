@@ -218,8 +218,8 @@
 		align-items: center;
 		justify-content: center;
 		width: 100%;
-		height: 40px;
-		min-height: 44px;
+		height: 48px;
+		min-height: 48px;
 		padding: 10px 16px;
 		font-family: var(--font-family);
 		font-size: 16px;

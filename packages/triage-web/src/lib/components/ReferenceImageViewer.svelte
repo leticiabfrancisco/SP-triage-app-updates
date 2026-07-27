@@ -17,7 +17,7 @@
 
 <style>
 	.reference-image-trigger {
-		min-height: 40px;
+		min-height: 48px;
 		padding: 0 16px;
 		width: 100%;
 		font-family: var(--font-family);

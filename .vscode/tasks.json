@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "push-branch-to-github",
+			"type": "shell",
+			"command": "git checkout -B copilot/lisbon-t1-dedup && git push -u origin copilot/lisbon-t1-dedup",
+			"problemMatcher": []
+		},
+		{
+			"label": "push-branch-noninteractive",
+			"type": "shell",
+			"command": "GIT_TERMINAL_PROMPT=0 git checkout -B copilot/lisbon-t1-dedup && GIT_TERMINAL_PROMPT=0 git push -u origin copilot/lisbon-t1-dedup",
+			"problemMatcher": []
+		}
+	]
+}

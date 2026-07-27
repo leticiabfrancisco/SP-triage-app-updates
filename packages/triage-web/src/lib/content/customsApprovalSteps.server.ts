@@ -1,6 +1,10 @@
-import { getContentReader } from './keystaticReader';
+import { loadCollection } from './yamlReader';
+import { customsApprovalStepsFileSchema } from './schemas/customsApprovalSteps';
+import type { CustomsApprovalStepsFile, CustomsApprovalStepsEntry as SchemaEntry } from './schemas/customsApprovalSteps';
 import { createContentCache } from './contentCache';
 import { sanitizeHtml } from './sanitizeHtml';
+
+const LOCALES = ['en', 'fr', 'de', 'es', 'it', 'pt', 'ar'] as const;
 
 export interface CustomsApprovalStep {
 	heading: Record<string, string>;
@@ -9,15 +13,6 @@ export interface CustomsApprovalStep {
 	imageSrc?: string;
 	referenceImageSrc?: string;
 	referenceImageLabel?: Record<string, string>;
-}
-
-interface RawStep {
-	heading: Record<string, string>;
-	description: Record<string, string>;
-	animationPath?: string | null;
-	image?: string | null;
-	referenceImage?: string | null;
-	referenceImageLabel?: Record<string, string> | null;
 }
 
 interface CustomsApprovalStepsEntry {
@@ -47,26 +42,38 @@ function sanitizeRecord(record: Record<string, string>): Record<string, string> 
 	);
 }
 
-function mapStep(raw: RawStep): CustomsApprovalStep {
+/** Collects a step's per-locale value for a translatable field across all locales present in the file. */
+function localeRecord(
+	file: CustomsApprovalStepsFile,
+	stepIndex: number,
+	field: 'heading' | 'description' | 'referenceImageLabel'
+): Record<string, string> | undefined {
+	const record: Record<string, string> = {};
+	for (const locale of LOCALES) {
+		const value = file[locale].steps[stepIndex][field];
+		if (value != null) record[locale] = value;
+	}
+	return Object.keys(record).length > 0 ? record : undefined;
+}
+
+function mapFile(file: CustomsApprovalStepsFile): CustomsApprovalStepsEntry {
+	const defaultEntry = file.en;
 	return {
-		heading: sanitizeRecord(raw.heading),
-		description: sanitizeRecord(raw.description),
-		animationPath: raw.animationPath ?? undefined,
-		imageSrc: raw.image ?? undefined,
-		referenceImageSrc: raw.referenceImage ?? undefined,
-		referenceImageLabel: raw.referenceImageLabel ?? undefined
+		locationCode: defaultEntry.locationCode,
+		steps: defaultEntry.steps.map((step: SchemaEntry['steps'][number], index: number) => ({
+			heading: sanitizeRecord(localeRecord(file, index, 'heading') ?? {}),
+			description: sanitizeRecord(localeRecord(file, index, 'description') ?? {}),
+			animationPath: step.animationPath ?? undefined,
+			imageSrc: step.image ?? undefined,
+			referenceImageSrc: step.referenceImage ?? undefined,
+			referenceImageLabel: localeRecord(file, index, 'referenceImageLabel')
+		}))
 	};
 }
 
 async function fetchFromReader(): Promise<CustomsApprovalStepsEntry[]> {
-	const reader = getContentReader();
-	const entries = await reader.collections.customsApprovalSteps.all();
-	return entries.map(
-		({ entry }: { entry: { locationCode: string; steps: RawStep[] } }) => ({
-			locationCode: entry.locationCode,
-			steps: entry.steps.map(mapStep)
-		})
-	);
+	const files = await loadCollection('customs-approval-steps', customsApprovalStepsFileSchema);
+	return files.map(mapFile);
 }
 
 /**

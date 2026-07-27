@@ -18,7 +18,9 @@
     "accept-language-parser": "^1.5.0",
     "lottie-web": "^5.12.2",
     "posthog-js": "^1.170.0",
-    "sanitize-html": "^2.13.0"
+    "js-yaml": "^4.1.0",
+    "sanitize-html": "^2.13.0",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "@playwright/test": "^1.47.0",
@@ -29,6 +31,7 @@
     "@testing-library/svelte": "^4.0.0",
     "@testing-library/user-event": "^14.5.2",
     "@types/node": "^20.0.0",
+    "@types/js-yaml": "^4.0.9",
     "@types/sanitize-html": "^2.13.0",
     "jsdom": "^25.0.0",
     "svelte": "^4.0.0",

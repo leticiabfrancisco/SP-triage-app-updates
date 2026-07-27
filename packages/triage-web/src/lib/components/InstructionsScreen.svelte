@@ -134,7 +134,7 @@
 	.content {
 		display: flex;
 		flex-direction: column;
-		gap: 24px;
+		gap: 40px;
 		padding: 36px 32px 0;
 		flex: 1;
 	}
@@ -146,6 +146,7 @@
 		line-height: 24px;
 		color: var(--color-text);
 		margin: 0;
+		margin-bottom: -24px;
 	}
 
 	h2 {
@@ -199,7 +200,7 @@
 		align-items: center;
 		justify-content: center;
 		align-self: stretch;
-		min-height: 40px;
+		min-height: 48px;
 		padding: 0 16px;
 		border-radius: 24px;
 		border: 1px solid var(--color-text);

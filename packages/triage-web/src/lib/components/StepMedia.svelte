@@ -32,9 +32,16 @@
 {/if}
 
 {#if referenceImageSrc}
+	<div class="reference-image-spacer"></div>
 	<ReferenceImageViewer
 		src={referenceImageSrc}
 		label={$t['instructions.referenceImage.defaultLabel']}
 		closeLabel={$t['instructions.imageOverlay.close']}
 	/>
 {/if}
+
+<style>
+	.reference-image-spacer {
+		height: 16px;
+	}
+</style>

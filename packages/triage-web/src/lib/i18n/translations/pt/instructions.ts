@@ -6,8 +6,8 @@ export const instructions: Record<InstructionsKey, string> = {
 	'instructions.pageTitle': 'Instruções',
 	'instructions.title': 'O que fazer a seguir',
 	'instructions.shopperPortal.linkLabel': 'Adicionar detalhes do reembolso',
-	'instructions.startAgain.message': 'Tem mais formulários Tax Free? Inclua-os antes de continuar.',
-	'instructions.startAgain.action': 'Recomeçar',
+	'instructions.startAgain.message': 'Tem mais formulários Tax Free? Repita estes passos e consulte as instruções para cada um.',
+	'instructions.startAgain.action': 'Voltar ao início',
 	'instructions.referenceImage.defaultLabel': 'Ver localização da alfândega',
 	'instructions.imageOverlay.close': 'Fechar'
 };
