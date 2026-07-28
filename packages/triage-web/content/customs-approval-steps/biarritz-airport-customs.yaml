@@ -1,20 +1,50 @@
-slug: biarritz-airport-customs
-locationCode: biarritz-airport
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: Departures Hall (available 24/7)
-      fr: Borne PABLO – Hall des Départs (disponibles 24h/24 et 7j/7)
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ab. Der Kiosk befindet sich in der Abflughalle und ist 24 Stunden geöffnet.
-      es: Sala de salidas (disponible 24/7)
-      it: Terminal 1, Hall A, Livello 0 – attraversa il corridoio dietro i chioschi per il check-in self-service.
-      pt: Sala de Partidas (acesso disponível 24 horas por dia, todos os dias)
-    image: /images/customs-approval/biarritz-airport-customs/step-2.svg
-    referenceImageLabel:
-      it: Clicca qui per vedere la posizione
+en:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Departures Hall (available 24/7)
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg
+fr:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Borne PABLO – Hall des Départs (disponibles 24h/24 et 7j/7)
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg
+de:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ab. Der Kiosk befindet sich in der Abflughalle und ist 24 Stunden geöffnet.
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg
+es:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Sala de salidas (disponible 24/7)
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg
+it:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Terminal 1, Hall A, Livello 0 – attraversa il corridoio dietro i chioschi per il check-in self-service.
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Sala de Partidas (acesso disponível 24 horas por dia, todos os dias)
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg
+ar:
+  slug: biarritz-airport-customs
+  locationCode: biarritz-airport
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Departures Hall (available 24/7)
+      image: /images/customs-approval/biarritz-airport-customs/step-2.svg

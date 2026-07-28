@@ -1,20 +1,49 @@
-slug: other-es-customs
-locationCode: other-es
-steps:
-  - heading:
-      en: "Go to Customs at your last EU departure point to get a manual stamp"
-      fr: "Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel"
-      de: "Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten"
-      es: "Diríjase a la Aduana de su último punto de salida de la UE para obtener un sello manual"
-      it: "Recati alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale"
-      pt: "Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual"
-      ar: "Go to Customs at your last EU departure point to get a manual stamp"
-    description:
-      en: ""
-      fr: ""
-      de: ""
-      es: ""
-      it: ""
-      pt: ""
-      ar: ""
-    animationPath: /lottie/other-es-generic.lottie
+en:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Go to Customs at your last EU departure point to get a manual stamp
+      description: Go to Customs at your last EU departure point to get a manual stamp
+      animationPath: /lottie/other-es-generic.lottie
+fr:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel
+      description: Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel
+      animationPath: /lottie/other-es-generic.lottie
+de:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten
+      description: Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten
+      animationPath: /lottie/other-es-generic.lottie
+es:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Diríjase a la Aduana de su último punto de salida de la UE para obtener un sello manual
+      description: Diríjase a la Aduana de su último punto de salida de la UE para obtener un sello manual
+      animationPath: /lottie/other-es-generic.lottie
+it:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Recati alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale
+      description: Recati alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale
+      animationPath: /lottie/other-es-generic.lottie
+pt:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual
+      description: Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual
+      animationPath: /lottie/other-es-generic.lottie
+ar:
+  slug: other-es-customs
+  locationCode: other-es
+  steps:
+    - heading: Go to Customs at your last EU departure point to get a manual stamp
+      description: Go to Customs at your last EU departure point to get a manual stamp
+      animationPath: /lottie/other-es-generic.lottie

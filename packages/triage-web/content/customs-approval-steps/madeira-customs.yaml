@@ -1,26 +1,63 @@
-slug: madeira-customs
-locationCode: madeira
-steps:
-  - heading:
-      en: Get Customs approval at DIVA kiosk
-      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
-      de: Holen Sie die Zollgenehmigung am DIVA Kiosk ein
-      es: Obtén la aprobación de Aduanas en el quiosco DIVA
-      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
-      pt: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
-    description:
-      en: Departures, before passport control, in front of checkin desk 15
-      fr: "Départs, avant le contrôle des passeports, devant le comptoir d'enregistrement 15"
-      de: Abflüge, vor der Passkontrolle, vor dem Check-in Schalter 15
-      es: Salidas, antes del control de pasaportes, frente al mostrador de facturación 15
-      it: Partenze, prima del controllo passaporti, di fronte al banco check-in 15
-      pt: Partidas, antes do controle de passaportes, em frente ao balcão de check-in 15
-    image: /images/customs-approval/madeira-customs/step-2.svg
-    referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
-    referenceImageLabel:
-      en: Click here to see CIVA kiosk
-      fr: Cliquez ici pour voir le kiosque CIVA
-      de: Klicken Sie hier, um den CIVA Kiosk zu sehen
-      es: Haz clic aquí para ver el quiosco CIVA
-      it: Clicca qui per vedere il chiosco CIVA
-      pt: Clique aqui para ver o quiosque E‑Tax Free
+en:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Get Customs approval at DIVA kiosk
+      description: Departures, before passport control, in front of checkin desk 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: See Customs location
+fr:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Obtenez l'approbation des douanes au kiosque DIVA
+      description: Départs, avant le contrôle des passeports, devant le comptoir d'enregistrement 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: Voir l’emplacement de la Douan
+de:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Holen Sie die Zollgenehmigung am DIVA Kiosk ein
+      description: Abflüge, vor der Passkontrolle, vor dem Check-in Schalter 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Obtén la aprobación de Aduanas en el quiosco DIVA
+      description: Salidas, antes del control de pasaportes, frente al mostrador de facturación 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Ottieni l'approvazione doganale presso il chiosco DIVA
+      description: Partenze, prima del controllo passaporti, di fronte al banco check-in 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
+      description: Partidas, antes do controle de passaportes, em frente ao balcão de check-in 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: madeira-customs
+  locationCode: madeira
+  steps:
+    - heading: Get Customs approval at DIVA kiosk
+      description: Departures, before passport control, in front of checkin desk 15
+      image: /images/customs-approval/madeira-customs/step-2.svg
+      referenceImage: /images/customs-approval/madeira-customs/madeira.jpeg
+      referenceImageLabel: See Customs location

@@ -1,26 +1,63 @@
-slug: geneva-airport-t1-customs
-locationCode: geneva-airport-t1
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: "Follow signs for  “French sector”. You'll reach the corridor leading to Gate F, where the French Customs Office is located at the end."
-      fr: "Suivez les panneaux \"secteur français\". Vous arriverez au couloir menant à la porte F, où se trouve le bureau de douane français au bout."
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Folgen Sie den Schildern zum „französischen Sektor“. Sie erreichen den Korridor, der zu Tor F führt, wo sich am Ende die französische Zollbehörde befindet.
-      es: Siga las señales de “sector francés”. Llegará al pasillo que conduce a la Puerta F, donde se encuentra la Oficina de Aduanas de Francia al final.
-      it: "Aperto dalle 8:00 alle 16:00, dal lunedì al venerdì. Vai all'ufficio \"douanes\" (non \"zoll\") per i moduli francesi, che si trova direttamente sulla piattaforma, all'uscita dei treni provenienti dalla Francia."
-      pt: Siga as placas para o “setor francês”. Você chegará ao corredor que leva ao Portão F, onde o Escritório da Alfândega Francesa está localizado no final.
-    image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
-    referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Follow signs for  “French sector”. You'll reach the corridor leading to Gate F, where the French Customs Office is located at the end.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Suivez les panneaux "secteur français". Vous arriverez au couloir menant à la porte F, où se trouve le bureau de douane français au bout.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Folgen Sie den Schildern zum „französischen Sektor“. Sie erreichen den Korridor, der zu Tor F führt, wo sich am Ende die französische Zollbehörde befindet.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Siga las señales de “sector francés”. Llegará al pasillo que conduce a la Puerta F, donde se encuentra la Oficina de Aduanas de Francia al final.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Aperto dalle 8:00 alle 16:00, dal lunedì al venerdì. Vai all'ufficio "douanes" (non "zoll") per i moduli francesi, che si trova direttamente sulla piattaforma, all'uscita dei treni provenienti dalla Francia.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Siga as placas para o “setor francês”. Você chegará ao corredor que leva ao Portão F, onde o Escritório da Alfândega Francesa está localizado no final.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: geneva-airport-t1-customs
+  locationCode: geneva-airport-t1
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Follow signs for  “French sector”. You'll reach the corridor leading to Gate F, where the French Customs Office is located at the end.
+      image: /images/customs-approval/geneva-airport-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/geneva-airport-t1-customs/image24.png
+      referenceImageLabel: See Customs location

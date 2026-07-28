@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/store';
+	import { currentLang, t } from '$lib/i18n/store';
+	import { localizeContent } from '$lib/content/localizeContent';
 	import LottieBlock from './LottieBlock.svelte';
 	import DotLottieBlock from './DotLottieBlock.svelte';
 	import StepImage from './StepImage.svelte';
@@ -35,7 +36,9 @@
 	<div class="reference-image-spacer"></div>
 	<ReferenceImageViewer
 		src={referenceImageSrc}
-		label={$t['instructions.referenceImage.defaultLabel']}
+		label={referenceImageLabel
+			? localizeContent(referenceImageLabel, $currentLang)
+			: $t['instructions.referenceImage.defaultLabel']}
 		closeLabel={$t['instructions.imageOverlay.close']}
 	/>
 {/if}

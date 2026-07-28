@@ -1,23 +1,73 @@
-slug: copenhagen-airport-customs
-locationCode: copenhagen-airport
-steps:
-  - heading:
-      en: Before check-in, go to Planet desk or Customs office to stamp your Tax Free form
-      fr: "Avant l'enregistrement, présentez-vous au bureau Planet ou au bureau des douanes pour faire tamponner votre formulaire de détaxe."
-      de: Vor dem Check-in gehen Sie bitte zum Planet-Schalter oder zum Zollamt, um Ihr Tax-Free-Formular abstempeln zu lassen.
-      es: Antes de facturar, acércate al mostrador de Planet o a la oficina de Aduanas para que te sellen el formulario de Tax Free.
-      pt: Antes do check-in, dirija-se ao balcão  da Planet ou ao posto da Alfândega para carimbar o seu formulário Tax Free
-    description:
-      en: "Planet desk is located next to SAS Service Point, between Terminal 2 and Terminal 3.\nFor purchases with  <span style=\"color:Red;\">items over 25 000 DKK</span> and Tax Free forms issued outside Denmark Sweeden or Norway, you must receive a stamp at <span style=\"color:Red;\">Customs office in Terminal 3.</span>"
-      fr: "Le guichet Planet se trouve à côté du SAS Service Point, entre les terminaux 2 et 3.\nPour les achats d'articles <span style=\"\"color:Red;\"\">d'une valeur supérieure à 25 000 DKK</span> et les formulaires Tax Free émis en dehors du Danemark, de la Suède ou de la Norvège, vous devez faire apposer un tampon<span style=\"\"color:Red;\"\"> au bureau des douanes du Terminal 3.</span>"
-      de: "Der Planet-Schalter befindet sich neben dem SAS Service Point, zwischen Terminal 2 und Terminal 3.\nFür Einkäufe mit  <span style=\"color:Red;\">Waren im Wert von über 25.000 DKK</span> sowie für Tax-Free-Formulare, die außerhalb von Dänemark, Schweden oder Norwegen ausgestellt wurden, müssen Sie einen Stempel beim <span style=\"color:Red;\">Zollamt in Terminal 3</span> einholen."
-      es: "Planet desk se encuentra junto al punto de atención al cliente de SAS Service Point, entre la Terminal 2 y la Terminal 3. Para las compras <span style=\"color:Red;\"> de artículos que superen 25 000 DKK</span> y formularios Tax Free emitidos fuera de Dinamarca,  Suecia o Noruega, deberá sellarlos en la oficina <span style=\"color:Red;\">de Aduanas en la Terminal 3.</span>"
-      pt: "O balcão Planet situa-se junto ao ponto de atendimento da SAS, entre o Terminal 2 e o Terminal 3.Para compras com<span style=\"color:Red;\">artigos superiores a 25 000 DKK</span> e formulários Tax Free emitidos fora da Dinamarca, Suécia ou Noruega, deve obter um carimbo em <span style=\"color:Red;\">Posto da Alfândega localizado no Terminal 3</span>"
-    image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
-    referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      pt: Clique aqui para ver a localização
+en:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Before check-in, go to Planet desk or Customs office to stamp your Tax Free form
+      description: |-
+        Planet desk is located next to SAS Service Point, between Terminal 2 and Terminal 3.
+        For purchases with  <span style="color:Red;">items over 25 000 DKK</span> and Tax Free forms issued outside Denmark Sweeden or Norway, you must receive a stamp at <span style="color:Red;">Customs office in Terminal 3.</span>
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: See location
+fr:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Avant l'enregistrement, présentez-vous au bureau Planet ou au bureau des douanes pour faire tamponner votre formulaire de détaxe.
+      description: |-
+        Le guichet Planet se trouve à côté du SAS Service Point, entre les terminaux 2 et 3.
+        Pour les achats d'articles <span style=""color:Red;"">d'une valeur supérieure à 25 000 DKK</span> et les formulaires Tax Free émis en dehors du Danemark, de la Suède ou de la Norvège, vous devez faire apposer un tampon<span style=""color:Red;""> au bureau des douanes du Terminal 3.</span>
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: Voir l’emplacement
+de:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Vor dem Check-in gehen Sie bitte zum Planet-Schalter oder zum Zollamt, um Ihr Tax-Free-Formular abstempeln zu lassen.
+      description: |-
+        Der Planet-Schalter befindet sich neben dem SAS Service Point, zwischen Terminal 2 und Terminal 3.
+        Für Einkäufe mit  <span style="color:Red;">Waren im Wert von über 25.000 DKK</span> sowie für Tax-Free-Formulare, die außerhalb von Dänemark, Schweden oder Norwegen ausgestellt wurden, müssen Sie einen Stempel beim <span style="color:Red;">Zollamt in Terminal 3</span> einholen.
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Antes de facturar, acércate al mostrador de Planet o a la oficina de Aduanas para que te sellen el formulario de Tax Free.
+      description: Planet desk se encuentra junto al punto de atención al cliente de SAS Service Point, entre la Terminal 2 y la Terminal 3. Para las compras <span style="color:Red;"> de artículos que superen 25 000 DKK</span> y formularios Tax Free emitidos fuera de Dinamarca,  Suecia o Noruega, deberá sellarlos en la oficina <span style="color:Red;">de Aduanas en la Terminal 3.</span>
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: Ver ubicación
+it:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Before check-in, go to Planet desk or Customs office to stamp your Tax Free form
+      description: |-
+        Planet desk is located next to SAS Service Point, between Terminal 2 and Terminal 3.
+        For purchases with  <span style="color:Red;">items over 25 000 DKK</span> and Tax Free forms issued outside Denmark Sweeden or Norway, you must receive a stamp at <span style="color:Red;">Customs office in Terminal 3.</span>
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Antes do check-in, dirija-se ao balcão  da Planet ou ao posto da Alfândega para carimbar o seu formulário Tax Free
+      description: O balcão Planet situa-se junto ao ponto de atendimento da SAS, entre o Terminal 2 e o Terminal 3.Para compras com<span style="color:Red;">artigos superiores a 25 000 DKK</span> e formulários Tax Free emitidos fora da Dinamarca, Suécia ou Noruega, deve obter um carimbo em <span style="color:Red;">Posto da Alfândega localizado no Terminal 3</span>
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: Ver localização
+ar:
+  slug: copenhagen-airport-customs
+  locationCode: copenhagen-airport
+  steps:
+    - heading: Before check-in, go to Planet desk or Customs office to stamp your Tax Free form
+      description: |-
+        Planet desk is located next to SAS Service Point, between Terminal 2 and Terminal 3.
+        For purchases with  <span style="color:Red;">items over 25 000 DKK</span> and Tax Free forms issued outside Denmark Sweeden or Norway, you must receive a stamp at <span style="color:Red;">Customs office in Terminal 3.</span>
+      image: /images/customs-approval/copenhagen-airport-customs/step2b-dk.svg
+      referenceImage: /images/customs-approval/copenhagen-airport-customs/copenhagen.jpg
+      referenceImageLabel: See location

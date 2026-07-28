@@ -220,18 +220,16 @@
 
 	.purchase-sheet {
 		position: fixed;
-		left: 50%;
-		transform: translateX(-50%);
-		bottom: 0;
-		top: auto;
+		inset: 0;
 		margin: 0;
 		padding: 0;
 		border: none;
-		border-radius: 22px 22px 0 0;
-		width: min(100vw, var(--max-content-width));
-		max-width: var(--max-content-width);
-		max-height: 82dvh;
-		overflow: hidden;
+		background: transparent;
+		width: 100%;
+		height: 100%;
+		max-width: none;
+		max-height: none;
+		overflow: visible;
 	}
 
 	.purchase-sheet::backdrop {
@@ -239,12 +237,19 @@
 	}
 
 	.sheet-content {
+		position: fixed;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
 		background: #fff;
 		display: flex;
 		flex-direction: column;
-		height: 100%;
+		width: 100%;
+		max-width: var(--max-content-width);
 		max-height: 82dvh;
 		min-height: 0;
+		border-radius: 22px 22px 0 0;
+		overflow: hidden;
 	}
 
 	.sheet-header {

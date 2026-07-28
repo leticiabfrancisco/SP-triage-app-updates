@@ -7,7 +7,7 @@
   --color-border:     rgba(3,7,18,.50); /* Mui/primary/_state/outlinedBorder */
 
   /* ─── Typography ─────────────────────────────── */
-  --font-family:     'TT Commons', system-ui, -apple-system, sans-serif;
+  --font-family:     'Inter', system-ui, -apple-system, sans-serif;
   --font-size-xs:    0.75rem;   /* 12px — utility */
   --font-size-sm:    0.875rem;  /* 14px — utility */
   --font-size-base:  1rem;      /* 16px — font/size/16 */

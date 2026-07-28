@@ -1,26 +1,63 @@
-slug: venice-customs
-locationCode: venice
-steps:
-  - heading:
-      en: Before checking in, visit the Planet desk or Customs for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez le bureau Planet ou les douanes pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Planet Schalter oder den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite el mostrador de Planet o Aduanas para el sellado digital de su formulario Tax Free.
-      it: "Prima di effettuare il check-in, visita l'ufficio Planet o la Dogana per la timbratura digitale del tuo modulo Tax Free."
-      pt: Antes de fazer o check-in, visite o balcão da Planet ou a Alfândega para o carimbo digital do seu formulário Tax Free.
-    description:
-      en: The Planet desk is in front of check-in counter 38, first floor, departures area
-      fr: "Le bureau Planet est devant le comptoir d'enregistrement 38, au premier étage, zone des départs"
-      de: Der Planet Schalter befindet sich vor dem Check-in Schalter 38, im ersten Stock, im Abflugbereich.
-      es: El mostrador de Planet está frente al mostrador de facturación 38, primer piso, área de salidas.
-      it: Il banco Planet si trova di fronte al banco check-in 38, primo piano, area partenze
-      pt: O balcão da Planet fica em frente ao balcão de check-in 38, primeiro andar, área de partidas
-    image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
-    referenceImage: /images/customs-approval/venice-customs/venice.jpg
-    referenceImageLabel:
-      en: Click here to see the point of validation
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Before checking in, visit the Planet desk or Customs for digital stamping of your Tax Free form.
+      description: The Planet desk is in front of check-in counter 38, first floor, departures area
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: See localization
+fr:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Avant l'enregistrement, visitez le bureau Planet ou les douanes pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Le bureau Planet est devant le comptoir d'enregistrement 38, au premier étage, zone des départs
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: Voir l’emplacement
+de:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Planet Schalter oder den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Der Planet Schalter befindet sich vor dem Check-in Schalter 38, im ersten Stock, im Abflugbereich.
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Antes de facturar, visite el mostrador de Planet o Aduanas para el sellado digital de su formulario Tax Free.
+      description: El mostrador de Planet está frente al mostrador de facturación 38, primer piso, área de salidas.
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: Ver ubicación
+it:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Prima di effettuare il check-in, visita l'ufficio Planet o la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      description: Il banco Planet si trova di fronte al banco check-in 38, primo piano, area partenze
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Antes de fazer o check-in, visite o balcão da Planet ou a Alfândega para o carimbo digital do seu formulário Tax Free.
+      description: O balcão da Planet fica em frente ao balcão de check-in 38, primeiro andar, área de partidas
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: Ver localização
+ar:
+  slug: venice-customs
+  locationCode: venice
+  steps:
+    - heading: Before checking in, visit the Planet desk or Customs for digital stamping of your Tax Free form.
+      description: The Planet desk is in front of check-in counter 38, first floor, departures area
+      image: /images/customs-approval/venice-customs/step-2-4-validation-it.svg
+      referenceImage: /images/customs-approval/venice-customs/venice.jpg
+      referenceImageLabel: See location

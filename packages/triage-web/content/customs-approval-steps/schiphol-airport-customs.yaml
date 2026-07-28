@@ -1,49 +1,98 @@
-slug: schiphol-airport-customs
-locationCode: schiphol-airport
-steps:
-  - heading:
-      en: Bring your bag to Customs
-      fr: Apportez vos bagages à la douane
-      de: Bringen Sie Ihre Tasche zum Zoll
-      es: Lleva tu maleta a la aduana
-      it: Porta la tua valigia alla Dogana
-      pt: Leve sua mala à Alfândega
-    description:
-      en: Before check-In, bring your luggage to Customs at Departure 3 (before security) for inspection and validation.
-      fr: "Avant l'enregistrement, apportez vos bagages à la douane au départ 3 (avant la sécurité) pour inspection et validation."
-      de: Vor dem Check-in bringen Sie Ihr Gepäck zur Zollstelle am Abflugbereich 3 (vor der Sicherheitskontrolle) zur Inspektion und Validierung.
-      es: Antes del check-in, lleva tu equipaje a la aduana en la zona de salidas 3 (antes de seguridad) para inspección y validación.
-      it: Prima del check-in, porta il tuo bagaglio alla Dogana presso la Partenza 3 (prima della sicurezza) per ispezione e validazione.
-      pt: Antes do check-in, leve sua bagagem à Alfândega no Embarque 3 (antes da segurança) para inspeção e validação.
-    image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
-    referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
-  - heading:
-      en: Go to Customs after passport control
-      fr: Allez à la douane après le contrôle des passeports
-      de: Gehen Sie nach der Passkontrolle zum Zoll
-      es: Ve a la aduana después del control de pasaportes
-      it: Vai alla Dogana dopo il controllo passaporti
-      pt: Vá à Alfândega após o controle de passaporte
-    description:
-      en: Bring your carry-on luggage to Customs in Lounge 3 (after security) for validation.
-      fr: Apportez votre bagage à main à la douane dans le salon 3 (après la sécurité) pour validation.
-      de: Bringen Sie Ihr Handgepäck zur Zollstelle in Lounge 3 (nach der Sicherheitskontrolle) zur Validierung.
-      es: Lleva tu equipaje de mano a la aduana en la sala 3 (después de seguridad) para su validación.
-      it: Porta il tuo bagaglio a mano alla Dogana nella Lounge 3 (dopo la sicurezza) per la validazione.
-      pt: Leve sua bagagem de mão à Alfândega no Lounge 3 (após a segurança) para validação.
-    image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
-    referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Bring your bag to Customs
+      description: Before check-In, bring your luggage to Customs at Departure 3 (before security) for inspection and validation.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: See Customs location
+    - heading: Go to Customs after passport control
+      description: Bring your carry-on luggage to Customs in Lounge 3 (after security) for validation.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Apportez vos bagages à la douane
+      description: Avant l'enregistrement, apportez vos bagages à la douane au départ 3 (avant la sécurité) pour inspection et validation.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+    - heading: Allez à la douane après le contrôle des passeports
+      description: Apportez votre bagage à main à la douane dans le salon 3 (après la sécurité) pour validation.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Bringen Sie Ihre Tasche zum Zoll
+      description: Vor dem Check-in bringen Sie Ihr Gepäck zur Zollstelle am Abflugbereich 3 (vor der Sicherheitskontrolle) zur Inspektion und Validierung.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: Standort des Zolls anzeigen
+    - heading: Gehen Sie nach der Passkontrolle zum Zoll
+      description: Bringen Sie Ihr Handgepäck zur Zollstelle in Lounge 3 (nach der Sicherheitskontrolle) zur Validierung.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Lleva tu maleta a la aduana
+      description: Antes del check-in, lleva tu equipaje a la aduana en la zona de salidas 3 (antes de seguridad) para inspección y validación.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: Ver ubicación de Aduanas
+    - heading: Ve a la aduana después del control de pasaportes
+      description: Lleva tu equipaje de mano a la aduana en la sala 3 (después de seguridad) para su validación.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Porta la tua valigia alla Dogana
+      description: Prima del check-in, porta il tuo bagaglio alla Dogana presso la Partenza 3 (prima della sicurezza) per ispezione e validazione.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+    - heading: Vai alla Dogana dopo il controllo passaporti
+      description: Porta il tuo bagaglio a mano alla Dogana nella Lounge 3 (dopo la sicurezza) per la validazione.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Leve sua mala à Alfândega
+      description: Antes do check-in, leve sua bagagem à Alfândega no Embarque 3 (antes da segurança) para inspeção e validação.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: Ver localização da Alfândega
+    - heading: Vá à Alfândega após o controle de passaporte
+      description: Leve sua bagagem de mão à Alfândega no Lounge 3 (após a segurança) para validação.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: schiphol-airport-customs
+  locationCode: schiphol-airport
+  steps:
+    - heading: Bring your bag to Customs
+      description: Before check-In, bring your luggage to Customs at Departure 3 (before security) for inspection and validation.
+      image: /images/customs-approval/schiphol-airport-customs/step2a-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-a.png
+      referenceImageLabel: See Customs location
+    - heading: Go to Customs after passport control
+      description: Bring your carry-on luggage to Customs in Lounge 3 (after security) for validation.
+      image: /images/customs-approval/schiphol-airport-customs/step2b-nl.svg
+      referenceImage: /images/customs-approval/schiphol-airport-customs/schiphol-b.png
+      referenceImageLabel: See Customs location

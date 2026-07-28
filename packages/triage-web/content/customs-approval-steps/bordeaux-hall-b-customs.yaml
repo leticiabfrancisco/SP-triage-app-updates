@@ -1,26 +1,63 @@
-slug: bordeaux-hall-b-customs
-locationCode: bordeaux-hall-b
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: Hall B Departures level – next to the area for unaccompanied minors.
-      fr: Hall B niveau départs - à côté de la zone pour les mineurs non accompagnés.
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Halle B Abflugsebene – neben dem Bereich für unbegleitete Minderjährige.
-      es: Hall B nivel de salidas – junto a la zona para menores no acompañados.
-      it: Hall D, piano arrivi vicino alla porta 4.
-      pt: Hall B, nível de partidas – ao lado da área para menores desacompanhados.
-    image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
-    referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Hall B Departures level – next to the area for unaccompanied minors.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: See Customs location
+fr:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Hall B niveau départs - à côté de la zone pour les mineurs non accompagnés.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Halle B Abflugsebene – neben dem Bereich für unbegleitete Minderjährige.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Hall B nivel de salidas – junto a la zona para menores no acompañados.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Hall D, piano arrivi vicino alla porta 4.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Hall B, nível de partidas – ao lado da área para menores desacompanhados.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: bordeaux-hall-b-customs
+  locationCode: bordeaux-hall-b
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Hall B Departures level – next to the area for unaccompanied minors.
+      image: /images/customs-approval/bordeaux-hall-b-customs/step-2.svg
+      referenceImage: /images/customs-approval/bordeaux-hall-b-customs/image18.jpg
+      referenceImageLabel: See Customs location

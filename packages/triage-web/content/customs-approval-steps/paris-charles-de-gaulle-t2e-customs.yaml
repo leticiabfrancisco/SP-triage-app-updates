@@ -1,26 +1,63 @@
-slug: paris-charles-de-gaulle-t2e-customs
-locationCode: paris-charles-de-gaulle-t2e
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: Terminal 2E, Level 2 Departures – near check-in desk 3.
-      fr: "Terminal 2E, niveau 2 départs - près du comptoir d'enregistrement 3."
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 2E, Ebene 2 Abflüge – in der Nähe des Check-in-Schalters 3.
-      es: Terminal 2E, Nivel 2 Salidas – cerca del mostrador de facturación 3.
-      it: Terminal 2E, Livello 2 Partenze – vicino al banco del check-in 3.
-      pt: Terminal 2E, Nível 2 Partidas – perto do balcão de check-in 3.
-    image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
-    referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Terminal 2E, Level 2 Departures – near check-in desk 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Terminal 2E, niveau 2 départs - près du comptoir d'enregistrement 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 2E, Ebene 2 Abflüge – in der Nähe des Check-in-Schalters 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Terminal 2E, Nivel 2 Salidas – cerca del mostrador de facturación 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Terminal 2E, Livello 2 Partenze – vicino al banco del check-in 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Terminal 2E, Nível 2 Partidas – perto do balcão de check-in 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: paris-charles-de-gaulle-t2e-customs
+  locationCode: paris-charles-de-gaulle-t2e
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Terminal 2E, Level 2 Departures – near check-in desk 3.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2e-customs/image5.png
+      referenceImageLabel: See Customs location

@@ -1,26 +1,63 @@
-slug: palermo-customs
-locationCode: palermo
-steps:
-  - heading:
-      en: Before checking in, visit Customs for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
-      it: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
-      pt: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
-    description:
-      en: Customs is located on the first floor, in check-in area B. ​
-      fr: "Les douanes sont situées au premier étage, dans la zone d'enregistrement B."
-      de: Der Zoll befindet sich im ersten Stock, im Check-in Bereich B.
-      es: Aduanas está ubicada en el primer piso, en el área de check-in B.
-      it: "La Dogana si trova al primo piano, nell'area check-in B. ​"
-      pt: A Alfândega está localizada no primeiro andar, na área de check-in B.
-    image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
-    referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
-    referenceImageLabel:
-      en: Click here to see the point of validation
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      description: Customs is located on the first floor, in check-in area B. ​
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: See localization
+fr:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Les douanes sont situées au premier étage, dans la zone d'enregistrement B.
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: Voir l’emplacement 
+de:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Der Zoll befindet sich im ersten Stock, im Check-in Bereich B.
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
+      description: Aduanas está ubicada en el primer piso, en el área de check-in B.
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: Ver ubicación
+it:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      description: La Dogana si trova al primo piano, nell'area check-in B. ​
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
+      description: A Alfândega está localizada no primeiro andar, na área de check-in B.
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: Ver localização
+ar:
+  slug: palermo-customs
+  locationCode: palermo
+  steps:
+    - heading: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      description: Customs is located on the first floor, in check-in area B. ​
+      image: /images/customs-approval/palermo-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/palermo-customs/palermo.jpg
+      referenceImageLabel: See location

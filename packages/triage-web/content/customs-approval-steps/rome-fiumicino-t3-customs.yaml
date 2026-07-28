@@ -1,21 +1,63 @@
-slug: rome-fiumicino-t3-customs
-locationCode: rome-fiumicino-t3
-steps:
-  - heading:
-      en: Before checking in, visit the Planet desk, Planet kiosk or Customs before security near check-in counter 224 for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes avant la sécurité près du comptoir d'enregistrement 224 pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll vor der Sicherheitskontrolle in der Nähe des Check-in Schalters 224 zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas antes de seguridad cerca del mostrador de facturación 224 para el sellado digital de su formulario Tax Free.
-      it: "Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana prima della sicurezza vicino al banco check-in 224 per la timbratura digitale del tuo modulo Tax Free."
-      pt: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega antes da segurança, perto do balcão de check-in 224 para o carimbo digital do seu formulário Tax Free.
-    description:
-
-    image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
-    referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
-    referenceImageLabel:
-      en: Click here to see the point of validation
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Before checking in, visit the Planet desk, Planet kiosk or Customs before security near check-in counter 224 for digital stamping of your Tax Free form.
+      description: Before checking in, visit the Planet desk, Planet kiosk or Customs before security near check-in counter 224 for digital stamping of your Tax Free form.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: see localization
+fr:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes avant la sécurité près du comptoir d'enregistrement 224 pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes avant la sécurité près du comptoir d'enregistrement 224 pour l'estampillage numérique de votre formulaire Tax Free.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: Voir l’emplacement
+de:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll vor der Sicherheitskontrolle in der Nähe des Check-in Schalters 224 zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll vor der Sicherheitskontrolle in der Nähe des Check-in Schalters 224 zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas antes de seguridad cerca del mostrador de facturación 224 para el sellado digital de su formulario Tax Free.
+      description: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas antes de seguridad cerca del mostrador de facturación 224 para el sellado digital de su formulario Tax Free.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: Ver ubicación
+it:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana prima della sicurezza vicino al banco check-in 224 per la timbratura digitale del tuo modulo Tax Free.
+      description: Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana prima della sicurezza vicino al banco check-in 224 per la timbratura digitale del tuo modulo Tax Free.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega antes da segurança, perto do balcão de check-in 224 para o carimbo digital do seu formulário Tax Free.
+      description: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega antes da segurança, perto do balcão de check-in 224 para o carimbo digital do seu formulário Tax Free.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: Ver localização
+ar:
+  slug: rome-fiumicino-t3-customs
+  locationCode: rome-fiumicino-t3
+  steps:
+    - heading: Before checking in, visit the Planet desk, Planet kiosk or Customs before security near check-in counter 224 for digital stamping of your Tax Free form.
+      description: Before checking in, visit the Planet desk, Planet kiosk or Customs before security near check-in counter 224 for digital stamping of your Tax Free form.
+      image: /images/customs-approval/rome-fiumicino-t3-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t3-customs/rome_terminal_3.png
+      referenceImageLabel: See localization

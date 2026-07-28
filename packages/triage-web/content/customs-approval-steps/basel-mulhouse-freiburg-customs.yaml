@@ -1,26 +1,63 @@
-slug: basel-mulhouse-freiburg-customs
-locationCode: basel-mulhouse-freiburg
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: French sector, Level 3 Departures.
-      fr: Secteur français, niveau 3 départs.
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Französischer Sektor, Ebene 3 Abflüge.
-      es: Sector francés, Nivel 3 Salidas.
-      it: Settore francese, Livello 3 Partenze.
-      pt: Setor francês, Nível 3 Partidas.
-    image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
-    referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: French sector, Level 3 Departures.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: See Customs location
+fr:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Secteur français, niveau 3 départs.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Französischer Sektor, Ebene 3 Abflüge.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Sector francés, Nivel 3 Salidas.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Settore francese, Livello 3 Partenze.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Setor francês, Nível 3 Partidas.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: basel-mulhouse-freiburg-customs
+  locationCode: basel-mulhouse-freiburg
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: French sector, Level 3 Departures.
+      image: /images/customs-approval/basel-mulhouse-freiburg-customs/step-2.svg
+      referenceImage: /images/customs-approval/basel-mulhouse-freiburg-customs/image13.jpg
+      referenceImageLabel: See Customs location

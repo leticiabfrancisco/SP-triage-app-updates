@@ -1,26 +1,63 @@
-slug: florence-customs
-locationCode: florence
-steps:
-  - heading:
-      en: Before checking in, visit Customs for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
-      it: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
-      pt: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
-    description:
-      en: Customs is located on the ground floor, to the left of the ramps leading to the check-in level.
-      fr: "Les douanes sont situées au rez-de-chaussée, à gauche des rampes menant au niveau d'enregistrement."
-      de: Der Zoll befindet sich im Erdgeschoss, links von den Rampen, die zur Check-in-Ebene führen.
-      es: Aduanas está ubicada en la planta baja, a la izquierda de las rampas que conducen al nivel de check-in.
-      it: La Dogana si trova al piano terra, a sinistra delle rampe che conducono al livello del check-in.
-      pt: A Alfândega está localizada no térreo, à esquerda das rampas que levam ao nível de check-in.
-    image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
-    referenceImage: /images/customs-approval/florence-customs/florence.png
-    referenceImageLabel:
-      en: Click here to see the point of validation
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      description: Customs is located on the ground floor, to the left of the ramps leading to the check-in level.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Les douanes sont situées au rez-de-chaussée, à gauche des rampes menant au niveau d'enregistrement.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Der Zoll befindet sich im Erdgeschoss, links von den Rampen, die zur Check-in-Ebene führen.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
+      description: Aduanas está ubicada en la planta baja, a la izquierda de las rampas que conducen al nivel de check-in.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      description: La Dogana si trova al piano terra, a sinistra delle rampe che conducono al livello del check-in.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
+      description: A Alfândega está localizada no térreo, à esquerda das rampas que levam ao nível de check-in.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: florence-customs
+  locationCode: florence
+  steps:
+    - heading: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      description: Customs is located on the ground floor, to the left of the ramps leading to the check-in level.
+      image: /images/customs-approval/florence-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/florence-customs/florence.png
+      referenceImageLabel: See Customs location

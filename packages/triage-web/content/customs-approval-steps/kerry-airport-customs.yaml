@@ -1,26 +1,63 @@
-slug: kerry-airport-customs
-locationCode: kerry-airport
-steps:
-  - heading:
-      en: Deposit your Tax Free in the Planet drop box
-      fr: Déposez votre Tax Free dans la boîte de dépôt Planet
-      de: Werfen Sie Ihr Tax Free in die Planet-Einwurfbox ein
-      es: Deposita tu Tax Free en el buzón de Planet
-      it: Deposita il tuo Tax Free nella cassetta di raccolta Planet
-      pt: Deposite o seu Tax Free na caixa de depósito da Planet
-    description:
-      en: After Airport Security, pass through the shopping area. The Planet drop box is to the left-hand side, approximately 10m from the door
-      fr: "Pour les articles d'une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d'une valeur supérieure à 390 £. Rendez-vous à notre guichet à l'aéroport ou <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contactez-nous </a>pour obtenir de l'aide."
-      de: Nach der Flughafensicherheitskontrolle gehen Sie durch den Einkaufsbereich. Die Planet-Einwurfbox befindet sich auf der linken Seite, ca. 10 m von der Tür entfernt.
-      es: Después del control de seguridad, pasa por la zona de tiendas. El buzón de Planet está a la izquierda, aproximadamente a 10m de la puerta
-      it: "Dopo i controlli di sicurezza, attraversa l'area commerciale. La cassetta Planet si trova sul lato sinistro, a circa 10 metri dalla porta"
-      pt: Após a Segurança do Aeroporto, passe pela área de compras. A caixa de depósito da Planet fica no lado esquerdo, a aproximadamente 10m da porta
-    image: /images/customs-approval/kerry-airport-customs/step-2c.svg
-    referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
-    referenceImageLabel:
-      en: Click here to see Planet mailbox
-      fr: Cliquez ici pour voir la boîte de réception Planet
-      de: Klicken Sie hier, um das Planet-Postfach zu sehen
-      es: Haz clic aquí para ver el buzón de Planet
-      it: Clicca qui per vedere la casella di Planet
-      pt: Clique aqui para ver a caixa de correio da Planet
+en:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Deposit your Tax Free in the Planet drop box
+      description: After Airport Security, pass through the shopping area. The Planet drop box is to the left-hand side, approximately 10m from the door
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: See Planet mailbox
+fr:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Déposez votre Tax Free dans la boîte de dépôt Planet
+      description: 'Pour les articles d''une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d''une valeur supérieure à 390 £. Rendez-vous à notre guichet à l''aéroport ou <a class="underline" href="https://www.planetpayment.com/contact-us">contactez-nous </a>pour obtenir de l''aide.'
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: Voir la boîte aux lettres Planet
+de:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Werfen Sie Ihr Tax Free in die Planet-Einwurfbox ein
+      description: Nach der Flughafensicherheitskontrolle gehen Sie durch den Einkaufsbereich. Die Planet-Einwurfbox befindet sich auf der linken Seite, ca. 10 m von der Tür entfernt.
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: Planet-Postfach anzeigen
+es:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Deposita tu Tax Free en el buzón de Planet
+      description: Después del control de seguridad, pasa por la zona de tiendas. El buzón de Planet está a la izquierda, aproximadamente a 10m de la puerta
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: Ver buzón de Planet
+it:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Deposita il tuo Tax Free nella cassetta di raccolta Planet
+      description: Dopo i controlli di sicurezza, attraversa l'area commerciale. La cassetta Planet si trova sul lato sinistro, a circa 10 metri dalla porta
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: Visualizza la casella di posta Planet
+pt:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Deposite o seu Tax Free na caixa de depósito da Planet
+      description: Após a Segurança do Aeroporto, passe pela área de compras. A caixa de depósito da Planet fica no lado esquerdo, a aproximadamente 10m da porta
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: Ver caixa de correio Planet
+ar:
+  slug: kerry-airport-customs
+  locationCode: kerry-airport
+  steps:
+    - heading: Deposit your Tax Free in the Planet drop box
+      description: After Airport Security, pass through the shopping area. The Planet drop box is to the left-hand side, approximately 10m from the door
+      image: /images/customs-approval/kerry-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/kerry-airport-customs/kerry.png
+      referenceImageLabel: See Planet mailbox

@@ -1,49 +1,98 @@
-slug: münchen-airport-customs
-locationCode: münchen-airport
-steps:
-  - heading:
-      en: Bring your tagged bag to Customs
-      fr: Apportez votre bagage étiqueté aux douanes
-      de: Bringen Sie Ihr markiertes Gepäck zum Zoll
-      es: Lleve su equipaje etiquetado a Aduanas
-      it: Porta il tuo bagaglio etichettato alla Dogana
-      pt: Traga a sua bagagem etiquetada para a Alfândega
-    description:
-      en: "Please pick up your baggage tag at check-in and <span class=\"font-bold text-highlighted-red\">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In B, Level 04</strong> for inspection and stamping. Customs will drop off your bag after."
-      fr: "Veuillez récupérer votre étiquette de bagage à l'enregistrement et <span class=\"font-bold text-highlighted-red\">apporter vos bagages aux douanes</span> au <strong>Terminal 1 Départs (Avant la sécurité) Enregistrement B, Niveau 04</strong> pour inspection et estampillage. Les douanes déposeront ensuite votre bagage."
-      de: "Bitte holen Sie Ihren Gepäckanhänger beim Check-in ab und <span class=\"font-bold text-highlighted-red\">bringen Sie Ihr Gepäck zum Zoll</span> in <strong>Terminal 1 Abflug (vor der Sicherheitskontrolle) Check-In B, Ebene 04</strong> zur Inspektion und Abstempelung. Der Zoll gibt Ihr Gepäck danach ab."
-      es: "Por favor, recoja su etiqueta de equipaje en el check-in y <span class=\"font-bold text-highlighted-red\">lleve su equipaje a Aduanas</span> en la <strong>Terminal 1 Salidas (Antes de seguridad) Check-In B, Nivel 04</strong> para inspección y sellado. La aduana le entregará el equipaje después."
-      it: "Ritira l'etichetta del tuo bagaglio al check-in e <span class=\"font-bold text-highlighted-red\">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Check-In B, Livello 04</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito."
-      pt: "Por favor, pegue a sua etiqueta de bagagem no check-in e <span class=\"font-bold text-highlighted-red\">traga sua bagagem para a Alfândega</span> no <strong>Terminal 1 Partidas (Antes da segurança) Check-In B, Nível 04</strong> para inspeção e carimbo. A Alfândega deixará a sua bagagem depois."
-    image: /images/customs-approval/münchen-airport-customs/step-2a.svg
-    referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
-    referenceImageLabel:
-      en: Click here to see the customs location
-      fr: "Cliquez ici pour voir l'emplacement des douanes"
-      de: Klicken Sie hier, um den Zollstandort anzuzeigen
-      es: Haga clic aquí para ver la ubicación de aduanas
-      it: Clicca qui per vedere la posizione della dogana
-      pt: Clique aqui para ver a localização da alfândega
-  - heading:
-      en: Go to Customs after passport control
-      fr: Rendez-vous aux douanes après le contrôle des passeports
-      de: Gehen Sie nach der Passkontrolle zum Zoll
-      es: Diríjase a la aduana tras pasar el control de seguridad
-      it: Vai alla Dogana dopo il controllo passaporti
-      pt: Vá à Alfândega após o controle de passaportes
-    description:
-      en: "Head to Customs at <strong>Terminal 2 - Level 05</strong> for goods inspection and manual form stamping."
-      fr: "Veuillez vous rendre aux douanes au <strong>Terminal 2 - Niveau 05</strong> pour l'inspection des marchandises et l'estampillage manuel du formulaire."
-      de: "Bitte begeben Sie sich zum Zoll in <strong>Terminal 2 - Ebene 05</strong> zur Wareninspektion und zum manuellen Abstempeln des Formulars."
-      es: "Por favor, diríjase a Aduanas en la <strong>Terminal 2 - Nivel 05</strong> para la inspección de mercancías y el sellado manual del formulario."
-      it: "Recati alla Dogana al <strong>Terminal 2 - Livello 05</strong> per l'ispezione delle merci e la timbratura manuale del modulo."
-      pt: "Por favor, dirija-se à Alfândega no <strong>Terminal 2 - Nível 05</strong> para inspeção de mercadorias e carimbo manual do formulário."
-    image: /images/customs-approval/münchen-airport-customs/step-2b.svg
-    referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
-    referenceImageLabel:
-      en: Click here to see the customs location
-      fr: "Cliquez ici pour voir l'emplacement des douanes"
-      de: Klicken Sie hier, um den Zollstandort anzuzeigen
-      es: Haga clic aquí para ver la ubicación de aduanas
-      it: Clicca qui per vedere la posizione della dogana
-      pt: Clique aqui para ver a localização da alfândega
+en:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Bring your tagged bag to Customs
+      description: Please pick up your baggage tag at check-in and <span class="font-bold text-highlighted-red">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In B, Level 04</strong> for inspection and stamping. Customs will drop off your bag after.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: See Customs location
+    - heading: Go to Customs after passport control
+      description: Head to Customs at <strong>Terminal 2 - Level 05</strong> for goods inspection and manual form stamping.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Apportez votre bagage étiqueté aux douanes
+      description: Veuillez récupérer votre étiquette de bagage à l'enregistrement et <span class="font-bold text-highlighted-red">apporter vos bagages aux douanes</span> au <strong>Terminal 1 Départs (Avant la sécurité) Enregistrement B, Niveau 04</strong> pour inspection et estampillage. Les douanes déposeront ensuite votre bagage.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+    - heading: Rendez-vous aux douanes après le contrôle des passeports
+      description: Veuillez vous rendre aux douanes au <strong>Terminal 2 - Niveau 05</strong> pour l'inspection des marchandises et l'estampillage manuel du formulaire.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Bringen Sie Ihr markiertes Gepäck zum Zoll
+      description: Bitte holen Sie Ihren Gepäckanhänger beim Check-in ab und <span class="font-bold text-highlighted-red">bringen Sie Ihr Gepäck zum Zoll</span> in <strong>Terminal 1 Abflug (vor der Sicherheitskontrolle) Check-In B, Ebene 04</strong> zur Inspektion und Abstempelung. Der Zoll gibt Ihr Gepäck danach ab.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: Standort des Zolls anzeigen
+    - heading: Gehen Sie nach der Passkontrolle zum Zoll
+      description: Bitte begeben Sie sich zum Zoll in <strong>Terminal 2 - Ebene 05</strong> zur Wareninspektion und zum manuellen Abstempeln des Formulars.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Lleve su equipaje etiquetado a Aduanas
+      description: Por favor, recoja su etiqueta de equipaje en el check-in y <span class="font-bold text-highlighted-red">lleve su equipaje a Aduanas</span> en la <strong>Terminal 1 Salidas (Antes de seguridad) Check-In B, Nivel 04</strong> para inspección y sellado. La aduana le entregará el equipaje después.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: Ver ubicación de Aduanas
+    - heading: Diríjase a la aduana tras pasar el control de seguridad
+      description: Por favor, diríjase a Aduanas en la <strong>Terminal 2 - Nivel 05</strong> para la inspección de mercancías y el sellado manual del formulario.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Porta il tuo bagaglio etichettato alla Dogana
+      description: Ritira l'etichetta del tuo bagaglio al check-in e <span class="font-bold text-highlighted-red">porta il tuo bagaglio alla Dogana</span> al <strong>Terminal 1 Partenze (Prima della sicurezza) Check-In B, Livello 04</strong> per l'ispezione e la timbratura. La Dogana si occuperà del tuo bagaglio in seguito.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+    - heading: Vai alla Dogana dopo il controllo passaporti
+      description: Recati alla Dogana al <strong>Terminal 2 - Livello 05</strong> per l'ispezione delle merci e la timbratura manuale del modulo.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Traga a sua bagagem etiquetada para a Alfândega
+      description: Por favor, pegue a sua etiqueta de bagagem no check-in e <span class="font-bold text-highlighted-red">traga sua bagagem para a Alfândega</span> no <strong>Terminal 1 Partidas (Antes da segurança) Check-In B, Nível 04</strong> para inspeção e carimbo. A Alfândega deixará a sua bagagem depois.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: Ver localização da Alfândega
+    - heading: Vá à Alfândega após o controle de passaportes
+      description: Por favor, dirija-se à Alfândega no <strong>Terminal 2 - Nível 05</strong> para inspeção de mercadorias e carimbo manual do formulário.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: münchen-airport-customs
+  locationCode: münchen-airport
+  steps:
+    - heading: Bring your tagged bag to Customs
+      description: Please pick up your baggage tag at check-in and <span class="font-bold text-highlighted-red">bring your luggage to Customs</span> at <strong>Terminal 1 Departure (Before security) Check-In B, Level 04</strong> for inspection and stamping. Customs will drop off your bag after.
+      image: /images/customs-approval/münchen-airport-customs/step-2a.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_check_in.png
+      referenceImageLabel: See Customs location
+    - heading: Go to Customs after passport control
+      description: Head to Customs at <strong>Terminal 2 - Level 05</strong> for goods inspection and manual form stamping.
+      image: /images/customs-approval/münchen-airport-customs/step-2b.svg
+      referenceImage: /images/customs-approval/münchen-airport-customs/munich_terminal_1_carry_on.png
+      referenceImageLabel: See Customs location

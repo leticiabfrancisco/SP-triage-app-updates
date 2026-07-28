@@ -6,5 +6,5 @@ export const common: Record<CommonKey, string> = {
 	'language.sheet_title': 'Selecionar idioma',
 	'error.invalid_link.title': 'Este link é inválido',
 	'error.invalid_link.message': 'O link que você seguiu não corresponde a um país suportado.',
-	'error.invalid_link.guidance': 'Entre em contato com o varejista para obter um link válido.'
+	'error.invalid_link.guidance': 'Entre em contato com a Planet Tax Free para obter um link válido.'
 };

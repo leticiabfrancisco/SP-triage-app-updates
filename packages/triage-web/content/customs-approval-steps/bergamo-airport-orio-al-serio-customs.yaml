@@ -1,26 +1,63 @@
-slug: bergamo-airport-orio-al-serio-customs
-locationCode: bergamo-airport-orio-al-serio
-steps:
-  - heading:
-      en: Before checking in, visit Customs for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
-      it: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
-      pt: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
-    description:
-      en: Customs is located on the ground floor in the check-in area, near check-in counter 1.
-      fr: "Les douanes sont situées au rez-de-chaussée dans la zone d'enregistrement, près du comptoir d'enregistrement 1."
-      de: Der Zoll befindet sich im Erdgeschoss im Check-in Bereich, in der Nähe des Check-in Schalters 1.
-      es: Aduanas está ubicada en la planta baja en el área de check-in, cerca del mostrador de check-in 1.
-      it: "La Dogana si trova al piano terra nell'area check-in, vicino al banco check-in 1."
-      pt: A Alfândega está localizada no térreo, na área de check-in, perto do balcão de check-in 1.
-    image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
-    referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
-    referenceImageLabel:
-      en: Click here to see the point of validation
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      description: Customs is located on the ground floor in the check-in area, near check-in counter 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: See location
+fr:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Avant l'enregistrement, visitez les douanes pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Les douanes sont situées au rez-de-chaussée dans la zone d'enregistrement, près du comptoir d'enregistrement 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: Voir l’emplacement 
+de:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Zoll zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Der Zoll befindet sich im Erdgeschoss im Check-in Bereich, in der Nähe des Check-in Schalters 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Antes de facturar, visite Aduanas para el sellado digital de su formulario Tax Free.
+      description: Aduanas está ubicada en la planta baja en el área de check-in, cerca del mostrador de check-in 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: Ver Aduanas
+it:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Prima di effettuare il check-in, visita la Dogana per la timbratura digitale del tuo modulo Tax Free.
+      description: La Dogana si trova al piano terra nell'area check-in, vicino al banco check-in 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Antes de fazer o check-in, visite a Alfândega para o carimbo digital do seu formulário Tax Free.
+      description: A Alfândega está localizada no térreo, na área de check-in, perto do balcão de check-in 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: Ver localização
+ar:
+  slug: bergamo-airport-orio-al-serio-customs
+  locationCode: bergamo-airport-orio-al-serio
+  steps:
+    - heading: Before checking in, visit Customs for digital stamping of your Tax Free form.
+      description: Customs is located on the ground floor in the check-in area, near check-in counter 1.
+      image: /images/customs-approval/bergamo-airport-orio-al-serio-customs/step-2-2-validation-it.svg
+      referenceImage: /images/customs-approval/bergamo-airport-orio-al-serio-customs/bergamo.png
+      referenceImageLabel: See location

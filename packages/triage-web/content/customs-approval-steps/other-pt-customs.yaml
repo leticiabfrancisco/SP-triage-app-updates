@@ -1,13 +1,49 @@
-slug: other-pt-customs
-locationCode: other-pt
-steps:
-  - heading:
-      en: Go to Customs at your last EU departure point to get a manual stamp
-      fr: "Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel"
-      de: Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten
-      es: Dirígete a Aduanas en tu último punto de salida de la UE para obtener un sello manual
-      it: Vai alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale
-      pt: Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual
-    description:
-
-    image: /images/customs-approval/other-pt-customs/step-2.svg
+en:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Go to Customs at your last EU departure point to get a manual stamp
+      description: Go to Customs at your last EU departure point to get a manual stamp
+      image: /images/customs-approval/other-pt-customs/step-2.svg
+fr:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel
+      description: Rendez-vous aux douanes de votre dernier point de départ de l'UE pour obtenir un tampon manuel
+      image: /images/customs-approval/other-pt-customs/step-2.svg
+de:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten
+      description: Gehen Sie zum Zoll an Ihrem letzten EU-Abflugort, um einen manuellen Stempel zu erhalten
+      image: /images/customs-approval/other-pt-customs/step-2.svg
+es:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Dirígete a Aduanas en tu último punto de salida de la UE para obtener un sello manual
+      description: Dirígete a Aduanas en tu último punto de salida de la UE para obtener un sello manual
+      image: /images/customs-approval/other-pt-customs/step-2.svg
+it:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Vai alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale
+      description: Vai alla Dogana nel tuo ultimo punto di partenza UE per ottenere un timbro manuale
+      image: /images/customs-approval/other-pt-customs/step-2.svg
+pt:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual
+      description: Vá à Alfândega no seu último ponto de partida da UE para obter um carimbo manual
+      image: /images/customs-approval/other-pt-customs/step-2.svg
+ar:
+  slug: other-pt-customs
+  locationCode: other-pt
+  steps:
+    - heading: Go to Customs at your last EU departure point to get a manual stamp
+      description: Go to Customs at your last EU departure point to get a manual stamp
+      image: /images/customs-approval/other-pt-customs/step-2.svg

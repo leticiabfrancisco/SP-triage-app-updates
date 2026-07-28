@@ -1,26 +1,63 @@
-slug: eurotunnel-customs
-locationCode: eurotunnel
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: "Exit 42 “Channel Tunnel”. Follow signs to \"Passenger Building\". Barcode readers are located inside the Passenger Building. In case of a technical issue, the Customs Office is located a bit further ahead."
-      fr: "Sortie 42 'Tunnel sous la Manche'. Suivez les panneaux 'Bâtiment des passagers'. Les lecteurs de codes-barres sont situés à l'intérieur du Bâtiment des passagers. En cas de problème technique, le bureau de douane se trouve un peu plus loin."
-      de: Holen Sie Ihre Zollgenehmigung am PABLO-Kiosk ein. Dieser befindet sich an der Ausfahrt 42 „Channel Tunnel“. Folgen Sie den Schildern zum „Passagiergebäude“. Die Barcode-Leser befinden sich im Passagiergebäude. Im Falle eines technischen Problems befindet sich die Zollbehörde etwas weiter vorne.
-      es: "Salida 42 'Túnel del Canal'. Siga las señales hacia 'Edificio de pasajeros'. Los lectores de códigos de barras se encuentran dentro del Edificio de pasajeros. En caso de un problema técnico, la Oficina de Aduanas se encuentra un poco más adelante."
-      it: Dopo la sicurezza e la polizia di frontiera, nella lounge partenze di Eurostar.
-      pt: "Saída 42 “Canal da Mancha”. Siga as placas para \"Edifício de Passageiros\". Os leitores de código de barras estão localizados dentro do Edifício de Passageiros. Em caso de problema técnico, o Escritório da Alfândega está localizado um pouco mais à frente."
-    image: /images/customs-approval/eurotunnel-customs/step-2.svg
-    referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Exit 42 “Channel Tunnel”. Follow signs to "Passenger Building". Barcode readers are located inside the Passenger Building. In case of a technical issue, the Customs Office is located a bit further ahead.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Sortie 42 'Tunnel sous la Manche'. Suivez les panneaux 'Bâtiment des passagers'. Les lecteurs de codes-barres sont situés à l'intérieur du Bâtiment des passagers. En cas de problème technique, le bureau de douane se trouve un peu plus loin.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am PABLO-Kiosk ein. Dieser befindet sich an der Ausfahrt 42 „Channel Tunnel“. Folgen Sie den Schildern zum „Passagiergebäude“. Die Barcode-Leser befinden sich im Passagiergebäude. Im Falle eines technischen Problems befindet sich die Zollbehörde etwas weiter vorne.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Salida 42 'Túnel del Canal'. Siga las señales hacia 'Edificio de pasajeros'. Los lectores de códigos de barras se encuentran dentro del Edificio de pasajeros. En caso de un problema técnico, la Oficina de Aduanas se encuentra un poco más adelante.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Dopo la sicurezza e la polizia di frontiera, nella lounge partenze di Eurostar.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Saída 42 “Canal da Mancha”. Siga as placas para "Edifício de Passageiros". Os leitores de código de barras estão localizados dentro do Edifício de Passageiros. Em caso de problema técnico, o Escritório da Alfândega está localizado um pouco mais à frente.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: eurotunnel-customs
+  locationCode: eurotunnel
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Exit 42 “Channel Tunnel”. Follow signs to "Passenger Building". Barcode readers are located inside the Passenger Building. In case of a technical issue, the Customs Office is located a bit further ahead.
+      image: /images/customs-approval/eurotunnel-customs/step-2.svg
+      referenceImage: /images/customs-approval/eurotunnel-customs/image21.png
+      referenceImageLabel: See Customs location

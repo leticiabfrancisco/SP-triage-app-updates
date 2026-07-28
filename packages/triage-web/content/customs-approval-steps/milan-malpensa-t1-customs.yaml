@@ -1,26 +1,63 @@
-slug: milan-malpensa-t1-customs
-locationCode: milan-malpensa-t1
-steps:
-  - heading:
-      en: Before checking in, visit the Planet desk, Planet kiosk or Customs  in check-in area 12 for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes dans la zone d'enregistrement 12 pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll im Check-in Bereich 12 zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas en el área de check-in 12 para el sellado digital de su formulario Tax Free.
-      it: "Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana nell'area check-in 12 per la timbratura digitale del tuo modulo Tax Free."
-      pt: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega na área de check-in 12 para o carimbo digital do seu formulário Tax Free.
-    description:
-      en: "Our desk is located before passport control.<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ Customs validation is available ONLY at Check-in Area 12. No Customs validation services are provided in any other area of the airport.</span>"
-      fr: "Notre bureau est situé avant le contrôle des passeports.<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ La validation douanière n'est disponible qu'au comptoir d'enregistrement 12. Aucun service de validation douanière n'est proposé dans une autre zone de l'aéroport.</span>"
-      de: "Unser Schalter befindet sich vor der Passkontrolle.<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ Die Zollabfertigung ist ausschließlich am Check-in-Schalter 12 möglich. In keinem anderen Bereich des Flughafens werden Zollabfertigungen durchgeführt.</span>"
-      es: "Nuestro mostrador está ubicado antes del control de pasaportes.<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ La validación aduanera solo está disponible en el mostrador de facturación 12. No se ofrecen servicios de validación aduanera en ninguna otra zona del aeropuerto.</span>"
-      it: Il nostro banco si trova prima del controllo passaporti.
-      pt: "Nosso balcão está localizado antes do controle de passaportes.<br><br><span class=\"text-orange-500 font-semibold\" style=\" \">⚠️ A validação aduaneira só está disponível no balcão de check-in 12. Não são prestados serviços de validação aduaneira em nenhuma outra área do aeroporto.</span>"
-    image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
-    referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
-    referenceImageLabel:
-      en: Click here to see the point of validation
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Before checking in, visit the Planet desk, Planet kiosk or Customs  in check-in area 12 for digital stamping of your Tax Free form.
+      description: Our desk is located before passport control.<br><br><span class="text-orange-500 font-semibold" style=" ">⚠️ Customs validation is available ONLY at Check-in Area 12. No Customs validation services are provided in any other area of the airport.</span>
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: See location
+fr:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes dans la zone d'enregistrement 12 pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Notre bureau est situé avant le contrôle des passeports.<br><br><span class="text-orange-500 font-semibold" style=" ">⚠️ La validation douanière n'est disponible qu'au comptoir d'enregistrement 12. Aucun service de validation douanière n'est proposé dans une autre zone de l'aéroport.</span>
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: Voir l’emplacement
+de:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll im Check-in Bereich 12 zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Unser Schalter befindet sich vor der Passkontrolle.<br><br><span class="text-orange-500 font-semibold" style=" ">⚠️ Die Zollabfertigung ist ausschließlich am Check-in-Schalter 12 möglich. In keinem anderen Bereich des Flughafens werden Zollabfertigungen durchgeführt.</span>
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas en el área de check-in 12 para el sellado digital de su formulario Tax Free.
+      description: Nuestro mostrador está ubicado antes del control de pasaportes.<br><br><span class="text-orange-500 font-semibold" style=" ">⚠️ La validación aduanera solo está disponible en el mostrador de facturación 12. No se ofrecen servicios de validación aduanera en ninguna otra zona del aeropuerto.</span>
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: Ver ubicación
+it:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana nell'area check-in 12 per la timbratura digitale del tuo modulo Tax Free.
+      description: Il nostro banco si trova prima del controllo passaporti.
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega na área de check-in 12 para o carimbo digital do seu formulário Tax Free.
+      description: Nosso balcão está localizado antes do controle de passaportes.<br><br><span class="text-orange-500 font-semibold" style=" ">⚠️ A validação aduaneira só está disponível no balcão de check-in 12. Não são prestados serviços de validação aduaneira em nenhuma outra área do aeroporto.</span>
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: Ver localização
+ar:
+  slug: milan-malpensa-t1-customs
+  locationCode: milan-malpensa-t1
+  steps:
+    - heading: Before checking in, visit the Planet desk, Planet kiosk or Customs  in check-in area 12 for digital stamping of your Tax Free form.
+      description: Our desk is located before passport control.<br><br><span class="text-orange-500 font-semibold" style=" ">⚠️ Customs validation is available ONLY at Check-in Area 12. No Customs validation services are provided in any other area of the airport.</span>
+      image: /images/customs-approval/milan-malpensa-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/milan-malpensa-t1-customs/malpensa_terminal_1.png
+      referenceImageLabel: See location

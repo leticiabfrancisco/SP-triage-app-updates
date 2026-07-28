@@ -1,29 +1,63 @@
-slug: alicante-customs
-locationCode: alicante
-steps:
-  - heading:
-      en: "Get Customs approval at DIVA kiosk"
-      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
-      de: "Holen Sie die Zollgenehmigung am DIVA Kiosk ein"
-      es: "Obtén la aprobación de aduanas en el quiosco DIVA"
-      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
-      pt: "Obtenha a aprovação da Alfândega no quiosque DIVA"
-      ar: "Get Customs approval at DIVA kiosk"
-    description:
-      en: "<strong>Departures area</strong>, 2nd floor, in front of check in desks 130 and 141"
-      fr: "<strong>Zone des départs</strong>, 2ème étage, devant les comptoirs d'enregistrement 130 et 141"
-      de: "<strong>Abflugbereich</strong>, 2. Etage, vor den Check-in Schaltern 130 und 141"
-      es: "<strong>Zona de salidas</strong>, 2ª planta, frente a los mostradores de facturación 130 y 141"
-      it: "<strong>Area Partenze</strong>, 2° piano, di fronte ai banchi check-in 130 e 141"
-      pt: "<strong>Área de Partidas</strong>, 2º andar, em frente aos balcões de check-in 130 e 141"
-      ar: "<strong>Departures area</strong>, 2nd floor, in front of check in desks 130 and 141"
-    animationPath: /lottie/alicante-diva.lottie
-    referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
-    referenceImageLabel:
-      en: "Click here to see the DIVA kiosk"
-      fr: "Cliquez ici pour voir le kiosque DIVA"
-      de: "Klicken Sie hier, um den DIVA Kiosk zu sehen"
-      es: "Haz click aqui para ver el quiosco DIVA"
-      it: "Clicca qui per vedere il chiosco DIVA"
-      pt: "Clique aqui para ver o quiosque DIVA"
-      ar: "Click here to see the DIVA kiosk"
+en:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Get Customs approval at DIVA kiosk
+      description: <strong>Departures area</strong>, 2nd floor, in front of check in desks 130 and 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: See DIVA location
+fr:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Obtenez l'approbation des douanes au kiosque DIVA
+      description: <strong>Zone des départs</strong>, 2ème étage, devant les comptoirs d'enregistrement 130 et 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: Voir l’emplacement DIVA
+de:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Holen Sie die Zollgenehmigung am DIVA Kiosk ein
+      description: <strong>Abflugbereich</strong>, 2. Etage, vor den Check-in Schaltern 130 und 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: DIVA Standort anzeigen
+es:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Obtén la aprobación de aduanas en el quiosco DIVA
+      description: <strong>Zona de salidas</strong>, 2ª planta, frente a los mostradores de facturación 130 y 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: Ver ubicación DIVA
+it:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Ottieni l'approvazione doganale presso il chiosco DIVA
+      description: <strong>Area Partenze</strong>, 2° piano, di fronte ai banchi check-in 130 e 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: Visualizza la posizione DIVA
+pt:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Obtenha a aprovação da Alfândega no quiosque DIVA
+      description: <strong>Área de Partidas</strong>, 2º andar, em frente aos balcões de check-in 130 e 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: Ver localização DIVA
+ar:
+  slug: alicante-customs
+  locationCode: alicante
+  steps:
+    - heading: Get Customs approval at DIVA kiosk
+      description: <strong>Departures area</strong>, 2nd floor, in front of check in desks 130 and 141
+      animationPath: /lottie/alicante-diva.lottie
+      referenceImage: /images/customs-approval/alicante-customs/referenceImage.jpg
+      referenceImageLabel: See DIVA location

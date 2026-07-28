@@ -1,23 +1,63 @@
-slug: dropboxes-customs
-locationCode: dropboxes
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: It is also possible to send your tax refund forms by national post
-      fr: "Il est également possible d'envoyer vos formulaires de détaxe par la poste nationale."
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Es ist auch möglich, Ihre Steuererstattungsformulare per nationaler Post zu versenden.
-      es: También es posible enviar sus formularios de reembolso de impuestos por correo nacional.
-      pt: Também é possível enviar seus formulários de reembolso de impostos por correio nacional.
-    image: /images/customs-approval/dropboxes-customs/step-2.svg
-    referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      pt: Clique aqui para ver a localização
+en:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: It is also possible to send your tax refund forms by national post
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: See the location
+fr:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Il est également possible d'envoyer vos formulaires de détaxe par la poste nationale.
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: Voir l’emplacement
+de:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Es ist auch möglich, Ihre Steuererstattungsformulare per nationaler Post zu versenden.
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: También es posible enviar sus formularios de reembolso de impuestos por correo nacional.
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: Ver ubicación
+it:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: It is also possible to send your tax refund forms by national post
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Também é possível enviar seus formulários de reembolso de impostos por correio nacional.
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: Ver localização
+ar:
+  slug: dropboxes-customs
+  locationCode: dropboxes
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: It is also possible to send your tax refund forms by national post
+      image: /images/customs-approval/dropboxes-customs/step-2.svg
+      referenceImage: /images/customs-approval/dropboxes-customs/image26.jpg
+      referenceImageLabel: See location

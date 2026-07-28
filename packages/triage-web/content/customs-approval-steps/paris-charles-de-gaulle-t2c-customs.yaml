@@ -1,26 +1,63 @@
-slug: paris-charles-de-gaulle-t2c-customs
-locationCode: paris-charles-de-gaulle-t2c
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: Terminal 2C, Level 1 Arrivals – near the exit of arrivals.
-      fr: Terminal 2C, niveau 1 arrivées - près de la sortie des arrivées.
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 2C, Ebene 1 Ankunft – in der Nähe des Ausgangs der Ankünfte.
-      es: Terminal 2C, Nivel 1 Llegadas – cerca de la salida de llegadas.
-      it: "Terminal 2C, Livello 1 Arrivi – vicino all'uscita degli arrivi."
-      pt: Terminal 2C, Nível 1 Chegadas – perto da saída de chegadas.
-    image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
-    referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Terminal 2C, Level 1 Arrivals – near the exit of arrivals.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Terminal 2C, niveau 1 arrivées - près de la sortie des arrivées.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 2C, Ebene 1 Ankunft – in der Nähe des Ausgangs der Ankünfte.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Terminal 2C, Nivel 1 Llegadas – cerca de la salida de llegadas.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Terminal 2C, Livello 1 Arrivi – vicino all'uscita degli arrivi.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Terminal 2C, Nível 1 Chegadas – perto da saída de chegadas.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: paris-charles-de-gaulle-t2c-customs
+  locationCode: paris-charles-de-gaulle-t2c
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Terminal 2C, Level 1 Arrivals – near the exit of arrivals.
+      image: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t2c-customs/image3.png
+      referenceImageLabel: See Customs location

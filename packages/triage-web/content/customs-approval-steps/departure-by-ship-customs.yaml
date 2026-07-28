@@ -1,18 +1,49 @@
-slug: departure-by-ship-customs
-locationCode: departure-by-ship
-steps:
-  - heading:
-      en: Get Customs approval at the ferry or cruise port
-      fr: "Obtenez l'approbation des douanes au port de ferry ou de croisière"
-      de: Holen Sie die Zollgenehmigung am Fähr- oder Kreuzfahrthafen ein
-      es: Obtén la aprobación de Aduanas en el puerto de ferry o cruceros
-      it: "Ottieni l'approvazione doganale al porto dei traghetti o delle crociere"
-      pt: Obtenha a aprovação da Alfândega no porto da balsa ou do cruzeiro
-    description:
-      en: If Customs are unavailable, contact your ferry or cruise ship operators onboard guest services team
-      fr: "Pour les articles d'une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d'une valeur supérieure à 390 £. Rendez-vous à notre guichet à l'aéroport ou <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contactez-nous </a>pour obtenir de l'aide."
-      de: Wenn der Zoll nicht verfügbar ist, wenden Sie sich an das Team der Gästeservices an Bord Ihres Fähren- oder Kreuzfahrtschiffbetreibers.
-      es: Si la Aduana no está disponible, contacta con el equipo de atención al cliente a bordo de tu operador de ferry o crucero
-      it: Se la Dogana non è disponibile, contatta il team di assistenza ospiti a bordo del tuo traghetto o nave da crociera
-      pt: Se a Alfândega não estiver disponível, entre em contato com a equipe de atendimento ao hóspede a bordo da sua balsa ou navio de cruzeiro
-    image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+en:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Get Customs approval at the ferry or cruise port
+      description: If Customs are unavailable, contact your ferry or cruise ship operators onboard guest services team
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+fr:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Obtenez l'approbation des douanes au port de ferry ou de croisière
+      description: 'Pour les articles d''une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d''une valeur supérieure à 390 £. Rendez-vous à notre guichet à l''aéroport ou <a class="underline" href="https://www.planetpayment.com/contact-us">contactez-nous </a>pour obtenir de l''aide.'
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+de:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Holen Sie die Zollgenehmigung am Fähr- oder Kreuzfahrthafen ein
+      description: Wenn der Zoll nicht verfügbar ist, wenden Sie sich an das Team der Gästeservices an Bord Ihres Fähren- oder Kreuzfahrtschiffbetreibers.
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+es:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Obtén la aprobación de Aduanas en el puerto de ferry o cruceros
+      description: Si la Aduana no está disponible, contacta con el equipo de atención al cliente a bordo de tu operador de ferry o crucero
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+it:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Ottieni l'approvazione doganale al porto dei traghetti o delle crociere
+      description: Se la Dogana non è disponibile, contatta il team di assistenza ospiti a bordo del tuo traghetto o nave da crociera
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+pt:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Obtenha a aprovação da Alfândega no porto da balsa ou do cruzeiro
+      description: Se a Alfândega não estiver disponível, entre em contato com a equipe de atendimento ao hóspede a bordo da sua balsa ou navio de cruzeiro
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg
+ar:
+  slug: departure-by-ship-customs
+  locationCode: departure-by-ship
+  steps:
+    - heading: Get Customs approval at the ferry or cruise port
+      description: If Customs are unavailable, contact your ferry or cruise ship operators onboard guest services team
+      image: /images/customs-approval/departure-by-ship-customs/step-2d.svg

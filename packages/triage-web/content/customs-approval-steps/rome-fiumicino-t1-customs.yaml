@@ -1,26 +1,63 @@
-slug: rome-fiumicino-t1-customs
-locationCode: rome-fiumicino-t1
-steps:
-  - heading:
-      en: Before checking in, visit the Planet desk, Planet kiosk or Customs near check-in counter 125 for digital stamping of your Tax Free form.
-      fr: "Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes près du comptoir d'enregistrement 125 pour l'estampillage numérique de votre formulaire Tax Free."
-      de: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll in der Nähe des Check-in Schalters 125 zur digitalen Abstempelung Ihres Tax Free-Formulars.
-      es: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas cerca del mostrador de facturación 125 para el sellado digital de su formulario Tax Free.
-      it: "Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana vicino al banco check-in 125 per la timbratura digitale del tuo modulo Tax Free."
-      pt: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega perto do balcão de check-in 125 para o carimbo digital do seu formulário Tax Free.
-    description:
-      en: Our desk is located in the check-in area, before security.
-      fr: "Notre bureau est situé dans la zone d'enregistrement, avant la sécurité."
-      de: Unser Schalter befindet sich im Check-in Bereich, vor der Sicherheitskontrolle.
-      es: Nuestro mostrador está ubicado en el área de check-in, antes de seguridad.
-      it: "Il nostro banco si trova nell'area check-in, prima della sicurezza."
-      pt: Nosso balcão está localizado na área de check-in, antes da segurança.
-    image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
-    referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
-    referenceImageLabel:
-      en: See Customs location
-      fr: Cliquez ici pour voir le point de validation
-      de: Klicken Sie hier, um den Validierungspunkt anzuzeigen
-      es: Haga clic aquí para ver el punto de validación
-      it: Clicca qui per vedere il punto di validazione
-      pt: Clique aqui para ver o ponto de validação
+en:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Before checking in, visit the Planet desk, Planet kiosk or Customs near check-in counter 125 for digital stamping of your Tax Free form.
+      description: Our desk is located in the check-in area, before security.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: See localization
+fr:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Avant l'enregistrement, visitez le bureau Planet, le kiosque Planet ou les douanes près du comptoir d'enregistrement 125 pour l'estampillage numérique de votre formulaire Tax Free.
+      description: Notre bureau est situé dans la zone d'enregistrement, avant la sécurité.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: Voir l’emplacement
+de:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Besuchen Sie vor dem Check-in den Planet Schalter, den Planet-Kiosk oder den Zoll in der Nähe des Check-in Schalters 125 zur digitalen Abstempelung Ihres Tax Free-Formulars.
+      description: Unser Schalter befindet sich im Check-in Bereich, vor der Sicherheitskontrolle.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: Standort anzeigen
+es:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Antes de facturar, visite el mostrador de Planet, el quiosco de Planet o Aduanas cerca del mostrador de facturación 125 para el sellado digital de su formulario Tax Free.
+      description: Nuestro mostrador está ubicado en el área de check-in, antes de seguridad.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: Ver ubicación
+it:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Prima di effettuare il check-in, visita l'ufficio Planet, il chiosco Planet o la Dogana vicino al banco check-in 125 per la timbratura digitale del tuo modulo Tax Free.
+      description: Il nostro banco si trova nell'area check-in, prima della sicurezza.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: Visualizza la posizione
+pt:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Antes de fazer o check-in, visite o balcão da Planet, o quiosque da Planet ou a Alfândega perto do balcão de check-in 125 para o carimbo digital do seu formulário Tax Free.
+      description: Nosso balcão está localizado na área de check-in, antes da segurança.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: Ver localização
+ar:
+  slug: rome-fiumicino-t1-customs
+  locationCode: rome-fiumicino-t1
+  steps:
+    - heading: Before checking in, visit the Planet desk, Planet kiosk or Customs near check-in counter 125 for digital stamping of your Tax Free form.
+      description: Our desk is located in the check-in area, before security.
+      image: /images/customs-approval/rome-fiumicino-t1-customs/step-2-3-validation-it.svg
+      referenceImage: /images/customs-approval/rome-fiumicino-t1-customs/rome_terminal_1.png
+      referenceImageLabel: See location

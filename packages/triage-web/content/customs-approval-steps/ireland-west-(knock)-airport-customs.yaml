@@ -1,26 +1,63 @@
-slug: ireland-west-(knock)-airport-customs
-locationCode: ireland-west-(knock)-airport
-steps:
-  - heading:
-      en: Deposit your Tax Free in the Planet drop box
-      fr: Déposez votre Tax Free dans la boîte de dépôt Planet
-      de: Werfen Sie Ihr Tax Free in die Planet-Einwurfbox ein
-      es: Deposita tu Tax Free en el buzón de Planet
-      it: Deposita il tuo Tax Free nella cassetta di raccolta Planet
-      pt: Deposite o seu Tax Free na caixa de depósito da Planet
-    description:
-      en: After Airport Security, next to the Duty-Free retail cash desk in the departures area
-      fr: "Pour les articles d'une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d'une valeur supérieure à 390 £. Rendez-vous à notre guichet à l'aéroport ou <a class=\"underline\" href=\"https://www.planetpayment.com/contact-us\">contactez-nous </a>pour obtenir de l'aide."
-      de: Nach der Flughafensicherheitskontrolle, neben der Kasse des Duty-Free-Shops im Abflugbereich.
-      es: Después de la seguridad del aeropuerto, junto a la caja de la tienda Duty-Free en la zona de salidas
-      it: "Dopo la sicurezza aeroportuale, accanto alla cassa del negozio Duty-Free nell'area partenze"
-      pt: Após a Segurança do Aeroporto, ao lado do balcão de vendas Duty-Free na área de partidas
-    image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
-    referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
-    referenceImageLabel:
-      en: Click here to see Planet mailbox
-      fr: Cliquez ici pour voir la boîte de réception Planet
-      de: Klicken Sie hier, um das Planet-Postfach zu sehen
-      es: Haz clic aquí para ver el buzón de Planet
-      it: Clicca qui per vedere la casella di Planet
-      pt: Clique aqui para ver a caixa de correio da Planet
+en:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Deposit your Tax Free in the Planet drop box
+      description: After Airport Security, next to the Duty-Free retail cash desk in the departures area
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: See Planet mailbox
+fr:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Déposez votre Tax Free dans la boîte de dépôt Planet
+      description: 'Pour les articles d''une valeur égale ou supérieure à 2 000 €, tous les acheteurs doivent se présenter en personne pour faire apposer un cachet douanier et garder les articles à disposition pour inspection. Résidents du Royaume-Uni : les remboursements de TVA sont limités aux achats d''une valeur supérieure à 390 £. Rendez-vous à notre guichet à l''aéroport ou <a class="underline" href="https://www.planetpayment.com/contact-us">contactez-nous </a>pour obtenir de l''aide.'
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: Voir la boîte aux lettres Planet
+de:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Werfen Sie Ihr Tax Free in die Planet-Einwurfbox ein
+      description: Nach der Flughafensicherheitskontrolle, neben der Kasse des Duty-Free-Shops im Abflugbereich.
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: Planet-Postfach anzeigen
+es:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Deposita tu Tax Free en el buzón de Planet
+      description: Después de la seguridad del aeropuerto, junto a la caja de la tienda Duty-Free en la zona de salidas
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: Ver buzón de Planet
+it:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Deposita il tuo Tax Free nella cassetta di raccolta Planet
+      description: Dopo la sicurezza aeroportuale, accanto alla cassa del negozio Duty-Free nell'area partenze
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: Visualizza la casella di posta Planet
+pt:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Deposite o seu Tax Free na caixa de depósito da Planet
+      description: Após a Segurança do Aeroporto, ao lado do balcão de vendas Duty-Free na área de partidas
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: Ver caixa de correio Planet
+ar:
+  slug: ireland-west-(knock)-airport-customs
+  locationCode: ireland-west-(knock)-airport
+  steps:
+    - heading: Deposit your Tax Free in the Planet drop box
+      description: After Airport Security, next to the Duty-Free retail cash desk in the departures area
+      image: /images/customs-approval/ireland-west-(knock)-airport-customs/step-2c.svg
+      referenceImage: /images/customs-approval/ireland-west-(knock)-airport-customs/ireland-west.jpg
+      referenceImageLabel: See Planet mailbox

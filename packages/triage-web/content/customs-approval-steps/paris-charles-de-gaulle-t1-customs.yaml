@@ -1,26 +1,63 @@
-slug: paris-charles-de-gaulle-t1-customs
-locationCode: paris-charles-de-gaulle-t1
-steps:
-  - heading:
-      en: Get Customs approval at Pablo kiosk
-      fr: Obtenir la validation douanière au kiosque Pablo
-      de: Zoll validierung
-      es: Obtenga la aprobación de Aduanas en el quiosco Pablo
-      it: "Ottieni l'approvazione doganale al chiosco Pablo"
-      pt: Obtenha a aprovação da alfândega no quiosque Pablo
-    description:
-      en: Terminal 1, Level 2 Departure – next to check-in desk 6.
-      fr: "Terminal 1, niveau 2 départs - à côté du comptoir d'enregistrement 6."
-      de: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 1, Ebene 2 Abflug – neben dem Check-in-Schalter 6.
-      es: Terminal 1, Nivel 2 Salidas – junto al mostrador de facturación 6.
-      it: Terminal 1, Livello 2 Partenze – vicino al banco del check-in 6.
-      pt: Terminal 1, Nível 2 Partidas – ao lado do balcão de check-in 6.
-    image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
-    referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
-    referenceImageLabel:
-      en: Click here to see the location
-      fr: "Cliquez ici pour voir l'emplacement"
-      de: Klicken Sie hier, um den Standort zu sehen
-      es: Haz clic aquí para ver la ubicación
-      it: Clicca qui per vedere la posizione
-      pt: Clique aqui para ver a localização
+en:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Terminal 1, Level 2 Departure – next to check-in desk 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: See Customs location
+fr:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Obtenir la validation douanière au kiosque Pablo
+      description: Terminal 1, niveau 2 départs - à côté du comptoir d'enregistrement 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Zoll validierung
+      description: Holen Sie Ihre Zollgenehmigung am Pablo-Kiosk ein. Dieser befindet sich im Terminal 1, Ebene 2 Abflug – neben dem Check-in-Schalter 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Obtenga la aprobación de Aduanas en el quiosco Pablo
+      description: Terminal 1, Nivel 2 Salidas – junto al mostrador de facturación 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Ottieni l'approvazione doganale al chiosco Pablo
+      description: Terminal 1, Livello 2 Partenze – vicino al banco del check-in 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Obtenha a aprovação da alfândega no quiosque Pablo
+      description: Terminal 1, Nível 2 Partidas – ao lado do balcão de check-in 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: paris-charles-de-gaulle-t1-customs
+  locationCode: paris-charles-de-gaulle-t1
+  steps:
+    - heading: Get Customs approval at Pablo kiosk
+      description: Terminal 1, Level 2 Departure – next to check-in desk 6.
+      image: /images/customs-approval/paris-charles-de-gaulle-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/paris-charles-de-gaulle-t1-customs/image1.png
+      referenceImageLabel: See Customs location

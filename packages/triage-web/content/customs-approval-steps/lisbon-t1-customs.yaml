@@ -1,40 +1,63 @@
-slug: lisbon-t1-customs
-locationCode: lisbon-t1
-steps:
-  - heading:
-      en: Get Customs approval at CIVA kiosk
-      fr: "Obtenez l'approbation des douanes au kiosque CIVA"
-      de: Holen Sie die Zollgenehmigung am CIVA Kiosk ein
-      es: Obtén la aprobación de Aduanas en el quiosco CIVA
-      it: "Ottieni l'approvazione doganale presso il chiosco CIVA"
-      pt: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
-    description:
-      en: Located before passport control, 4th level, next to check in area and oversize luggage
-      fr: "Situé avant le contrôle des passeports, au 4e étage, à côté de la zone d'enregistrement et des bagages volumineux."
-      de: Befindet sich vor der Passkontrolle, Ebene 4, neben dem Check-in-Bereich und der Gepäckausgabe.
-      es: Ubicado antes del control de pasaportes, en la cuarta planta, junto a la zona de facturación y equipaje de gran tamaño
-      it: "prima del controllo passaporti, 4° livello, accanto all'area check-in e all'ufficio bagagli fuori misura"
-      pt: Localizado antes do controlo de passaportes, no 4.º piso, junto à área de check‑in de bagagem de porão.
-    image: /images/customs-approval/lisbon-t1-customs/step-2.svg
-    referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
-    referenceImageLabel:
-      en: Click here to see CIVA kiosk
-      fr: Cliquez ici pour voir le kiosque CIVA
-      de: Klicken Sie hier, um den CIVA Kiosk zu sehen
-      es: Haz clic aquí para ver el quiosco CIVA
-      it: Clicca qui per vedere il chiosco CIVA
-      pt: Clique aqui para ver o quiosque E‑Tax Free
-  - heading:
-      en: Get Customs approval at CIVA kiosk
-      fr: "Obtenez l'approbation des douanes au kiosque CIVA"
-      de: Holen Sie die Zollgenehmigung am CIVA Kiosk ein
-      es: Obtén la aprobación de Aduanas en el quiosco CIVA
-      pt: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
-    description:
-      en: Located after security control, 5th level, before entering Duty-Free area
-      fr: "Situé après le contrôle de sécurité, au 5e étage, avant l'entrée dans la zone hors taxes."
-      de: Befindet sich nach der Sicherheitskontrolle, Ebene 5, vor dem Eingang zum Duty-Free-Bereich.
-      es: Ubicado después del control de seguridad, en la quinta planta, antes de entrar en la zona Duty Free.
-      pt: Localizado após o controlo de segurança, no 5.º piso, antes de entrar na área Duty‑Free
-    image: /images/customs-approval/lisbon-t1-customs/step-2.svg
-    referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1-handluggage.jpeg
+en:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Get Customs approval at CIVA kiosk
+      description: Located before passport control, 4th level, next to check in area and oversize luggage
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: See Customs location
+fr:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Obtenez l'approbation des douanes au kiosque CIVA
+      description: Situé avant le contrôle des passeports, au 4e étage, à côté de la zone d'enregistrement et des bagages volumineux.
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: Voir l’emplacement de la Douane
+de:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Holen Sie die Zollgenehmigung am CIVA Kiosk ein
+      description: Befindet sich vor der Passkontrolle, Ebene 4, neben dem Check-in-Bereich und der Gepäckausgabe.
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Obtén la aprobación de Aduanas en el quiosco CIVA
+      description: Ubicado antes del control de pasaportes, en la cuarta planta, junto a la zona de facturación y equipaje de gran tamaño
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Ottieni l'approvazione doganale presso il chiosco CIVA
+      description: prima del controllo passaporti, 4° livello, accanto all'area check-in e all'ufficio bagagli fuori misura
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Obtenha a aprovação da Alfândega no quiosque E‑Tax Free (CIVA)
+      description: Localizado antes do controlo de passaportes, no 4.º piso, junto à área de check‑in de bagagem de porão.
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: lisbon-t1-customs
+  locationCode: lisbon-t1
+  steps:
+    - heading: Get Customs approval at CIVA kiosk
+      description: Located before passport control, 4th level, next to check in area and oversize luggage
+      image: /images/customs-approval/lisbon-t1-customs/step-2.svg
+      referenceImage: /images/customs-approval/lisbon-t1-customs/lisbon-t1.jpeg
+      referenceImageLabel: See Customs location

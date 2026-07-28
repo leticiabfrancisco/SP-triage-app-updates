@@ -50,7 +50,7 @@
 		normalizedDepartureCountry !== null &&
 		MANUAL_STAMP_COUNTRY_CODES.has(normalizedDepartureCountry);
 	$: shopperPortalCtaLabel =
-		outcome === 'digital-customs' ? 'Add refund details' : $t['instructions.shopperPortal.linkLabel'];
+		outcome === 'digital-customs' ? $t['instructions.shopperPortal.digitalCustomsLabel'] : $t['instructions.shopperPortal.linkLabel'];
 
 	track('instructions_viewed', instructionsViewedProps());
 	track('routing_outcome_reached', routingOutcomeReachedProps(outcome));
@@ -96,7 +96,7 @@
 							fill="#60B4FF"
 						/>
 					</svg>
-					<p class="outcome-note-text">No paper submission is required.</p>
+					<p class="outcome-note-text">{$t['instructions.outcomeNote']}</p>
 				</div>
 			{/if}
 			<StepMedia animationPath={routingOutcomeContent.animationPath} imageSrc={routingOutcomeContent.imageSrc} />

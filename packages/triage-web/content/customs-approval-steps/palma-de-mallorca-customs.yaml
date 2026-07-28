@@ -1,28 +1,56 @@
-slug: palma-de-mallorca-customs
-locationCode: palma-de-mallorca
-steps:
-  - heading:
-      en: "Get Customs approval at DIVA kiosk"
-      fr: "Obtenez l'approbation des douanes au kiosque DIVA"
-      de: "Holen Sie die Zollgenehmigung am DIVA Kiosk ein"
-      es: "Obtén la aprobación de aduanas en el quiosco DIVA"
-      it: "Ottieni l'approvazione doganale presso il chiosco DIVA"
-      pt: "Obtenha a aprovação da Alfândega no quiosque DIVA"
-      ar: "Get Customs approval at DIVA kiosk"
-    description:
-      en: "<strong>Departures area</strong>, 2nd floor, near check-in desk <strong>104-105</strong>"
-      fr: "<strong>Zone des départs</strong>, 2ème étage, près des comptoirs d'enregistrement <strong>104-105</strong>"
-      de: "<strong>Abflugbereich</strong>, 2. Etage, in der Nähe der Check-in Schalter <strong>104-105</strong>"
-      es: "<strong>Área de salidas</strong>, planta 2, cerca del mostrador de facturación <strong>104-105</strong>"
-      it: "<strong>Area Partenze</strong>, 2° piano, vicino al banco check-in <strong>104-105</strong>"
-      pt: "<strong>Área de Partidas</strong>, 2º andar, perto dos balcões de check-in <strong>104-105</strong>"
-      ar: "<strong>Departures area</strong>, 2nd floor, near check-in desk <strong>104-105</strong>"
-    referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
-    referenceImageLabel:
-      en: "Click here to see the DIVA kiosk"
-      fr: "Cliquez ici pour voir le kiosque DIVA"
-      de: "Klicken Sie hier, um den DIVA Kiosk zu sehen"
-      es: "Haz click aqui para ver el quiosco DIVA"
-      it: "Clicca qui per vedere il chiosco DIVA"
-      pt: "Clique aqui para ver o quiosque DIVA"
-      ar: "Click here to see the DIVA kiosk"
+en:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Get Customs approval at DIVA kiosk
+      description: <strong>Departures area</strong>, 2nd floor, near check-in desk <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: See DIVA location
+fr:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Obtenez l'approbation des douanes au kiosque DIVA
+      description: <strong>Zone des départs</strong>, 2ème étage, près des comptoirs d'enregistrement <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: Voir l’emplacement DIVA
+de:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Holen Sie die Zollgenehmigung am DIVA Kiosk ein
+      description: <strong>Abflugbereich</strong>, 2. Etage, in der Nähe der Check-in Schalter <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: Standort des Zolls anzeigen
+es:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Obtén la aprobación de aduanas en el quiosco DIVA
+      description: <strong>Área de salidas</strong>, planta 2, cerca del mostrador de facturación <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: Ver ubicación de Aduanas
+it:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Ottieni l'approvazione doganale presso il chiosco DIVA
+      description: <strong>Area Partenze</strong>, 2° piano, vicino al banco check-in <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: Visualizza la posizione della Dogana
+pt:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Obtenha a aprovação da Alfândega no quiosque DIVA
+      description: <strong>Área de Partidas</strong>, 2º andar, perto dos balcões de check-in <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: Ver localização da Alfândega
+ar:
+  slug: palma-de-mallorca-customs
+  locationCode: palma-de-mallorca
+  steps:
+    - heading: Get Customs approval at DIVA kiosk
+      description: <strong>Departures area</strong>, 2nd floor, near check-in desk <strong>104-105</strong>
+      referenceImage: /images/customs-approval/palma-de-mallorca-customs/referenceImage.jpg
+      referenceImageLabel: See Customs location
